@@ -1,6 +1,6 @@
 {
  "seasonId": 2026,
- "syncedAt": "2026-11-27T22:36:55Z",
+ "syncedAt": "2026-11-28T21:38:32Z",
  "settings": {
   "teams": 10,
   "draftType": "AUCTION",
@@ -1489,16 +1489,16 @@
    3040151,
    -16030,
    3150744,
-   4432620,
-   4567048,
    3126486,
-   3054850,
+   4567048,
+   4432620,
    4685720,
    4360635,
-   4360569
+   4360569,
+   4432773
   ],
   "4": [
-   4361741,
+   3122840,
    4430807,
    4696981,
    16737,
@@ -1510,9 +1510,9 @@
    4047650,
    4047646,
    4360761,
+   4361741,
    15818,
-   4035538,
-   3122840
+   4035538
   ],
   "7": [
    4360689,
@@ -1652,6 +1652,24 @@
   ]
  },
  "transactions": [
+  {
+   "id": "53951a48-a30f-47a4-a08c-d9369e44ddf7",
+   "week": 12,
+   "date": 1795885207169,
+   "type": "WAIVER",
+   "teamId": 3,
+   "bid": 2,
+   "items": [
+    {
+     "type": "ADD",
+     "playerId": 4432773
+    },
+    {
+     "type": "DROP",
+     "playerId": 3054850
+    }
+   ]
+  },
   {
    "id": "3c93ecc6-db94-4c6e-81d5-459ef37e462e",
    "week": 12,
@@ -5458,7 +5476,7 @@
   "-16023": {
    "name": "Steelers D/ST",
    "pos": "D/ST",
-   "pts": 98.0,
+   "pts": 99.0,
    "team": 10,
    "keeperCost": 2,
    "nfl": 23
@@ -5679,8 +5697,7 @@
    "pts": 90.5,
    "team": 0,
    "keeperCost": 0,
-   "nfl": 29,
-   "injury": "QUESTIONABLE"
+   "nfl": 29
   },
   "2577417": {
    "name": "Dak Prescott",
@@ -5782,8 +5799,8 @@
    "name": "Alvin Kamara",
    "pos": "RB",
    "pts": 97.3,
-   "team": 3,
-   "keeperCost": 1,
+   "team": 0,
+   "keeperCost": 0,
    "nfl": 18
   },
   "3055899": {
@@ -6068,7 +6085,7 @@
   "4038815": {
    "name": "Rico Dowdle",
    "pos": "RB",
-   "pts": 63.0,
+   "pts": 63.8,
    "team": 9,
    "keeperCost": 1,
    "nfl": 23
@@ -6107,7 +6124,7 @@
    "team": 4,
    "keeperCost": 59,
    "nfl": 17,
-   "injury": "OUT"
+   "injury": "INJURY_RESERVE"
   },
   "4047650": {
    "name": "DK Metcalf",
@@ -6492,7 +6509,7 @@
   "4426338": {
    "name": "Bo Nix",
    "pos": "QB",
-   "pts": 203.51,
+   "pts": 201.51,
    "team": 0,
    "keeperCost": 0,
    "nfl": 7
@@ -6808,8 +6825,8 @@
    "name": "Brian Thomas Jr.",
    "pos": "WR",
    "pts": 48.4,
-   "team": 0,
-   "keeperCost": 0,
+   "team": 3,
+   "keeperCost": 2,
    "nfl": 30
   },
   "4567048": {
@@ -6890,7 +6907,7 @@
   "4569987": {
    "name": "Jaylen Warren",
    "pos": "RB",
-   "pts": 167.3,
+   "pts": 168.4,
    "team": 6,
    "keeperCost": 5,
    "nfl": 23
@@ -7055,8 +7072,7 @@
    "pts": 156.1,
    "team": 7,
    "keeperCost": 40,
-   "nfl": 29,
-   "injury": "QUESTIONABLE"
+   "nfl": 29
   },
   "4685512": {
    "name": "Jadarian Price",
