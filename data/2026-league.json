@@ -1,6 +1,6 @@
 {
  "seasonId": 2026,
- "syncedAt": "2026-11-30T04:10:06Z",
+ "syncedAt": "2026-11-30T07:58:22Z",
  "settings": {
   "teams": 10,
   "draftType": "AUCTION",
@@ -5926,10 +5926,11 @@
   "3122840": {
    "name": "Deshaun Watson",
    "pos": "QB",
-   "pts": 212.81,
+   "pts": 215.72,
    "team": 0,
    "keeperCost": 0,
-   "nfl": 5
+   "nfl": 5,
+   "injury": "QUESTIONABLE"
   },
   "3124679": {
    "name": "Jason Sanders",
@@ -5945,7 +5946,8 @@
    "pts": 114.9,
    "team": 3,
    "keeperCost": 8,
-   "nfl": 25
+   "nfl": 25,
+   "injury": "QUESTIONABLE"
   },
   "3128429": {
    "name": "Courtland Sutton",
@@ -7463,7 +7465,7 @@
   "5083076": {
    "name": "Harold Fannin Jr.",
    "pos": "TE",
-   "pts": 128.3,
+   "pts": 132.3,
    "team": 9,
    "keeperCost": 10,
    "nfl": 5
