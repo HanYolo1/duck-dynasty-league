@@ -1,6 +1,6 @@
 {
  "seasonId": 2026,
- "syncedAt": "2026-11-29T23:04:18Z",
+ "syncedAt": "2026-11-30T04:10:06Z",
  "settings": {
   "teams": 10,
   "draftType": "AUCTION",
@@ -1490,8 +1490,8 @@
    -16030,
    3150744,
    4432773,
-   4360569,
    3126486,
+   4360569,
    4360635,
    4567048,
    4432620,
@@ -1578,9 +1578,9 @@
    4429096,
    4608686,
    4036378,
+   4870653,
    4688813,
-   4239993,
-   4870653
+   4239993
   ],
   "6": [
    3046779,
@@ -1592,9 +1592,9 @@
    -16025,
    3953687,
    3916148,
+   2976212,
    -16014,
    3916433,
-   2976212,
    4429160,
    16800,
    4371733
@@ -1610,10 +1610,10 @@
    4567104,
    4596448,
    4373626,
-   -16026,
-   12483,
    4426385,
+   12483,
    4572680,
+   -16026,
    4635008
   ],
   "2": [
@@ -5482,7 +5482,7 @@
   "-16028": {
    "name": "Commanders D/ST",
    "pos": "D/ST",
-   "pts": 61.0,
+   "pts": 69.0,
    "team": 9,
    "keeperCost": 1,
    "nfl": 28
@@ -5498,7 +5498,7 @@
   "-16026": {
    "name": "Seahawks D/ST",
    "pos": "D/ST",
-   "pts": 99.0,
+   "pts": 92.0,
    "team": 1,
    "keeperCost": 5,
    "nfl": 26
@@ -5506,7 +5506,7 @@
   "-16025": {
    "name": "49ers D/ST",
    "pos": "D/ST",
-   "pts": 89.0,
+   "pts": 97.0,
    "team": 6,
    "keeperCost": 1,
    "nfl": 25
@@ -5514,7 +5514,7 @@
   "-16024": {
    "name": "Chargers D/ST",
    "pos": "D/ST",
-   "pts": 41.0,
+   "pts": 37.0,
    "team": 0,
    "keeperCost": 0,
    "nfl": 24
@@ -5618,7 +5618,7 @@
   "-16005": {
    "name": "Browns D/ST",
    "pos": "D/ST",
-   "pts": 57.0,
+   "pts": 66.0,
    "team": 0,
    "keeperCost": 0,
    "nfl": 5
@@ -5674,7 +5674,7 @@
   "15818": {
    "name": "Keenan Allen",
    "pos": "WR",
-   "pts": 100.9,
+   "pts": 102.3,
    "team": 4,
    "keeperCost": 1,
    "nfl": 25
@@ -5698,7 +5698,7 @@
   "16737": {
    "name": "Mike Evans",
    "pos": "WR",
-   "pts": 117.9,
+   "pts": 123.8,
    "team": 4,
    "keeperCost": 1,
    "nfl": 25
@@ -5779,7 +5779,7 @@
   "2976212": {
    "name": "Stefon Diggs",
    "pos": "WR",
-   "pts": 127.6,
+   "pts": 132.7,
    "team": 6,
    "keeperCost": 3,
    "nfl": 28
@@ -5795,7 +5795,7 @@
   "3040151": {
    "name": "George Kittle",
    "pos": "TE",
-   "pts": 148.1,
+   "pts": 161.6,
    "team": 3,
    "keeperCost": 7,
    "nfl": 25
@@ -5819,7 +5819,7 @@
   "3046439": {
    "name": "Hunter Henry",
    "pos": "TE",
-   "pts": 89.0,
+   "pts": 93.1,
    "team": 0,
    "keeperCost": 0,
    "nfl": 17
@@ -5892,7 +5892,7 @@
   "3117251": {
    "name": "Christian McCaffrey",
    "pos": "RB",
-   "pts": 241.7,
+   "pts": 253.3,
    "team": 2,
    "keeperCost": 9,
    "nfl": 25
@@ -5926,7 +5926,7 @@
   "3122840": {
    "name": "Deshaun Watson",
    "pos": "QB",
-   "pts": 192.32,
+   "pts": 212.81,
    "team": 0,
    "keeperCost": 0,
    "nfl": 5
@@ -5942,7 +5942,7 @@
   "3126486": {
    "name": "Deebo Samuel Sr.",
    "pos": "WR",
-   "pts": 102.7,
+   "pts": 114.9,
    "team": 3,
    "keeperCost": 8,
    "nfl": 25
@@ -5991,7 +5991,7 @@
   "3912547": {
    "name": "Sam Darnold",
    "pos": "QB",
-   "pts": 146.82,
+   "pts": 147.86,
    "team": 0,
    "keeperCost": 0,
    "nfl": 26
@@ -6091,7 +6091,7 @@
   "4034949": {
    "name": "Eddy Pineiro",
    "pos": "K",
-   "pts": 57.0,
+   "pts": 62.0,
    "team": 0,
    "keeperCost": 0,
    "nfl": 25
@@ -6268,7 +6268,7 @@
   "4249087": {
    "name": "Matt Gay",
    "pos": "K",
-   "pts": 91.0,
+   "pts": 102.0,
    "team": 0,
    "keeperCost": 0,
    "nfl": 13
@@ -6349,7 +6349,7 @@
   "4360635": {
    "name": "Chig Okonkwo",
    "pos": "TE",
-   "pts": 63.0,
+   "pts": 68.7,
    "team": 3,
    "keeperCost": 1,
    "nfl": 28
@@ -6382,7 +6382,7 @@
   "4361307": {
    "name": "Trey McBride",
    "pos": "TE",
-   "pts": 192.6,
+   "pts": 208.0,
    "team": 10,
    "keeperCost": 1,
    "nfl": 22
@@ -6441,7 +6441,7 @@
   "4362081": {
    "name": "Cameron Dicker",
    "pos": "K",
-   "pts": 72.0,
+   "pts": 75.0,
    "team": 8,
    "keeperCost": 1,
    "nfl": 24
@@ -6482,7 +6482,7 @@
   "4363538": {
    "name": "Chad Ryland",
    "pos": "K",
-   "pts": 83.0,
+   "pts": 87.0,
    "team": 0,
    "keeperCost": 0,
    "nfl": 22
@@ -6514,7 +6514,7 @@
   "4373626": {
    "name": "Tyler Allgeier",
    "pos": "RB",
-   "pts": 110.9,
+   "pts": 114.0,
    "team": 1,
    "keeperCost": 5,
    "nfl": 22
@@ -6562,7 +6562,7 @@
   "4426348": {
    "name": "Jayden Daniels",
    "pos": "QB",
-   "pts": 199.75,
+   "pts": 207.62,
    "team": 3,
    "keeperCost": 19,
    "nfl": 28
@@ -6578,7 +6578,7 @@
   "4426385": {
    "name": "Zach Charbonnet",
    "pos": "RB",
-   "pts": 30.6,
+   "pts": 34.9,
    "team": 1,
    "keeperCost": 1,
    "nfl": 26
@@ -6611,7 +6611,7 @@
   "4427095": {
    "name": "DeMario Douglas",
    "pos": "WR",
-   "pts": 103.6,
+   "pts": 105.8,
    "team": 9,
    "keeperCost": 3,
    "nfl": 17
@@ -6644,7 +6644,7 @@
   "4428718": {
    "name": "Tre Tucker",
    "pos": "WR",
-   "pts": 126.2,
+   "pts": 129.6,
    "team": 0,
    "keeperCost": 0,
    "nfl": 13
@@ -6694,7 +6694,7 @@
   "4429086": {
    "name": "Michael Mayer",
    "pos": "TE",
-   "pts": 87.0,
+   "pts": 105.3,
    "team": 7,
    "keeperCost": 0,
    "nfl": 13
@@ -6777,7 +6777,7 @@
   "4430878": {
    "name": "Jaxon Smith-Njigba",
    "pos": "WR",
-   "pts": 320.41,
+   "pts": 325.21,
    "team": 8,
    "keeperCost": 62,
    "nfl": 26
@@ -6793,7 +6793,7 @@
   "4431431": {
    "name": "Corey Kiner",
    "pos": "RB",
-   "pts": 34.8,
+   "pts": 37.3,
    "team": 0,
    "keeperCost": 0,
    "nfl": 17
@@ -6856,7 +6856,7 @@
    "team": 7,
    "keeperCost": 8,
    "nfl": 13,
-   "injury": "QUESTIONABLE"
+   "injury": "OUT"
   },
   "4432708": {
    "name": "Marvin Harrison Jr.",
@@ -6928,7 +6928,7 @@
   "4569173": {
    "name": "Rhamondre Stevenson",
    "pos": "RB",
-   "pts": 149.2,
+   "pts": 159.2,
    "team": 7,
    "keeperCost": 9,
    "nfl": 17
@@ -7001,7 +7001,7 @@
   "4575131": {
    "name": "Jacory Croskey-Merritt",
    "pos": "RB",
-   "pts": 68.6,
+   "pts": 76.3,
    "team": 8,
    "keeperCost": 1,
    "nfl": 28
@@ -7050,7 +7050,7 @@
   "4612826": {
    "name": "Ladd McConkey",
    "pos": "WR",
-   "pts": 74.9,
+   "pts": 78.1,
    "team": 9,
    "keeperCost": 1,
    "nfl": 24
@@ -7115,7 +7115,7 @@
   "4685382": {
    "name": "Omarion Hampton",
    "pos": "RB",
-   "pts": 116.0,
+   "pts": 117.9,
    "team": 7,
    "keeperCost": 1,
    "nfl": 24
@@ -7139,7 +7139,7 @@
   "4685512": {
    "name": "Jadarian Price",
    "pos": "RB",
-   "pts": 46.8,
+   "pts": 47.3,
    "team": 7,
    "keeperCost": 4,
    "nfl": 26
@@ -7147,7 +7147,7 @@
   "4685702": {
    "name": "Quinshon Judkins",
    "pos": "RB",
-   "pts": 108.2,
+   "pts": 116.8,
    "team": 1,
    "keeperCost": 23,
    "nfl": 5
@@ -7188,7 +7188,7 @@
   "4686612": {
    "name": "Tre' Harris",
    "pos": "WR",
-   "pts": 72.2,
+   "pts": 77.3,
    "team": 0,
    "keeperCost": 0,
    "nfl": 24
@@ -7229,7 +7229,7 @@
   "4696044": {
    "name": "Kaelon Black",
    "pos": "RB",
-   "pts": 54.9,
+   "pts": 55.4,
    "team": 0,
    "keeperCost": 0,
    "nfl": 25
@@ -7240,7 +7240,8 @@
    "pts": 111.7,
    "team": 4,
    "keeperCost": 29,
-   "nfl": 19
+   "nfl": 19,
+   "injury": "QUESTIONABLE"
   },
   "4697745": {
    "name": "Tyler Loop",
@@ -7254,7 +7255,7 @@
   "4697815": {
    "name": "Rachaad White",
    "pos": "RB",
-   "pts": 77.9,
+   "pts": 78.5,
    "team": 0,
    "keeperCost": 0,
    "nfl": 28
@@ -7341,7 +7342,7 @@
    "team": 0,
    "keeperCost": 0,
    "nfl": 5,
-   "injury": "QUESTIONABLE"
+   "injury": "OUT"
   },
   "4832955": {
    "name": "Emmett Johnson",
@@ -7370,7 +7371,7 @@
   "4870653": {
    "name": "KC Concepcion",
    "pos": "WR",
-   "pts": 105.1,
+   "pts": 116.4,
    "team": 10,
    "keeperCost": 2,
    "nfl": 5
@@ -7429,7 +7430,7 @@
   "4890973": {
    "name": "Ashton Jeanty",
    "pos": "RB",
-   "pts": 180.6,
+   "pts": 194.4,
    "team": 1,
    "keeperCost": 41,
    "nfl": 13
@@ -7437,7 +7438,7 @@
   "5081397": {
    "name": "Dylan Sampson",
    "pos": "RB",
-   "pts": 39.1,
+   "pts": 45.2,
    "team": 0,
    "keeperCost": 0,
    "nfl": 5
@@ -7445,10 +7446,11 @@
   "5081432": {
    "name": "Antonio Williams",
    "pos": "WR",
-   "pts": 102.1,
+   "pts": 104.0,
    "team": 2,
    "keeperCost": 10,
-   "nfl": 28
+   "nfl": 28,
+   "injury": "QUESTIONABLE"
   },
   "5082424": {
    "name": "Dominic Zvada",
@@ -7461,7 +7463,7 @@
   "5083076": {
    "name": "Harold Fannin Jr.",
    "pos": "TE",
-   "pts": 121.4,
+   "pts": 128.3,
    "team": 9,
    "keeperCost": 10,
    "nfl": 5
