@@ -1,6 +1,6 @@
 {
  "seasonId": 2026,
- "syncedAt": "2026-12-03T16:25:44Z",
+ "syncedAt": "2026-12-04T10:58:56Z",
  "settings": {
   "teams": 10,
   "draftType": "AUCTION",
@@ -1484,8 +1484,8 @@
    14880,
    4259545,
    4685382,
-   4372016,
    4428331,
+   4372016,
    4576297,
    -16004,
    5081335,
@@ -1499,8 +1499,8 @@
   ],
   "3": [
    4426348,
-   4379399,
    4567048,
+   4379399,
    4262921,
    4248528,
    3040151,
@@ -1517,19 +1517,19 @@
   "4": [
    4361741,
    4430807,
-   4696981,
+   4569987,
    16737,
    4373678,
    4361050,
    -16016,
    5082424,
    4362619,
+   4832955,
    4047646,
    4047650,
-   4360761,
    4035538,
-   4832955,
-   4569618
+   4569618,
+   3916433
   ],
   "5": [
    4432577,
@@ -1550,8 +1550,8 @@
   ],
   "9": [
    3918298,
-   4429059,
-   4038815,
+   3929630,
+   4568490,
    4258173,
    4427095,
    5083076,
@@ -1559,44 +1559,44 @@
    2971573,
    4612826,
    4426515,
-   3929630,
    4431611,
-   4869645,
+   4429059,
+   4038815,
    4385690,
-   3128429
+   4723820
   ],
   "6": [
    3046779,
    3916148,
-   4569987,
+   4696981,
    4241389,
    4701936,
    4430027,
    -16025,
    3953687,
    2976212,
-   4429160,
    -16014,
+   4429160,
    4427366,
    16800,
-   3916433,
-   3116389
+   3116389,
+   4360761
   ],
   "10": [
    4036378,
-   4241416,
    4429096,
+   4241416,
    4362628,
    4361370,
    4361307,
    -16023,
    4686361,
    4685278,
+   3139477,
+   4688813,
    4362238,
    4239993,
-   4688813,
    4870653,
-   3139477,
    4608686
   ],
   "2": [
@@ -1614,43 +1614,115 @@
    4882093,
    4239996,
    4360248,
-   5081432
+   4360698
   ],
   "1": [
    2577417,
-   4890973,
-   4685702,
+   4596448,
+   4373626,
    4567750,
    4374302,
-   4723086,
-   -16020,
-   4567104,
-   4596448,
    4572680,
-   12483,
    -16026,
+   4567104,
    4426385,
+   12483,
+   4723086,
+   4890973,
+   4685702,
    4635008,
-   4373626
+   -16007
   ],
   "8": [
    4360310,
    4429795,
    4711533,
    4430878,
-   4871023,
+   4685472,
    4361411,
    -16027,
    3917232,
    4575131,
    4431459,
    4242335,
+   4871023,
    4880281,
-   4360438,
-   4685472
+   4360438
   ]
  },
  "transactions": [
+  {
+   "id": "5d65891c-2833-48c0-a2fa-96090ffcc302",
+   "week": 13,
+   "date": 1796317209673,
+   "type": "WAIVER",
+   "teamId": 9,
+   "bid": 1,
+   "items": [
+    {
+     "type": "ADD",
+     "playerId": 4568490
+    },
+    {
+     "type": "DROP",
+     "playerId": 3128429
+    }
+   ]
+  },
+  {
+   "id": "94dbd6ee-7def-418c-afd1-6939eba2663d",
+   "week": 13,
+   "date": 1796317209673,
+   "type": "WAIVER",
+   "teamId": 9,
+   "bid": 1,
+   "items": [
+    {
+     "type": "ADD",
+     "playerId": 4723820
+    },
+    {
+     "type": "DROP",
+     "playerId": 4869645
+    }
+   ]
+  },
+  {
+   "id": "5610db79-1162-45a4-9860-4dd9db4e67c6",
+   "week": 13,
+   "date": 1796317209673,
+   "type": "WAIVER",
+   "teamId": 2,
+   "bid": 1,
+   "items": [
+    {
+     "type": "ADD",
+     "playerId": 4360698
+    },
+    {
+     "type": "DROP",
+     "playerId": 5081432
+    }
+   ]
+  },
+  {
+   "id": "3870558d-19ee-42cd-afeb-42c0cd32e6d6",
+   "week": 13,
+   "date": 1796317209672,
+   "type": "WAIVER",
+   "teamId": 1,
+   "bid": 3,
+   "items": [
+    {
+     "type": "ADD",
+     "playerId": -16007
+    },
+    {
+     "type": "DROP",
+     "playerId": -16020
+    }
+   ]
+  },
   {
    "id": "dcb3fda2-b32c-4891-861b-ab1a4bc807b6",
    "week": 13,
@@ -5588,6 +5660,43 @@
   {
    "week": 13,
    "teams": [
+    4,
+    6
+   ],
+   "moves": [
+    {
+     "playerId": 4569987,
+     "name": "Jaylen Warren",
+     "pos": "RB",
+     "from": 6,
+     "to": 4
+    },
+    {
+     "playerId": 3916433,
+     "name": "Jakobi Meyers",
+     "pos": "WR",
+     "from": 6,
+     "to": 4
+    },
+    {
+     "playerId": 4696981,
+     "name": "Cam Skattebo",
+     "pos": "RB",
+     "from": 4,
+     "to": 6
+    },
+    {
+     "playerId": 4360761,
+     "name": "Michael Wilson",
+     "pos": "WR",
+     "from": 4,
+     "to": 6
+    }
+   ]
+  },
+  {
+   "week": 13,
+   "teams": [
     7,
     8
    ],
@@ -5607,16 +5716,16 @@
      "to": 7
     },
     {
-     "playerId": 3917232,
-     "name": "Tyler Bass",
-     "pos": "K",
+     "playerId": 4685472,
+     "name": "Tetairoa McMillan",
+     "pos": "WR",
      "from": 7,
      "to": 8
     },
     {
-     "playerId": 4685472,
-     "name": "Tetairoa McMillan",
-     "pos": "WR",
+     "playerId": 3917232,
+     "name": "Tyler Bass",
+     "pos": "K",
      "from": 7,
      "to": 8
     }
@@ -5716,8 +5825,8 @@
    "name": "Jets D/ST",
    "pos": "D/ST",
    "pts": 65.0,
-   "team": 1,
-   "keeperCost": 3,
+   "team": 0,
+   "keeperCost": 0,
    "nfl": 20
   },
   "-16019": {
@@ -5747,7 +5856,7 @@
   "-16014": {
    "name": "Rams D/ST",
    "pos": "D/ST",
-   "pts": 76.0,
+   "pts": 80.0,
    "team": 6,
    "keeperCost": 8,
    "nfl": 14
@@ -5755,7 +5864,7 @@
   "-16012": {
    "name": "Chiefs D/ST",
    "pos": "D/ST",
-   "pts": 78.0,
+   "pts": 86.0,
    "team": 0,
    "keeperCost": 0,
    "nfl": 12
@@ -5788,8 +5897,8 @@
    "name": "Broncos D/ST",
    "pos": "D/ST",
    "pts": 76.0,
-   "team": 0,
-   "keeperCost": 0,
+   "team": 1,
+   "keeperCost": 3,
    "nfl": 7
   },
   "-16005": {
@@ -5835,10 +5944,11 @@
   "12483": {
    "name": "Matthew Stafford",
    "pos": "QB",
-   "pts": 237.22,
+   "pts": 250.96,
    "team": 1,
    "keeperCost": 3,
-   "nfl": 14
+   "nfl": 14,
+   "injury": "QUESTIONABLE"
   },
   "14880": {
    "name": "Kirk Cousins",
@@ -5851,7 +5961,7 @@
   "15683": {
    "name": "Justin Tucker",
    "pos": "K",
-   "pts": 0.0,
+   "pts": 7.0,
    "team": 2,
    "keeperCost": 1,
    "nfl": 12
@@ -5867,7 +5977,7 @@
   "15847": {
    "name": "Travis Kelce",
    "pos": "TE",
-   "pts": 143.8,
+   "pts": 150.2,
    "team": 2,
    "keeperCost": 6,
    "nfl": 12
@@ -5977,7 +6087,8 @@
    "pts": 82.0,
    "team": 0,
    "keeperCost": 0,
-   "nfl": 26
+   "nfl": 26,
+   "injury": "QUESTIONABLE"
   },
   "3040151": {
    "name": "George Kittle",
@@ -6041,7 +6152,8 @@
    "pts": 68.0,
    "team": 0,
    "keeperCost": 0,
-   "nfl": 12
+   "nfl": 12,
+   "injury": "OUT"
   },
   "3116164": {
    "name": "Mike Gesicki",
@@ -6148,14 +6260,14 @@
    "name": "Courtland Sutton",
    "pos": "WR",
    "pts": 65.0,
-   "team": 9,
-   "keeperCost": 1,
+   "team": 0,
+   "keeperCost": 0,
    "nfl": 7
   },
   "3139477": {
    "name": "Patrick Mahomes",
    "pos": "QB",
-   "pts": 277.02,
+   "pts": 298.22,
    "team": 10,
    "keeperCost": 7,
    "nfl": 12
@@ -6207,8 +6319,7 @@
    "pts": 368.59,
    "team": 2,
    "keeperCost": 7,
-   "nfl": 4,
-   "injury": "QUESTIONABLE"
+   "nfl": 4
   },
   "3916148": {
    "name": "Tony Pollard",
@@ -6231,7 +6342,7 @@
    "name": "Jakobi Meyers",
    "pos": "WR",
    "pts": 106.5,
-   "team": 6,
+   "team": 4,
    "keeperCost": 3,
    "nfl": 30,
    "injury": "QUESTIONABLE"
@@ -6309,7 +6420,8 @@
    "pts": 17.6,
    "team": 0,
    "keeperCost": 0,
-   "nfl": 23
+   "nfl": 23,
+   "injury": "QUESTIONABLE"
   },
   "4036133": {
    "name": "T.J. Hockenson",
@@ -6377,7 +6489,8 @@
    "pts": 110.1,
    "team": 4,
    "keeperCost": 12,
-   "nfl": 23
+   "nfl": 23,
+   "injury": "QUESTIONABLE"
   },
   "4239993": {
    "name": "Tee Higgins",
@@ -6562,11 +6675,19 @@
    "nfl": 18,
    "injury": "OUT"
   },
+  "4360698": {
+   "name": "Joe Milton III",
+   "pos": "QB",
+   "pts": 66.74,
+   "team": 2,
+   "keeperCost": 1,
+   "nfl": 21
+  },
   "4360761": {
    "name": "Michael Wilson",
    "pos": "WR",
    "pts": 123.93,
-   "team": 4,
+   "team": 6,
    "keeperCost": 5,
    "nfl": 22,
    "injury": "INJURY_RESERVE"
@@ -6601,7 +6722,8 @@
    "pts": 100.6,
    "team": 8,
    "keeperCost": 1,
-   "nfl": 23
+   "nfl": 23,
+   "injury": "QUESTIONABLE"
   },
   "4361432": {
    "name": "Romeo Doubs",
@@ -6742,7 +6864,8 @@
    "pts": 214.8,
    "team": 3,
    "keeperCost": 3,
-   "nfl": 2
+   "nfl": 2,
+   "injury": "QUESTIONABLE"
   },
   "4385690": {
    "name": "Dalton Kincaid",
@@ -6828,7 +6951,7 @@
   "4428331": {
    "name": "Rashee Rice",
    "pos": "WR",
-   "pts": 94.6,
+   "pts": 103.8,
    "team": 7,
    "keeperCost": 48,
    "nfl": 12
@@ -6903,7 +7026,7 @@
   "4429096": {
    "name": "Blake Corum",
    "pos": "RB",
-   "pts": 146.0,
+   "pts": 160.0,
    "team": 10,
    "keeperCost": 3,
    "nfl": 14
@@ -6962,7 +7085,7 @@
   "4430737": {
    "name": "Kyren Williams",
    "pos": "RB",
-   "pts": 180.8,
+   "pts": 183.3,
    "team": 5,
    "keeperCost": 29,
    "nfl": 14
@@ -7096,7 +7219,7 @@
   "4567048": {
    "name": "Kenneth Walker III",
    "pos": "RB",
-   "pts": 203.4,
+   "pts": 222.4,
    "team": 3,
    "keeperCost": 9,
    "nfl": 12
@@ -7121,8 +7244,8 @@
    "name": "RJ Harvey",
    "pos": "RB",
    "pts": 69.4,
-   "team": 0,
-   "keeperCost": 0,
+   "team": 9,
+   "keeperCost": 1,
    "nfl": 7,
    "injury": "INJURY_RESERVE"
   },
@@ -7171,7 +7294,7 @@
    "name": "Jaylen Warren",
    "pos": "RB",
    "pts": 168.4,
-   "team": 6,
+   "team": 4,
    "keeperCost": 5,
    "nfl": 23
   },
@@ -7292,7 +7415,7 @@
   "4683062": {
    "name": "Xavier Worthy",
    "pos": "WR",
-   "pts": 78.6,
+   "pts": 87.1,
    "team": 0,
    "keeperCost": 0,
    "nfl": 12
@@ -7351,7 +7474,8 @@
    "pts": 47.3,
    "team": 7,
    "keeperCost": 4,
-   "nfl": 26
+   "nfl": 26,
+   "injury": "QUESTIONABLE"
   },
   "4685702": {
    "name": "Quinshon Judkins",
@@ -7406,7 +7530,7 @@
   "4688813": {
    "name": "Josh Downs",
    "pos": "WR",
-   "pts": 102.6,
+   "pts": 119.2,
    "team": 10,
    "keeperCost": 1,
    "nfl": 12
@@ -7448,7 +7572,7 @@
    "name": "Cam Skattebo",
    "pos": "RB",
    "pts": 111.7,
-   "team": 4,
+   "team": 6,
    "keeperCost": 29,
    "nfl": 19,
    "injury": "QUESTIONABLE"
@@ -7499,7 +7623,7 @@
   "4710855": {
    "name": "Konata Mumpfield",
    "pos": "WR",
-   "pts": 56.2,
+   "pts": 62.5,
    "team": 0,
    "keeperCost": 0,
    "nfl": 14
@@ -7510,8 +7634,7 @@
    "pts": 124.1,
    "team": 8,
    "keeperCost": 12,
-   "nfl": 15,
-   "injury": "QUESTIONABLE"
+   "nfl": 15
   },
   "4715355": {
    "name": "Darius Cooper",
@@ -7534,8 +7657,8 @@
    "name": "Omar Cooper Jr.",
    "pos": "WR",
    "pts": 69.6,
-   "team": 0,
-   "keeperCost": 0,
+   "team": 9,
+   "keeperCost": 1,
    "nfl": 20,
    "injury": "OUT"
   },
@@ -7559,7 +7682,7 @@
   "4832955": {
    "name": "Emmett Johnson",
    "pos": "RB",
-   "pts": 146.8,
+   "pts": 152.8,
    "team": 4,
    "keeperCost": 16,
    "nfl": 12
@@ -7576,8 +7699,8 @@
    "name": "Caleb Douglas",
    "pos": "WR",
    "pts": 85.6,
-   "team": 9,
-   "keeperCost": 1,
+   "team": 0,
+   "keeperCost": 0,
    "nfl": 15
   },
   "4870653": {
@@ -7668,8 +7791,8 @@
    "name": "Antonio Williams",
    "pos": "WR",
    "pts": 104.0,
-   "team": 2,
-   "keeperCost": 10,
+   "team": 0,
+   "keeperCost": 0,
    "nfl": 28,
    "injury": "OUT"
   },
@@ -8486,6 +8609,13 @@
      "playerId": 4360689,
      "name": "Tyler Shough",
      "status": "OUT"
+    }
+   ],
+   "9": [
+    {
+     "playerId": 4568490,
+     "name": "RJ Harvey",
+     "status": "INJURY_RESERVE"
     }
    ]
   }
