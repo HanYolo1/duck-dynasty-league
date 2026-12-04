@@ -1,6 +1,6 @@
 {
  "seasonId": 2026,
- "syncedAt": "2026-12-04T10:58:56Z",
+ "syncedAt": "2026-12-04T21:54:42Z",
  "settings": {
   "teams": 10,
   "draftType": "AUCTION",
@@ -1519,7 +1519,7 @@
    4430807,
    4569987,
    16737,
-   4373678,
+   3916433,
    4361050,
    -16016,
    5082424,
@@ -1529,7 +1529,7 @@
    4047650,
    4035538,
    4569618,
-   3916433
+   4373678
   ],
   "5": [
    4432577,
@@ -1555,7 +1555,7 @@
    4258173,
    4427095,
    5083076,
-   -16028,
+   -16021,
    2971573,
    4612826,
    4426515,
@@ -1585,36 +1585,36 @@
   "10": [
    4036378,
    4429096,
-   4241416,
+   4362238,
    4362628,
    4361370,
    4361307,
    -16023,
    4686361,
-   4685278,
+   4241416,
    3139477,
    4688813,
-   4362238,
    4239993,
+   4685278,
    4870653,
    4608686
   ],
   "2": [
-   3915511,
+   4360698,
    3117251,
    4361579,
    4426502,
-   4595348,
+   4431299,
    15847,
    -16034,
    15683,
    4426388,
    3043078,
-   4431299,
+   3915511,
    4882093,
+   4595348,
    4239996,
-   4360248,
-   4360698
+   4360248
   ],
   "1": [
    2577417,
@@ -1623,15 +1623,15 @@
    4567750,
    4374302,
    4572680,
-   -16026,
+   -16007,
    4567104,
    4426385,
    12483,
    4723086,
    4890973,
    4685702,
-   4635008,
-   -16007
+   -16026,
+   4635008
   ],
   "8": [
    4360310,
@@ -1639,7 +1639,7 @@
    4711533,
    4430878,
    4685472,
-   4361411,
+   3116164,
    -16027,
    3917232,
    4575131,
@@ -1647,10 +1647,61 @@
    4242335,
    4871023,
    4880281,
-   4360438
+   4360438,
+   4688380
   ]
  },
  "transactions": [
+  {
+   "id": "6260487e-63b9-494f-a012-49b008f39041",
+   "week": 13,
+   "date": 1796403613456,
+   "type": "WAIVER",
+   "teamId": 8,
+   "bid": 1,
+   "items": [
+    {
+     "type": "ADD",
+     "playerId": 4688380
+    }
+   ]
+  },
+  {
+   "id": "c6548a65-62d6-42dd-9d1c-485706e20c9b",
+   "week": 13,
+   "date": 1796403613456,
+   "type": "WAIVER",
+   "teamId": 8,
+   "bid": 1,
+   "items": [
+    {
+     "type": "ADD",
+     "playerId": 3116164
+    },
+    {
+     "type": "DROP",
+     "playerId": 4361411
+    }
+   ]
+  },
+  {
+   "id": "bf77bcf5-73b3-4dc8-a669-9c22b4883069",
+   "week": 13,
+   "date": 1796403613456,
+   "type": "WAIVER",
+   "teamId": 9,
+   "bid": 1,
+   "items": [
+    {
+     "type": "ADD",
+     "playerId": -16021
+    },
+    {
+     "type": "DROP",
+     "playerId": -16028
+    }
+   ]
+  },
   {
    "id": "5d65891c-2833-48c0-a2fa-96090ffcc302",
    "week": 13,
@@ -5769,8 +5820,8 @@
    "name": "Commanders D/ST",
    "pos": "D/ST",
    "pts": 69.0,
-   "team": 9,
-   "keeperCost": 1,
+   "team": 0,
+   "keeperCost": 0,
    "nfl": 28
   },
   "-16027": {
@@ -5817,8 +5868,8 @@
    "name": "Eagles D/ST",
    "pos": "D/ST",
    "pts": 35.0,
-   "team": 0,
-   "keeperCost": 0,
+   "team": 9,
+   "keeperCost": 1,
    "nfl": 21
   },
   "-16020": {
@@ -6038,8 +6089,7 @@
    "pts": 92.9,
    "team": 0,
    "keeperCost": 0,
-   "nfl": 29,
-   "injury": "QUESTIONABLE"
+   "nfl": 29
   },
   "2577417": {
    "name": "Dak Prescott",
@@ -6159,8 +6209,8 @@
    "name": "Mike Gesicki",
    "pos": "TE",
    "pts": 96.9,
-   "team": 0,
-   "keeperCost": 0,
+   "team": 8,
+   "keeperCost": 1,
    "nfl": 4
   },
   "3116165": {
@@ -6219,7 +6269,7 @@
    "team": 0,
    "keeperCost": 0,
    "nfl": 21,
-   "injury": "DOUBTFUL"
+   "injury": "OUT"
   },
   "3121422": {
    "name": "Terry McLaurin",
@@ -6254,7 +6304,7 @@
    "team": 3,
    "keeperCost": 8,
    "nfl": 25,
-   "injury": "QUESTIONABLE"
+   "injury": "OUT"
   },
   "3128429": {
    "name": "Courtland Sutton",
@@ -6319,7 +6369,8 @@
    "pts": 368.59,
    "team": 2,
    "keeperCost": 7,
-   "nfl": 4
+   "nfl": 4,
+   "injury": "QUESTIONABLE"
   },
   "3916148": {
    "name": "Tony Pollard",
@@ -6344,8 +6395,7 @@
    "pts": 106.5,
    "team": 4,
    "keeperCost": 3,
-   "nfl": 30,
-   "injury": "QUESTIONABLE"
+   "nfl": 30
   },
   "3917232": {
    "name": "Tyler Bass",
@@ -6377,8 +6427,7 @@
    "pts": 72.9,
    "team": 9,
    "keeperCost": 67,
-   "nfl": 21,
-   "injury": "QUESTIONABLE"
+   "nfl": 21
   },
   "3929645": {
    "name": "Juwan Johnson",
@@ -6386,8 +6435,7 @@
    "pts": 83.7,
    "team": 0,
    "keeperCost": 0,
-   "nfl": 18,
-   "injury": "QUESTIONABLE"
+   "nfl": 18
   },
   "3953687": {
    "name": "Brandon Aubrey",
@@ -6489,8 +6537,7 @@
    "pts": 110.1,
    "team": 4,
    "keeperCost": 12,
-   "nfl": 23,
-   "injury": "QUESTIONABLE"
+   "nfl": 23
   },
   "4239993": {
    "name": "Tee Higgins",
@@ -6720,8 +6767,8 @@
    "name": "Pat Freiermuth",
    "pos": "TE",
    "pts": 100.6,
-   "team": 8,
-   "keeperCost": 1,
+   "team": 0,
+   "keeperCost": 0,
    "nfl": 23,
    "injury": "QUESTIONABLE"
   },
@@ -6757,8 +6804,7 @@
    "pts": 285.66,
    "team": 4,
    "keeperCost": 5,
-   "nfl": 25,
-   "injury": "QUESTIONABLE"
+   "nfl": 25
   },
   "4362081": {
    "name": "Cameron Dicker",
@@ -6864,8 +6910,7 @@
    "pts": 214.8,
    "team": 3,
    "keeperCost": 3,
-   "nfl": 2,
-   "injury": "QUESTIONABLE"
+   "nfl": 2
   },
   "4385690": {
    "name": "Dalton Kincaid",
@@ -7080,7 +7125,7 @@
    "team": 5,
    "keeperCost": 1,
    "nfl": 30,
-   "injury": "QUESTIONABLE"
+   "injury": "OUT"
   },
   "4430737": {
    "name": "Kyren Williams",
@@ -7145,8 +7190,7 @@
    "pts": 25.3,
    "team": 0,
    "keeperCost": 0,
-   "nfl": 21,
-   "injury": "QUESTIONABLE"
+   "nfl": 21
   },
   "4431611": {
    "name": "Caleb Williams",
@@ -7171,7 +7215,7 @@
    "team": 3,
    "keeperCost": 7,
    "nfl": 30,
-   "injury": "QUESTIONABLE"
+   "injury": "OUT"
   },
   "4432665": {
    "name": "Brock Bowers",
@@ -7353,8 +7397,7 @@
    "pts": 52.1,
    "team": 0,
    "keeperCost": 0,
-   "nfl": 24,
-   "injury": "QUESTIONABLE"
+   "nfl": 24
   },
   "4596448": {
    "name": "Bucky Irving",
@@ -7527,6 +7570,14 @@
    "nfl": 24,
    "injury": "QUESTIONABLE"
   },
+  "4688380": {
+   "name": "Cam Ward",
+   "pos": "QB",
+   "pts": 227.05,
+   "team": 8,
+   "keeperCost": 1,
+   "nfl": 10
+  },
   "4688813": {
    "name": "Josh Downs",
    "pos": "WR",
@@ -7575,7 +7626,7 @@
    "team": 6,
    "keeperCost": 29,
    "nfl": 19,
-   "injury": "QUESTIONABLE"
+   "injury": "OUT"
   },
   "4697745": {
    "name": "Tyler Loop",
@@ -7709,8 +7760,7 @@
    "pts": 116.4,
    "team": 10,
    "keeperCost": 2,
-   "nfl": 5,
-   "injury": "QUESTIONABLE"
+   "nfl": 5
   },
   "4870795": {
    "name": "Makai Lemon",
@@ -7753,7 +7803,7 @@
    "team": 2,
    "keeperCost": 17,
    "nfl": 30,
-   "injury": "QUESTIONABLE"
+   "injury": "OUT"
   },
   "4887558": {
    "name": "Emanuel Wilson",
@@ -8616,6 +8666,13 @@
      "playerId": 4568490,
      "name": "RJ Harvey",
      "status": "INJURY_RESERVE"
+    }
+   ],
+   "6": [
+    {
+     "playerId": 4696981,
+     "name": "Cam Skattebo",
+     "status": "OUT"
     }
    ]
   }
