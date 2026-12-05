@@ -1,6 +1,6 @@
 {
  "seasonId": 2026,
- "syncedAt": "2026-12-04T21:54:42Z",
+ "syncedAt": "2026-12-05T03:30:28Z",
  "settings": {
   "teams": 10,
   "draftType": "AUCTION",
@@ -6459,8 +6459,7 @@
    "pts": 68.8,
    "team": 4,
    "keeperCost": 5,
-   "nfl": 34,
-   "injury": "QUESTIONABLE"
+   "nfl": 34
   },
   "4035687": {
    "name": "Michael Pittman Jr.",
@@ -6804,7 +6803,8 @@
    "pts": 285.66,
    "team": 4,
    "keeperCost": 5,
-   "nfl": 25
+   "nfl": 25,
+   "injury": "QUESTIONABLE"
   },
   "4362081": {
    "name": "Cameron Dicker",
@@ -6861,7 +6861,8 @@
    "pts": 52.2,
    "team": 7,
    "keeperCost": 10,
-   "nfl": 34
+   "nfl": 34,
+   "injury": "QUESTIONABLE"
   },
   "4371733": {
    "name": "Kenny Gainwell",
