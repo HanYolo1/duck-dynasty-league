@@ -1,6 +1,6 @@
 {
  "seasonId": 2026,
- "syncedAt": "2026-12-05T03:30:28Z",
+ "syncedAt": "2026-12-05T21:50:12Z",
  "settings": {
   "teams": 10,
   "draftType": "AUCTION",
@@ -1526,10 +1526,10 @@
    4362619,
    4832955,
    4047646,
-   4047650,
    4035538,
    4569618,
-   4373678
+   4373678,
+   4682648
   ],
   "5": [
    4432577,
@@ -1568,7 +1568,7 @@
   "6": [
    3046779,
    3916148,
-   4696981,
+   3116389,
    4241389,
    4701936,
    4430027,
@@ -1579,7 +1579,7 @@
    4429160,
    4427366,
    16800,
-   3116389,
+   4696981,
    4360761
   ],
   "10": [
@@ -1652,6 +1652,24 @@
   ]
  },
  "transactions": [
+  {
+   "id": "83222fcb-24ec-45b3-9a1f-d1894b259715",
+   "week": 13,
+   "date": 1796490014799,
+   "type": "WAIVER",
+   "teamId": 4,
+   "bid": 1,
+   "items": [
+    {
+     "type": "ADD",
+     "playerId": 4682648
+    },
+    {
+     "type": "DROP",
+     "playerId": 4047650
+    }
+   ]
+  },
   {
    "id": "6260487e-63b9-494f-a012-49b008f39041",
    "week": 13,
@@ -6137,8 +6155,7 @@
    "pts": 82.0,
    "team": 0,
    "keeperCost": 0,
-   "nfl": 26,
-   "injury": "QUESTIONABLE"
+   "nfl": 26
   },
   "3040151": {
    "name": "George Kittle",
@@ -6534,8 +6551,8 @@
    "name": "DK Metcalf",
    "pos": "WR",
    "pts": 110.1,
-   "team": 4,
-   "keeperCost": 12,
+   "team": 0,
+   "keeperCost": 0,
    "nfl": 23
   },
   "4239993": {
@@ -6612,7 +6629,7 @@
    "team": 0,
    "keeperCost": 0,
    "nfl": 6,
-   "injury": "QUESTIONABLE"
+   "injury": "OUT"
   },
   "4248528": {
    "name": "Christian Watson",
@@ -6778,7 +6795,7 @@
    "team": 0,
    "keeperCost": 0,
    "nfl": 17,
-   "injury": "INJURY_RESERVE"
+   "injury": "QUESTIONABLE"
   },
   "4361529": {
    "name": "Isiah Pacheco",
@@ -7292,7 +7309,7 @@
    "team": 9,
    "keeperCost": 1,
    "nfl": 7,
-   "injury": "INJURY_RESERVE"
+   "injury": "QUESTIONABLE"
   },
   "4569173": {
    "name": "Rhamondre Stevenson",
@@ -7448,6 +7465,14 @@
    "keeperCost": 0,
    "nfl": 29
   },
+  "4682648": {
+   "name": "Malachi Fields",
+   "pos": "WR",
+   "pts": 94.5,
+   "team": 4,
+   "keeperCost": 1,
+   "nfl": 19
+  },
   "4682745": {
    "name": "Jaylen Wright",
    "pos": "RB",
@@ -7519,7 +7544,7 @@
    "team": 7,
    "keeperCost": 4,
    "nfl": 26,
-   "injury": "QUESTIONABLE"
+   "injury": "OUT"
   },
   "4685702": {
    "name": "Quinshon Judkins",
@@ -7861,8 +7886,7 @@
    "pts": 132.3,
    "team": 9,
    "keeperCost": 10,
-   "nfl": 5,
-   "injury": "QUESTIONABLE"
+   "nfl": 5
   },
   "5083315": {
    "name": "Kenyon Sadiq",
