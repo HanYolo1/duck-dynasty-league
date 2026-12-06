@@ -1,6 +1,6 @@
 {
  "seasonId": 2026,
- "syncedAt": "2026-12-05T21:50:12Z",
+ "syncedAt": "2026-12-06T03:07:47Z",
  "settings": {
   "teams": 10,
   "draftType": "AUCTION",
@@ -1510,7 +1510,6 @@
    4432620,
    3126486,
    4685720,
-   4360635,
    4360569,
    4432773
   ],
@@ -1652,6 +1651,20 @@
   ]
  },
  "transactions": [
+  {
+   "id": "6d0af011-b4a1-449b-b431-adbfaebab17a",
+   "week": 13,
+   "date": 1796524092231,
+   "type": "DROP",
+   "teamId": 3,
+   "bid": 0,
+   "items": [
+    {
+     "type": "DROP",
+     "playerId": 4360635
+    }
+   ]
+  },
   {
    "id": "83222fcb-24ec-45b3-9a1f-d1894b259715",
    "week": 13,
@@ -6725,8 +6738,8 @@
    "name": "Chig Okonkwo",
    "pos": "TE",
    "pts": 68.7,
-   "team": 3,
-   "keeperCost": 1,
+   "team": 0,
+   "keeperCost": 0,
    "nfl": 28
   },
   "4360689": {
@@ -6820,8 +6833,7 @@
    "pts": 285.66,
    "team": 4,
    "keeperCost": 5,
-   "nfl": 25,
-   "injury": "QUESTIONABLE"
+   "nfl": 25
   },
   "4362081": {
    "name": "Cameron Dicker",
