@@ -2,7 +2,7 @@
  "seasonId": 2026,
  "scoringPeriodId": 13,
  "currentMatchupPeriod": 13,
- "syncedAt": "2026-12-06T23:15:44Z",
+ "syncedAt": "2026-12-07T04:33:15Z",
  "teams": [
   {
    "id": 1,
@@ -1135,10 +1135,10 @@
    "awayId": 3,
    "homePts": 0.0,
    "awayPts": 0.0,
-   "homeLive": 66.64,
-   "awayLive": 112.4,
-   "homeProj": 95.9,
-   "awayProj": 134.73,
+   "homeLive": 86.48,
+   "awayLive": 146.0,
+   "homeProj": 96.11,
+   "awayProj": 146.0,
    "homeWinProb": 1.0,
    "awayWinProb": 99.0
   },
@@ -1151,12 +1151,12 @@
    "awayId": 5,
    "homePts": 0.0,
    "awayPts": 0.0,
-   "homeLive": 112.37,
-   "awayLive": 46.7,
-   "homeProj": 125.66,
-   "awayProj": 101.99,
-   "homeWinProb": 81.0,
-   "awayWinProb": 19.0
+   "homeLive": 122.07,
+   "awayLive": 76.57,
+   "homeProj": 122.07,
+   "awayProj": 92.13,
+   "homeWinProb": 99.0,
+   "awayWinProb": 1.0
   },
   {
    "season": 2026,
@@ -1167,12 +1167,12 @@
    "awayId": 6,
    "homePts": 0.0,
    "awayPts": 0.0,
-   "homeLive": 105.56,
+   "homeLive": 130.98,
    "awayLive": 85.37,
-   "homeProj": 145.71,
+   "homeProj": 130.98,
    "awayProj": 115.8,
-   "homeWinProb": 89.0,
-   "awayWinProb": 11.0
+   "homeWinProb": 88.0,
+   "awayWinProb": 12.0
   },
   {
    "season": 2026,
@@ -1183,12 +1183,12 @@
    "awayId": 2,
    "homePts": 0.0,
    "awayPts": 0.0,
-   "homeLive": 108.91,
-   "awayLive": 84.64,
-   "homeProj": 128.15,
-   "awayProj": 111.68,
-   "homeWinProb": 86.0,
-   "awayWinProb": 14.0
+   "homeLive": 124.71,
+   "awayLive": 86.65,
+   "homeProj": 124.71,
+   "awayProj": 101.86,
+   "homeWinProb": 99.0,
+   "awayWinProb": 1.0
   },
   {
    "season": 2026,
@@ -1199,12 +1199,12 @@
    "awayId": 8,
    "homePts": 0.0,
    "awayPts": 0.0,
-   "homeLive": 85.2,
-   "awayLive": 108.96,
-   "homeProj": 131.57,
-   "awayProj": 144.2,
-   "homeWinProb": 30.0,
-   "awayWinProb": 70.0
+   "homeLive": 90.1,
+   "awayLive": 110.96,
+   "homeProj": 130.25,
+   "awayProj": 137.28,
+   "homeWinProb": 36.0,
+   "awayWinProb": 64.0
   },
   {
    "season": 2026,
