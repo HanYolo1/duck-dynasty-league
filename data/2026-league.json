@@ -1,6 +1,6 @@
 {
  "seasonId": 2026,
- "syncedAt": "2026-12-08T10:47:40Z",
+ "syncedAt": "2026-12-08T22:20:37Z",
  "settings": {
   "teams": 10,
   "draftType": "AUCTION",
@@ -1498,16 +1498,16 @@
   ],
   "5": [
    4432577,
-   4430737,
    3042519,
+   4047365,
    4241478,
    3915416,
    4036133,
    -16002,
    4689936,
-   4047365,
-   4426354,
    4695883,
+   4426354,
+   4430737,
    4870795,
    4430539,
    4686422,
@@ -1516,35 +1516,35 @@
   "6": [
    3046779,
    3916148,
-   3116389,
-   4241389,
+   4427366,
    4701936,
+   2976212,
    4430027,
    -16025,
    3953687,
-   2976212,
-   4429160,
-   -16014,
-   4427366,
-   16800,
    4696981,
+   4429160,
+   4241389,
+   -16014,
+   16800,
+   3116389,
    4360761
   ],
   "7": [
    14880,
    4259545,
    4685382,
-   4372016,
+   4429615,
    4428331,
-   4576297,
+   4432665,
    -16004,
    5081335,
    4569173,
-   4429615,
+   4372016,
    4360689,
    4366031,
    4870808,
-   4432665,
+   4576297,
    4879194
   ],
   "2": [
@@ -1602,12 +1602,12 @@
    3918298,
    3929630,
    4568490,
+   4612826,
    4258173,
-   4427095,
    5083076,
    -16021,
    2971573,
-   4612826,
+   4427095,
    4426515,
    4431611,
    4429059,
@@ -6334,7 +6334,7 @@
    "team": 0,
    "keeperCost": 0,
    "nfl": 21,
-   "injury": "OUT"
+   "injury": "QUESTIONABLE"
   },
   "3121422": {
    "name": "Terry McLaurin",
@@ -6369,7 +6369,7 @@
    "team": 3,
    "keeperCost": 8,
    "nfl": 25,
-   "injury": "OUT"
+   "injury": "QUESTIONABLE"
   },
   "3128429": {
    "name": "Courtland Sutton",
@@ -6607,7 +6607,7 @@
    "team": 10,
    "keeperCost": 18,
    "nfl": 4,
-   "injury": "OUT"
+   "injury": "QUESTIONABLE"
   },
   "4239996": {
    "name": "Travis Etienne Jr.",
@@ -7185,7 +7185,7 @@
    "team": 5,
    "keeperCost": 1,
    "nfl": 30,
-   "injury": "OUT"
+   "injury": "QUESTIONABLE"
   },
   "4430737": {
    "name": "Kyren Williams",
@@ -7277,7 +7277,7 @@
    "team": 3,
    "keeperCost": 7,
    "nfl": 30,
-   "injury": "OUT"
+   "injury": "QUESTIONABLE"
   },
   "4432665": {
    "name": "Brock Bowers",
@@ -7286,7 +7286,7 @@
    "team": 7,
    "keeperCost": 8,
    "nfl": 13,
-   "injury": "OUT"
+   "injury": "QUESTIONABLE"
   },
   "4432708": {
    "name": "Marvin Harrison Jr.",
@@ -7626,7 +7626,7 @@
    "team": 0,
    "keeperCost": 0,
    "nfl": 11,
-   "injury": "OUT"
+   "injury": "QUESTIONABLE"
   },
   "4686612": {
    "name": "Tre' Harris",
@@ -7692,7 +7692,7 @@
    "team": 6,
    "keeperCost": 29,
    "nfl": 19,
-   "injury": "OUT"
+   "injury": "QUESTIONABLE"
   },
   "4697745": {
    "name": "Tyler Loop",
@@ -7777,7 +7777,7 @@
    "team": 9,
    "keeperCost": 1,
    "nfl": 20,
-   "injury": "OUT"
+   "injury": "QUESTIONABLE"
   },
   "4819231": {
    "name": "Kaleb Johnson",
@@ -7875,7 +7875,7 @@
    "team": 2,
    "keeperCost": 17,
    "nfl": 30,
-   "injury": "OUT"
+   "injury": "QUESTIONABLE"
   },
   "4887558": {
    "name": "Emanuel Wilson",
