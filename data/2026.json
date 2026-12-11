@@ -2,7 +2,7 @@
  "seasonId": 2026,
  "scoringPeriodId": 14,
  "currentMatchupPeriod": 14,
- "syncedAt": "2026-12-11T07:03:23Z",
+ "syncedAt": "2026-12-11T14:54:05Z",
  "teams": [
   {
    "id": 1,
@@ -50,7 +50,7 @@
    "streakLength": 1,
    "playoffSeed": 5,
    "rankCalculatedFinal": 0,
-   "playoffPct": 95.2
+   "playoffPct": 97.0
   },
   {
    "id": 4,
@@ -66,7 +66,7 @@
    "streakLength": 2,
    "playoffSeed": 4,
    "rankCalculatedFinal": 0,
-   "playoffPct": 93.2
+   "playoffPct": 96.9
   },
   {
    "id": 5,
@@ -114,7 +114,7 @@
    "streakLength": 1,
    "playoffSeed": 7,
    "rankCalculatedFinal": 0,
-   "playoffPct": 30.1
+   "playoffPct": 22.0
   },
   {
    "id": 8,
@@ -130,7 +130,7 @@
    "streakLength": 1,
    "playoffSeed": 6,
    "rankCalculatedFinal": 0,
-   "playoffPct": 81.6
+   "playoffPct": 84.1
   },
   {
    "id": 9,
