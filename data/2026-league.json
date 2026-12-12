@@ -1,6 +1,6 @@
 {
  "seasonId": 2026,
- "syncedAt": "2026-12-11T07:03:24Z",
+ "syncedAt": "2026-12-12T07:00:00Z",
  "settings": {
   "teams": 10,
   "draftType": "AUCTION",
@@ -1491,11 +1491,11 @@
    3150744,
    4702555,
    4360569,
-   4426348,
    4432620,
    3126486,
    4047650,
-   15818
+   15818,
+   4710855
   ],
   "5": [
    4432577,
@@ -1574,13 +1574,13 @@
    4361050,
    -16016,
    5082424,
-   4373678,
+   5081397,
    4047646,
    4035538,
    4832955,
+   4373678,
    3916433,
-   4682648,
-   5081397
+   4682648
   ],
   "8": [
    4688380,
@@ -1652,6 +1652,24 @@
   ]
  },
  "transactions": [
+  {
+   "id": "9fe2a421-4dea-4245-bb92-ab6b48da0c81",
+   "week": 14,
+   "date": 1797008403224,
+   "type": "WAIVER",
+   "teamId": 3,
+   "bid": 1,
+   "items": [
+    {
+     "type": "ADD",
+     "playerId": 4710855
+    },
+    {
+     "type": "DROP",
+     "playerId": 4426348
+    }
+   ]
+  },
   {
    "id": "63d4dc36-f46b-4d69-a677-3d4c2945a980",
    "week": 14,
@@ -6567,7 +6585,7 @@
    "team": 0,
    "keeperCost": 0,
    "nfl": 21,
-   "injury": "QUESTIONABLE"
+   "injury": "OUT"
   },
   "3121422": {
    "name": "Terry McLaurin",
@@ -6884,8 +6902,7 @@
    "pts": 147.1,
    "team": 5,
    "keeperCost": 22,
-   "nfl": 21,
-   "injury": "QUESTIONABLE"
+   "nfl": 21
   },
   "4241985": {
    "name": "J.K. Dobbins",
@@ -6918,8 +6935,7 @@
    "pts": 242.4,
    "team": 3,
    "keeperCost": 3,
-   "nfl": 9,
-   "injury": "QUESTIONABLE"
+   "nfl": 9
   },
   "4249087": {
    "name": "Matt Gay",
@@ -7231,8 +7247,8 @@
    "name": "Jayden Daniels",
    "pos": "QB",
    "pts": 208.02,
-   "team": 3,
-   "keeperCost": 19,
+   "team": 0,
+   "keeperCost": 0,
    "nfl": 28
   },
   "4426354": {
@@ -7431,8 +7447,7 @@
    "pts": 183.3,
    "team": 5,
    "keeperCost": 29,
-   "nfl": 14,
-   "injury": "QUESTIONABLE"
+   "nfl": 14
   },
   "4430807": {
    "name": "Bijan Robinson",
@@ -7685,8 +7700,7 @@
    "pts": 184.1,
    "team": 2,
    "keeperCost": 20,
-   "nfl": 19,
-   "injury": "QUESTIONABLE"
+   "nfl": 19
   },
   "4596334": {
    "name": "Keaton Mitchell",
@@ -7840,7 +7854,7 @@
    "team": 1,
    "keeperCost": 23,
    "nfl": 5,
-   "injury": "QUESTIONABLE"
+   "injury": "OUT"
   },
   "4685720": {
    "name": "Bryce Young",
@@ -7939,8 +7953,7 @@
    "pts": 111.7,
    "team": 6,
    "keeperCost": 29,
-   "nfl": 19,
-   "injury": "QUESTIONABLE"
+   "nfl": 19
   },
   "4697745": {
    "name": "Tyler Loop",
@@ -7965,8 +7978,7 @@
    "pts": 221.4,
    "team": 6,
    "keeperCost": 3,
-   "nfl": 9,
-   "injury": "QUESTIONABLE"
+   "nfl": 9
   },
   "4702555": {
    "name": "Jonah Coleman",
@@ -7989,8 +8001,8 @@
    "name": "Konata Mumpfield",
    "pos": "WR",
    "pts": 62.5,
-   "team": 0,
-   "keeperCost": 0,
+   "team": 3,
+   "keeperCost": 1,
    "nfl": 14
   },
   "4711533": {
@@ -8000,7 +8012,7 @@
    "team": 8,
    "keeperCost": 12,
    "nfl": 15,
-   "injury": "QUESTIONABLE"
+   "injury": "DOUBTFUL"
   },
   "4715355": {
    "name": "Darius Cooper",
@@ -8041,8 +8053,7 @@
    "pts": 111.2,
    "team": 6,
    "keeperCost": 3,
-   "nfl": 5,
-   "injury": "QUESTIONABLE"
+   "nfl": 5
   },
   "4832955": {
    "name": "Emmett Johnson",
@@ -8074,8 +8085,7 @@
    "pts": 135.8,
    "team": 10,
    "keeperCost": 2,
-   "nfl": 5,
-   "injury": "QUESTIONABLE"
+   "nfl": 5
   },
   "4870795": {
    "name": "Makai Lemon",
@@ -8133,8 +8143,7 @@
    "pts": 87.0,
    "team": 0,
    "keeperCost": 0,
-   "nfl": 26,
-   "injury": "QUESTIONABLE"
+   "nfl": 26
   },
   "4890973": {
    "name": "Ashton Jeanty",
@@ -8191,8 +8200,7 @@
    "pts": 143.4,
    "team": 9,
    "keeperCost": 10,
-   "nfl": 5,
-   "injury": "QUESTIONABLE"
+   "nfl": 5
   },
   "5083315": {
    "name": "Kenyon Sadiq",
