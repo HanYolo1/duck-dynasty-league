@@ -1,6 +1,6 @@
 {
  "seasonId": 2026,
- "syncedAt": "2026-12-12T07:00:00Z",
+ "syncedAt": "2026-12-13T05:34:08Z",
  "settings": {
   "teams": 10,
   "draftType": "AUCTION",
@@ -1576,11 +1576,11 @@
    5082424,
    5081397,
    4047646,
-   4035538,
    4832955,
    4373678,
    3916433,
-   4682648
+   4682648,
+   4608686
   ],
   "8": [
    4688380,
@@ -1652,6 +1652,24 @@
   ]
  },
  "transactions": [
+  {
+   "id": "c06a0dc2-bd56-48a1-bd2c-929199601cb0",
+   "week": 14,
+   "date": 1797094817548,
+   "type": "WAIVER",
+   "teamId": 4,
+   "bid": 1,
+   "items": [
+    {
+     "type": "ADD",
+     "playerId": 4608686
+    },
+    {
+     "type": "DROP",
+     "playerId": 4035538
+    }
+   ]
+  },
   {
    "id": "9fe2a421-4dea-4245-bb92-ab6b48da0c81",
    "week": 14,
@@ -6710,8 +6728,7 @@
    "pts": 123.8,
    "team": 4,
    "keeperCost": 3,
-   "nfl": 30,
-   "injury": "QUESTIONABLE"
+   "nfl": 30
   },
   "3917232": {
    "name": "Tyler Bass",
@@ -6773,8 +6790,8 @@
    "name": "David Montgomery",
    "pos": "RB",
    "pts": 76.7,
-   "team": 4,
-   "keeperCost": 5,
+   "team": 0,
+   "keeperCost": 0,
    "nfl": 34,
    "injury": "INJURY_RESERVE"
   },
@@ -7101,7 +7118,7 @@
    "team": 0,
    "keeperCost": 0,
    "nfl": 8,
-   "injury": "INJURY_RESERVE"
+   "injury": "QUESTIONABLE"
   },
   "4361579": {
    "name": "Javonte Williams",
@@ -7349,7 +7366,7 @@
    "team": 0,
    "keeperCost": 0,
    "nfl": 21,
-   "injury": "INJURY_RESERVE"
+   "injury": "QUESTIONABLE"
   },
   "4429023": {
    "name": "MarShawn Lloyd",
@@ -7529,7 +7546,7 @@
    "team": 3,
    "keeperCost": 7,
    "nfl": 30,
-   "injury": "QUESTIONABLE"
+   "injury": "OUT"
   },
   "4432665": {
    "name": "Brock Bowers",
@@ -7738,8 +7755,8 @@
    "name": "Kyle Monangai",
    "pos": "RB",
    "pts": 88.8,
-   "team": 0,
-   "keeperCost": 0,
+   "team": 4,
+   "keeperCost": 1,
    "nfl": 3
   },
   "4612826": {
@@ -7887,7 +7904,7 @@
    "team": 0,
    "keeperCost": 0,
    "nfl": 11,
-   "injury": "QUESTIONABLE"
+   "injury": "OUT"
   },
   "4686612": {
    "name": "Tre' Harris",
