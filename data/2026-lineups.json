@@ -1,6 +1,6 @@
 {
  "seasonId": 2026,
- "syncedAt": "2026-12-13T05:34:07Z",
+ "syncedAt": "2026-12-14T07:01:28Z",
  "slots": {
   "QB": 0,
   "RB": 2,
@@ -19532,8 +19532,8 @@
   },
   "14": {
    "3": {
-    "actual": 15.3,
-    "best": 26.3,
+    "actual": 130.13,
+    "best": 133.93,
     "players": [
      {
       "id": 4685720,
@@ -19541,7 +19541,7 @@
       "pos": "QB",
       "slot": 0,
       "nfl": 29,
-      "pts": 0.0,
+      "pts": 36.93,
       "proj": 23.6,
       "opt": 1
      },
@@ -19551,7 +19551,7 @@
       "pos": "RB",
       "slot": 2,
       "nfl": 2,
-      "pts": 0.0,
+      "pts": 26.7,
       "proj": 18.1,
       "opt": 1
      },
@@ -19561,8 +19561,17 @@
       "pos": "RB",
       "slot": 2,
       "nfl": 12,
-      "pts": 0.0,
-      "proj": 22.55,
+      "pts": 10.5,
+      "proj": 22.55
+     },
+     {
+      "id": 4248528,
+      "name": "Christian Watson",
+      "pos": "WR",
+      "slot": 4,
+      "nfl": 9,
+      "pts": 16.8,
+      "proj": 15.09,
       "opt": 1
      },
      {
@@ -19576,21 +19585,12 @@
       "opt": 1
      },
      {
-      "id": 4248528,
-      "name": "Christian Watson",
-      "pos": "WR",
-      "slot": 4,
-      "nfl": 9,
-      "pts": 0.0,
-      "proj": 15.09
-     },
-     {
       "id": 3040151,
       "name": "George Kittle",
       "pos": "TE",
       "slot": 6,
       "nfl": 25,
-      "pts": 0.0,
+      "pts": 11.0,
       "proj": 13.95,
       "opt": 1
      },
@@ -19610,7 +19610,7 @@
       "pos": "K",
       "slot": 17,
       "nfl": 27,
-      "pts": 0.0,
+      "pts": 2.0,
       "proj": 7.49,
       "opt": 1
      },
@@ -19620,8 +19620,18 @@
       "pos": "RB",
       "slot": 23,
       "nfl": 7,
-      "pts": 0.0,
+      "pts": 10.9,
       "proj": 16.89
+     },
+     {
+      "id": 3126486,
+      "name": "Deebo Samuel Sr.",
+      "pos": "WR",
+      "slot": 20,
+      "nfl": 25,
+      "pts": 14.2,
+      "proj": 12.55,
+      "opt": 1
      },
      {
       "id": 4360569,
@@ -19634,23 +19644,31 @@
       "opt": 1
      },
      {
+      "id": 4710855,
+      "name": "Konata Mumpfield",
+      "pos": "WR",
+      "slot": 20,
+      "nfl": 14,
+      "pts": 9.7,
+      "proj": 9.52
+     },
+     {
+      "id": 15818,
+      "name": "Keenan Allen",
+      "pos": "WR",
+      "slot": 20,
+      "nfl": 25,
+      "pts": 5.9,
+      "proj": 8.53
+     },
+     {
       "id": 4432620,
       "name": "Parker Washington",
       "pos": "WR",
       "slot": 20,
       "nfl": 30,
       "pts": 0.0,
-      "proj": 0.0,
-      "opt": 1
-     },
-     {
-      "id": 3126486,
-      "name": "Deebo Samuel Sr.",
-      "pos": "WR",
-      "slot": 20,
-      "nfl": 25,
-      "pts": 0.0,
-      "proj": 12.55
+      "proj": 0.0
      },
      {
       "id": 4047650,
@@ -19660,30 +19678,12 @@
       "nfl": 23,
       "pts": 0.0,
       "proj": 10.26
-     },
-     {
-      "id": 15818,
-      "name": "Keenan Allen",
-      "pos": "WR",
-      "slot": 20,
-      "nfl": 25,
-      "pts": 0.0,
-      "proj": 8.53
-     },
-     {
-      "id": 4710855,
-      "name": "Konata Mumpfield",
-      "pos": "WR",
-      "slot": 20,
-      "nfl": 14,
-      "pts": 0.0,
-      "proj": 9.52
      }
     ]
    },
    "5": {
-    "actual": 19.5,
-    "best": 19.5,
+    "actual": 97.86,
+    "best": 106.56,
     "players": [
      {
       "id": 4432577,
@@ -19691,8 +19691,18 @@
       "pos": "QB",
       "slot": 0,
       "nfl": 34,
-      "pts": 0.0,
+      "pts": 21.26,
       "proj": 25.43,
+      "opt": 1
+     },
+     {
+      "id": 4047365,
+      "name": "Josh Jacobs",
+      "pos": "RB",
+      "slot": 2,
+      "nfl": 9,
+      "pts": 18.1,
+      "proj": 15.82,
       "opt": 1
      },
      {
@@ -19706,13 +19716,14 @@
       "opt": 1
      },
      {
-      "id": 4047365,
-      "name": "Josh Jacobs",
-      "pos": "RB",
-      "slot": 2,
-      "nfl": 9,
-      "pts": 0.0,
-      "proj": 15.82
+      "id": 3915416,
+      "name": "DJ Moore",
+      "pos": "WR",
+      "slot": 4,
+      "nfl": 2,
+      "pts": 20.0,
+      "proj": 12.59,
+      "opt": 1
      },
      {
       "id": 4241478,
@@ -19721,18 +19732,7 @@
       "slot": 4,
       "nfl": 21,
       "pts": 0.0,
-      "proj": 19.02,
-      "opt": 1
-     },
-     {
-      "id": 3915416,
-      "name": "DJ Moore",
-      "pos": "WR",
-      "slot": 4,
-      "nfl": 2,
-      "pts": 0.0,
-      "proj": 12.59,
-      "opt": 1
+      "proj": 19.02
      },
      {
       "id": 4036133,
@@ -19750,7 +19750,7 @@
       "pos": "D/ST",
       "slot": 16,
       "nfl": 2,
-      "pts": 0.0,
+      "pts": -6.0,
       "proj": 5.65,
       "opt": 1
      },
@@ -19760,7 +19760,7 @@
       "pos": "K",
       "slot": 17,
       "nfl": 8,
-      "pts": 0.0,
+      "pts": 8.0,
       "proj": 9.87,
       "opt": 1
      },
@@ -19770,27 +19770,8 @@
       "pos": "WR",
       "slot": 23,
       "nfl": 29,
-      "pts": 0.0,
-      "proj": 11.46
-     },
-     {
-      "id": 4426354,
-      "name": "George Pickens",
-      "pos": "WR",
-      "slot": 20,
-      "nfl": 6,
-      "pts": 0.0,
-      "proj": 0.0,
-      "opt": 1
-     },
-     {
-      "id": 4430737,
-      "name": "Kyren Williams",
-      "pos": "RB",
-      "slot": 20,
-      "nfl": 14,
-      "pts": 0.0,
-      "proj": 12.31,
+      "pts": 17.0,
+      "proj": 11.57,
       "opt": 1
      },
      {
@@ -19799,8 +19780,27 @@
       "pos": "WR",
       "slot": 20,
       "nfl": 21,
+      "pts": 8.7,
+      "proj": 7.99,
+      "opt": 1
+     },
+     {
+      "id": 4430737,
+      "name": "Kyren Williams",
+      "pos": "RB",
+      "slot": 20,
+      "nfl": 14,
+      "pts": 3.5,
+      "proj": 12.31
+     },
+     {
+      "id": 4426354,
+      "name": "George Pickens",
+      "pos": "WR",
+      "slot": 20,
+      "nfl": 6,
       "pts": 0.0,
-      "proj": 7.99
+      "proj": 0.0
      },
      {
       "id": 4430539,
@@ -19809,7 +19809,7 @@
       "slot": 20,
       "nfl": 30,
       "pts": 0.0,
-      "proj": 7.93
+      "proj": 7.86
      },
      {
       "id": 3916387,
@@ -19832,8 +19832,8 @@
     ]
    },
    "6": {
-    "actual": 0.0,
-    "best": 0.0,
+    "actual": 134.44,
+    "best": 137.44,
     "players": [
      {
       "id": 3046779,
@@ -19841,8 +19841,8 @@
       "pos": "QB",
       "slot": 0,
       "nfl": 8,
-      "pts": 0.0,
-      "proj": 27.45,
+      "pts": 31.84,
+      "proj": 29.21,
       "opt": 1
      },
      {
@@ -19851,7 +19851,7 @@
       "pos": "RB",
       "slot": 2,
       "nfl": 10,
-      "pts": 0.0,
+      "pts": 24.8,
       "proj": 17.41,
       "opt": 1
      },
@@ -19861,7 +19861,7 @@
       "pos": "RB",
       "slot": 2,
       "nfl": 20,
-      "pts": 0.0,
+      "pts": 8.6,
       "proj": 12.84,
       "opt": 1
      },
@@ -19871,7 +19871,7 @@
       "pos": "WR",
       "slot": 4,
       "nfl": 9,
-      "pts": 0.0,
+      "pts": 25.4,
       "proj": 17.67,
       "opt": 1
      },
@@ -19881,8 +19881,9 @@
       "pos": "WR",
       "slot": 4,
       "nfl": 28,
-      "pts": 0.0,
-      "proj": 10.81
+      "pts": 8.8,
+      "proj": 10.81,
+      "opt": 1
      },
      {
       "id": 4430027,
@@ -19890,8 +19891,8 @@
       "pos": "TE",
       "slot": 6,
       "nfl": 8,
-      "pts": 0.0,
-      "proj": 11.42,
+      "pts": 5.8,
+      "proj": 12.75,
       "opt": 1
      },
      {
@@ -19900,8 +19901,8 @@
       "pos": "D/ST",
       "slot": 16,
       "nfl": 25,
-      "pts": 0.0,
-      "proj": 5.74,
+      "pts": 11.0,
+      "proj": 5.76,
       "opt": 1
      },
      {
@@ -19910,8 +19911,9 @@
       "pos": "K",
       "slot": 17,
       "nfl": 20,
-      "pts": 0.0,
-      "proj": 9.34
+      "pts": 15.0,
+      "proj": 9.34,
+      "opt": 1
      },
      {
       "id": 4832800,
@@ -19919,8 +19921,18 @@
       "pos": "WR",
       "slot": 23,
       "nfl": 5,
-      "pts": 0.0,
+      "pts": 3.2,
       "proj": 11.49
+     },
+     {
+      "id": 4696981,
+      "name": "Cam Skattebo",
+      "pos": "RB",
+      "slot": 20,
+      "nfl": 19,
+      "pts": 6.2,
+      "proj": 8.59,
+      "opt": 1
      },
      {
       "id": 4429160,
@@ -19929,8 +19941,7 @@
       "slot": 20,
       "nfl": 15,
       "pts": 0.0,
-      "proj": 0.0,
-      "opt": 1
+      "proj": 0.0
      },
      {
       "id": 4241389,
@@ -19939,8 +19950,7 @@
       "slot": 20,
       "nfl": 6,
       "pts": 0.0,
-      "proj": 0.0,
-      "opt": 1
+      "proj": 0.0
      },
      {
       "id": 3953687,
@@ -19949,8 +19959,7 @@
       "slot": 20,
       "nfl": 6,
       "pts": 0.0,
-      "proj": 0.0,
-      "opt": 1
+      "proj": 0.0
      },
      {
       "id": 16800,
@@ -19960,15 +19969,6 @@
       "nfl": 14,
       "pts": 0.0,
       "proj": 0.0
-     },
-     {
-      "id": 4696981,
-      "name": "Cam Skattebo",
-      "pos": "RB",
-      "slot": 20,
-      "nfl": 19,
-      "pts": 0.0,
-      "proj": 8.59
      },
      {
       "id": 4360761,
@@ -19982,8 +19982,8 @@
     ]
    },
    "7": {
-    "actual": 18.04,
-    "best": 18.04,
+    "actual": 88.14,
+    "best": 92.34,
     "players": [
      {
       "id": 14880,
@@ -19996,23 +19996,24 @@
       "opt": 1
      },
      {
-      "id": 4259545,
-      "name": "D'Andre Swift",
-      "pos": "RB",
-      "slot": 2,
-      "nfl": 3,
-      "pts": 0.0,
-      "proj": 15.47,
-      "opt": 1
-     },
-     {
       "id": 4685382,
       "name": "Omarion Hampton",
       "pos": "RB",
       "slot": 2,
       "nfl": 24,
-      "pts": 0.0,
-      "proj": 16.38
+      "pts": 12.9,
+      "proj": 16.4,
+      "opt": 1
+     },
+     {
+      "id": 4912274,
+      "name": "Sione Vaki",
+      "pos": "RB",
+      "slot": 2,
+      "nfl": 8,
+      "pts": 6.4,
+      "proj": 17.08,
+      "opt": 1
      },
      {
       "id": 4429615,
@@ -20020,7 +20021,7 @@
       "pos": "WR",
       "slot": 4,
       "nfl": 33,
-      "pts": 0.0,
+      "pts": 22.8,
       "proj": 14.83,
       "opt": 1
      },
@@ -20030,7 +20031,7 @@
       "pos": "WR",
       "slot": 4,
       "nfl": 12,
-      "pts": 0.0,
+      "pts": 5.5,
       "proj": 10.65
      },
      {
@@ -20039,7 +20040,7 @@
       "pos": "TE",
       "slot": 6,
       "nfl": 13,
-      "pts": 0.0,
+      "pts": 8.5,
       "proj": 16.36,
       "opt": 1
      },
@@ -20049,7 +20050,7 @@
       "pos": "D/ST",
       "slot": 16,
       "nfl": 34,
-      "pts": 0.0,
+      "pts": 5.0,
       "proj": 5.42,
       "opt": 1
      },
@@ -20059,7 +20060,7 @@
       "pos": "K",
       "slot": 17,
       "nfl": 28,
-      "pts": 0.0,
+      "pts": 9.0,
       "proj": 8.56,
       "opt": 1
      },
@@ -20079,8 +20080,8 @@
       "pos": "WR",
       "slot": 20,
       "nfl": 7,
-      "pts": 0.0,
-      "proj": 9.89,
+      "pts": 9.7,
+      "proj": 9.9,
       "opt": 1
      },
      {
@@ -20089,9 +20090,26 @@
       "pos": "WR",
       "slot": 20,
       "nfl": 34,
+      "pts": 6.0,
+      "proj": 8.9
+     },
+     {
+      "id": 4576297,
+      "name": "AJ Barner",
+      "pos": "TE",
+      "slot": 20,
+      "nfl": 26,
+      "pts": 2.0,
+      "proj": 8.65
+     },
+     {
+      "id": 4259545,
+      "name": "D'Andre Swift",
+      "pos": "RB",
+      "slot": 20,
+      "nfl": 3,
       "pts": 0.0,
-      "proj": 8.9,
-      "opt": 1
+      "proj": 0.0
      },
      {
       "id": 4870808,
@@ -20103,37 +20121,19 @@
       "proj": 0.0
      },
      {
-      "id": 4576297,
-      "name": "AJ Barner",
-      "pos": "TE",
-      "slot": 20,
-      "nfl": 26,
-      "pts": 0.0,
-      "proj": 8.65
-     },
-     {
       "id": 4879194,
       "name": "Josh Cameron",
       "pos": "WR",
       "slot": 20,
       "nfl": 30,
       "pts": 0.0,
-      "proj": 9.88
-     },
-     {
-      "id": 4912274,
-      "name": "Sione Vaki",
-      "pos": "RB",
-      "slot": 20,
-      "nfl": 8,
-      "pts": 0.0,
-      "proj": 6.16
+      "proj": 9.77
      }
     ]
    },
    "2": {
-    "actual": 0.0,
-    "best": 0.0,
+    "actual": 158.28,
+    "best": 167.88,
     "players": [
      {
       "id": 3915511,
@@ -20141,7 +20141,7 @@
       "pos": "QB",
       "slot": 0,
       "nfl": 4,
-      "pts": 0.0,
+      "pts": 19.68,
       "proj": 26.07,
       "opt": 1
      },
@@ -20151,7 +20151,7 @@
       "pos": "RB",
       "slot": 2,
       "nfl": 25,
-      "pts": 0.0,
+      "pts": 13.6,
       "proj": 19.01,
       "opt": 1
      },
@@ -20161,9 +20161,8 @@
       "pos": "RB",
       "slot": 2,
       "nfl": 33,
-      "pts": 0.0,
-      "proj": 16.88,
-      "opt": 1
+      "pts": 8.6,
+      "proj": 16.88
      },
      {
       "id": 4426388,
@@ -20171,8 +20170,8 @@
       "pos": "WR",
       "slot": 4,
       "nfl": 8,
-      "pts": 0.0,
-      "proj": 14.36,
+      "pts": 34.5,
+      "proj": 15.18,
       "opt": 1
      },
      {
@@ -20181,7 +20180,7 @@
       "pos": "WR",
       "slot": 4,
       "nfl": 1,
-      "pts": 0.0,
+      "pts": 29.6,
       "proj": 14.23,
       "opt": 1
      },
@@ -20191,7 +20190,7 @@
       "pos": "TE",
       "slot": 6,
       "nfl": 12,
-      "pts": 0.0,
+      "pts": 26.0,
       "proj": 11.3,
       "opt": 1
      },
@@ -20201,7 +20200,7 @@
       "pos": "D/ST",
       "slot": 16,
       "nfl": 5,
-      "pts": 0.0,
+      "pts": 8.0,
       "proj": 7.14,
       "opt": 1
      },
@@ -20211,7 +20210,7 @@
       "pos": "K",
       "slot": 17,
       "nfl": 12,
-      "pts": 0.0,
+      "pts": 8.0,
       "proj": 8.04,
       "opt": 1
      },
@@ -20221,9 +20220,46 @@
       "pos": "WR",
       "slot": 23,
       "nfl": 3,
-      "pts": 0.0,
-      "proj": 13.36,
+      "pts": 10.3,
+      "proj": 13.58
+     },
+     {
+      "id": 4239996,
+      "name": "Travis Etienne Jr.",
+      "pos": "RB",
+      "slot": 20,
+      "nfl": 18,
+      "pts": 14.9,
+      "proj": 12.61,
       "opt": 1
+     },
+     {
+      "id": 4595348,
+      "name": "Malik Nabers",
+      "pos": "WR",
+      "slot": 20,
+      "nfl": 19,
+      "pts": 13.6,
+      "proj": 14.46,
+      "opt": 1
+     },
+     {
+      "id": 4869645,
+      "name": "Caleb Douglas",
+      "pos": "WR",
+      "slot": 20,
+      "nfl": 15,
+      "pts": 12.4,
+      "proj": 10.67
+     },
+     {
+      "id": 4360248,
+      "name": "Kyle Pitts Sr.",
+      "pos": "TE",
+      "slot": 20,
+      "nfl": 1,
+      "pts": 6.8,
+      "proj": 7.22
      },
      {
       "id": 4882093,
@@ -20232,34 +20268,7 @@
       "slot": 20,
       "nfl": 30,
       "pts": 0.0,
-      "proj": 0.0
-     },
-     {
-      "id": 4595348,
-      "name": "Malik Nabers",
-      "pos": "WR",
-      "slot": 20,
-      "nfl": 19,
-      "pts": 0.0,
-      "proj": 14.46
-     },
-     {
-      "id": 4239996,
-      "name": "Travis Etienne Jr.",
-      "pos": "RB",
-      "slot": 20,
-      "nfl": 18,
-      "pts": 0.0,
-      "proj": 12.61
-     },
-     {
-      "id": 4360248,
-      "name": "Kyle Pitts Sr.",
-      "pos": "TE",
-      "slot": 20,
-      "nfl": 1,
-      "pts": 0.0,
-      "proj": 7.22
+      "proj": 12.52
      },
      {
       "id": 4361579,
@@ -20269,21 +20278,12 @@
       "nfl": 6,
       "pts": 0.0,
       "proj": 0.0
-     },
-     {
-      "id": 4869645,
-      "name": "Caleb Douglas",
-      "pos": "WR",
-      "slot": 20,
-      "nfl": 15,
-      "pts": 0.0,
-      "proj": 10.67
      }
     ]
    },
    "4": {
-    "actual": 13.0,
-    "best": 13.0,
+    "actual": 118.18,
+    "best": 136.68,
     "players": [
      {
       "id": 4361741,
@@ -20291,8 +20291,18 @@
       "pos": "QB",
       "slot": 0,
       "nfl": 25,
-      "pts": 0.0,
+      "pts": 24.48,
       "proj": 26.93,
+      "opt": 1
+     },
+     {
+      "id": 4608686,
+      "name": "Kyle Monangai",
+      "pos": "RB",
+      "slot": 2,
+      "nfl": 3,
+      "pts": 16.2,
+      "proj": 17.84,
       "opt": 1
      },
      {
@@ -20301,27 +20311,8 @@
       "pos": "RB",
       "slot": 2,
       "nfl": 1,
-      "pts": 0.0,
+      "pts": 14.4,
       "proj": 18.56,
-      "opt": 1
-     },
-     {
-      "id": 4569987,
-      "name": "Jaylen Warren",
-      "pos": "RB",
-      "slot": 2,
-      "nfl": 23,
-      "pts": 0.0,
-      "proj": 13.23
-     },
-     {
-      "id": 16737,
-      "name": "Mike Evans",
-      "pos": "WR",
-      "slot": 4,
-      "nfl": 25,
-      "pts": 0.0,
-      "proj": 15.15,
       "opt": 1
      },
      {
@@ -20330,9 +20321,18 @@
       "pos": "WR",
       "slot": 4,
       "nfl": 20,
-      "pts": 0.0,
+      "pts": 9.6,
       "proj": 13.57,
       "opt": 1
+     },
+     {
+      "id": 16737,
+      "name": "Mike Evans",
+      "pos": "WR",
+      "slot": 4,
+      "nfl": 25,
+      "pts": 2.8,
+      "proj": 15.15
      },
      {
       "id": 4361050,
@@ -20340,7 +20340,7 @@
       "pos": "TE",
       "slot": 6,
       "nfl": 19,
-      "pts": 0.0,
+      "pts": 19.6,
       "proj": 11.59,
       "opt": 1
      },
@@ -20360,7 +20360,7 @@
       "pos": "K",
       "slot": 17,
       "nfl": 19,
-      "pts": 0.0,
+      "pts": 2.0,
       "proj": 7.33,
       "opt": 1
      },
@@ -20370,27 +20370,8 @@
       "pos": "RB",
       "slot": 23,
       "nfl": 5,
-      "pts": 0.0,
-      "proj": 13.57
-     },
-     {
-      "id": 4047646,
-      "name": "A.J. Brown",
-      "pos": "WR",
-      "slot": 20,
-      "nfl": 17,
-      "pts": 0.0,
-      "proj": 0.0,
-      "opt": 1
-     },
-     {
-      "id": 4832955,
-      "name": "Emmett Johnson",
-      "pos": "RB",
-      "slot": 20,
-      "nfl": 12,
-      "pts": 0.0,
-      "proj": 6.62,
+      "pts": 16.1,
+      "proj": 13.57,
       "opt": 1
      },
      {
@@ -20399,8 +20380,27 @@
       "pos": "WR",
       "slot": 20,
       "nfl": 2,
+      "pts": 21.3,
+      "proj": 10.55,
+      "opt": 1
+     },
+     {
+      "id": 4832955,
+      "name": "Emmett Johnson",
+      "pos": "RB",
+      "slot": 20,
+      "nfl": 12,
+      "pts": 0.4,
+      "proj": 6.62
+     },
+     {
+      "id": 4047646,
+      "name": "A.J. Brown",
+      "pos": "WR",
+      "slot": 20,
+      "nfl": 17,
       "pts": 0.0,
-      "proj": 10.55
+      "proj": 0.0
      },
      {
       "id": 3916433,
@@ -20409,7 +20409,16 @@
       "slot": 20,
       "nfl": 30,
       "pts": 0.0,
-      "proj": 13.15
+      "proj": 13.01
+     },
+     {
+      "id": 4569987,
+      "name": "Jaylen Warren",
+      "pos": "RB",
+      "slot": 20,
+      "nfl": 23,
+      "pts": 0.0,
+      "proj": 13.23
      },
      {
       "id": 4682648,
@@ -20419,21 +20428,12 @@
       "nfl": 19,
       "pts": 0.0,
       "proj": 9.87
-     },
-     {
-      "id": 4608686,
-      "name": "Kyle Monangai",
-      "pos": "RB",
-      "slot": 20,
-      "nfl": 3,
-      "pts": 0.0,
-      "proj": 10.11
      }
     ]
    },
    "8": {
-    "actual": 0.0,
-    "best": 0.0,
+    "actual": 177.49,
+    "best": 177.49,
     "players": [
      {
       "id": 4688380,
@@ -20441,17 +20441,8 @@
       "pos": "QB",
       "slot": 0,
       "nfl": 10,
-      "pts": 0.0,
-      "proj": 22.47
-     },
-     {
-      "id": 4429795,
-      "name": "Jahmyr Gibbs",
-      "pos": "RB",
-      "slot": 2,
-      "nfl": 8,
-      "pts": 0.0,
-      "proj": 27.01,
+      "pts": 28.79,
+      "proj": 22.47,
       "opt": 1
      },
      {
@@ -20460,8 +20451,18 @@
       "pos": "RB",
       "slot": 2,
       "nfl": 11,
-      "pts": 0.0,
+      "pts": 24.5,
       "proj": 17.6,
+      "opt": 1
+     },
+     {
+      "id": 4575131,
+      "name": "Jacory Croskey-Merritt",
+      "pos": "RB",
+      "slot": 2,
+      "nfl": 28,
+      "pts": 15.4,
+      "proj": 10.43,
       "opt": 1
      },
      {
@@ -20470,7 +20471,7 @@
       "pos": "WR",
       "slot": 4,
       "nfl": 26,
-      "pts": 0.0,
+      "pts": 47.1,
       "proj": 21.12,
       "opt": 1
      },
@@ -20480,7 +20481,7 @@
       "pos": "WR",
       "slot": 4,
       "nfl": 10,
-      "pts": 0.0,
+      "pts": 26.2,
       "proj": 15.98,
       "opt": 1
      },
@@ -20490,7 +20491,7 @@
       "pos": "TE",
       "slot": 6,
       "nfl": 11,
-      "pts": 0.0,
+      "pts": 6.4,
       "proj": 9.06,
       "opt": 1
      },
@@ -20500,7 +20501,7 @@
       "pos": "D/ST",
       "slot": 16,
       "nfl": 27,
-      "pts": 0.0,
+      "pts": 9.0,
       "proj": 6.08,
       "opt": 1
      },
@@ -20510,7 +20511,7 @@
       "pos": "K",
       "slot": 17,
       "nfl": 2,
-      "pts": 0.0,
+      "pts": 2.0,
       "proj": 8.94,
       "opt": 1
      },
@@ -20520,8 +20521,36 @@
       "pos": "WR",
       "slot": 23,
       "nfl": 29,
+      "pts": 18.1,
+      "proj": 15.68,
+      "opt": 1
+     },
+     {
+      "id": 4600981,
+      "name": "Pat Bryant",
+      "pos": "WR",
+      "slot": 20,
+      "nfl": 7,
+      "pts": 17.9,
+      "proj": 9.96
+     },
+     {
+      "id": 4880281,
+      "name": "Jordyn Tyson",
+      "pos": "WR",
+      "slot": 20,
+      "nfl": 18,
+      "pts": 11.6,
+      "proj": 7.94
+     },
+     {
+      "id": 4429795,
+      "name": "Jahmyr Gibbs",
+      "pos": "RB",
+      "slot": 20,
+      "nfl": 8,
       "pts": 0.0,
-      "proj": 15.52
+      "proj": 0.0
      },
      {
       "id": 4360310,
@@ -20530,18 +20559,7 @@
       "slot": 20,
       "nfl": 30,
       "pts": 0.0,
-      "proj": 21.16,
-      "opt": 1
-     },
-     {
-      "id": 4880281,
-      "name": "Jordyn Tyson",
-      "pos": "WR",
-      "slot": 20,
-      "nfl": 18,
-      "pts": 0.0,
-      "proj": 7.95,
-      "opt": 1
+      "proj": 21.24
      },
      {
       "id": 4711533,
@@ -20560,30 +20578,12 @@
       "nfl": 0,
       "pts": 0.0,
       "proj": 0.0
-     },
-     {
-      "id": 4575131,
-      "name": "Jacory Croskey-Merritt",
-      "pos": "RB",
-      "slot": 20,
-      "nfl": 28,
-      "pts": 0.0,
-      "proj": 10.43
-     },
-     {
-      "id": 4600981,
-      "name": "Pat Bryant",
-      "pos": "WR",
-      "slot": 20,
-      "nfl": 7,
-      "pts": 0.0,
-      "proj": 9.96
      }
     ]
    },
    "9": {
-    "actual": 0.0,
-    "best": 8.1,
+    "actual": 134.64,
+    "best": 136.64,
     "players": [
      {
       "id": 3918298,
@@ -20591,18 +20591,8 @@
       "pos": "QB",
       "slot": 0,
       "nfl": 2,
-      "pts": 0.0,
+      "pts": 42.14,
       "proj": 24.57,
-      "opt": 1
-     },
-     {
-      "id": 3929630,
-      "name": "Saquon Barkley",
-      "pos": "RB",
-      "slot": 2,
-      "nfl": 21,
-      "pts": 0.0,
-      "proj": 13.63,
       "opt": 1
      },
      {
@@ -20611,8 +20601,18 @@
       "pos": "RB",
       "slot": 2,
       "nfl": 7,
-      "pts": 0.0,
-      "proj": 11.16
+      "pts": 15.1,
+      "proj": 11.16,
+      "opt": 1
+     },
+     {
+      "id": 3929630,
+      "name": "Saquon Barkley",
+      "pos": "RB",
+      "slot": 2,
+      "nfl": 21,
+      "pts": 6.1,
+      "proj": 13.63
      },
      {
       "id": 4612826,
@@ -20620,8 +20620,8 @@
       "pos": "WR",
       "slot": 4,
       "nfl": 24,
-      "pts": 0.0,
-      "proj": 12.54,
+      "pts": 18.0,
+      "proj": 12.42,
       "opt": 1
      },
      {
@@ -20630,8 +20630,9 @@
       "pos": "WR",
       "slot": 4,
       "nfl": 34,
-      "pts": 0.0,
-      "proj": 14.67
+      "pts": 15.3,
+      "proj": 14.67,
+      "opt": 1
      },
      {
       "id": 5083076,
@@ -20639,7 +20640,7 @@
       "pos": "TE",
       "slot": 6,
       "nfl": 5,
-      "pts": 0.0,
+      "pts": 16.5,
       "proj": 11.42,
       "opt": 1
      },
@@ -20649,7 +20650,7 @@
       "pos": "D/ST",
       "slot": 16,
       "nfl": 3,
-      "pts": 0.0,
+      "pts": -1.0,
       "proj": 8.24,
       "opt": 1
      },
@@ -20659,7 +20660,7 @@
       "pos": "K",
       "slot": 17,
       "nfl": 34,
-      "pts": 0.0,
+      "pts": 14.0,
       "proj": 8.95,
       "opt": 1
      },
@@ -20669,9 +20670,18 @@
       "pos": "RB",
       "slot": 23,
       "nfl": 34,
-      "pts": 0.0,
+      "pts": 8.5,
       "proj": 10.33,
       "opt": 1
+     },
+     {
+      "id": 4431611,
+      "name": "Caleb Williams",
+      "pos": "QB",
+      "slot": 20,
+      "nfl": 3,
+      "pts": 22.13,
+      "proj": 25.13
      },
      {
       "id": 4427095,
@@ -20684,23 +20694,31 @@
       "opt": 1
      },
      {
+      "id": 4385690,
+      "name": "Dalton Kincaid",
+      "pos": "TE",
+      "slot": 20,
+      "nfl": 2,
+      "pts": 7.8,
+      "proj": 7.69
+     },
+     {
+      "id": 4723820,
+      "name": "Omar Cooper Jr.",
+      "pos": "WR",
+      "slot": 20,
+      "nfl": 20,
+      "pts": 4.9,
+      "proj": 8.19
+     },
+     {
       "id": 4426515,
       "name": "Puka Nacua",
       "pos": "WR",
       "slot": 20,
       "nfl": 14,
       "pts": 0.0,
-      "proj": 0.0,
-      "opt": 1
-     },
-     {
-      "id": 4431611,
-      "name": "Caleb Williams",
-      "pos": "QB",
-      "slot": 20,
-      "nfl": 3,
-      "pts": 0.0,
-      "proj": 25.03
+      "proj": 0.0
      },
      {
       "id": 4038815,
@@ -20710,30 +20728,12 @@
       "nfl": 23,
       "pts": 0.0,
       "proj": 7.18
-     },
-     {
-      "id": 4385690,
-      "name": "Dalton Kincaid",
-      "pos": "TE",
-      "slot": 20,
-      "nfl": 2,
-      "pts": 0.0,
-      "proj": 7.69
-     },
-     {
-      "id": 4723820,
-      "name": "Omar Cooper Jr.",
-      "pos": "WR",
-      "slot": 20,
-      "nfl": 20,
-      "pts": 0.0,
-      "proj": 8.19
      }
     ]
    },
    "1": {
-    "actual": 5.0,
-    "best": 5.0,
+    "actual": 114.29,
+    "best": 114.29,
     "players": [
      {
       "id": 12483,
@@ -20741,17 +20741,8 @@
       "pos": "QB",
       "slot": 0,
       "nfl": 14,
-      "pts": 0.0,
-      "proj": 18.48
-     },
-     {
-      "id": 4596448,
-      "name": "Bucky Irving",
-      "pos": "RB",
-      "slot": 2,
-      "nfl": 27,
-      "pts": 0.0,
-      "proj": 20.74,
+      "pts": 10.04,
+      "proj": 18.48,
       "opt": 1
      },
      {
@@ -20760,18 +20751,18 @@
       "pos": "RB",
       "slot": 2,
       "nfl": 13,
-      "pts": 0.0,
+      "pts": 12.75,
       "proj": 16.8,
       "opt": 1
      },
      {
-      "id": 4567750,
-      "name": "Emeka Egbuka",
-      "pos": "WR",
-      "slot": 4,
+      "id": 4596448,
+      "name": "Bucky Irving",
+      "pos": "RB",
+      "slot": 2,
       "nfl": 27,
-      "pts": 0.0,
-      "proj": 12.19,
+      "pts": 9.8,
+      "proj": 20.78,
       "opt": 1
      },
      {
@@ -20780,8 +20771,18 @@
       "pos": "WR",
       "slot": 4,
       "nfl": 8,
-      "pts": 0.0,
-      "proj": 21.49,
+      "pts": 25.2,
+      "proj": 23.53,
+      "opt": 1
+     },
+     {
+      "id": 4567750,
+      "name": "Emeka Egbuka",
+      "pos": "WR",
+      "slot": 4,
+      "nfl": 27,
+      "pts": 8.9,
+      "proj": 11.97,
       "opt": 1
      },
      {
@@ -20790,8 +20791,9 @@
       "pos": "TE",
       "slot": 6,
       "nfl": 9,
-      "pts": 0.0,
-      "proj": 7.86
+      "pts": 8.7,
+      "proj": 7.86,
+      "opt": 1
      },
      {
       "id": -16026,
@@ -20799,7 +20801,7 @@
       "pos": "D/ST",
       "slot": 16,
       "nfl": 26,
-      "pts": 0.0,
+      "pts": 17.0,
       "proj": 8.02,
       "opt": 1
      },
@@ -20819,8 +20821,27 @@
       "pos": "RB",
       "slot": 23,
       "nfl": 26,
-      "pts": 0.0,
-      "proj": 17.9
+      "pts": 16.9,
+      "proj": 17.9,
+      "opt": 1
+     },
+     {
+      "id": -16007,
+      "name": "Broncos D/ST",
+      "pos": "D/ST",
+      "slot": 20,
+      "nfl": 7,
+      "pts": 3.0,
+      "proj": 5.73
+     },
+     {
+      "id": 4635008,
+      "name": "Keon Coleman",
+      "pos": "WR",
+      "slot": 20,
+      "nfl": 2,
+      "pts": 2.5,
+      "proj": 0.0
      },
      {
       "id": 4723086,
@@ -20829,8 +20850,7 @@
       "slot": 20,
       "nfl": 3,
       "pts": 0.0,
-      "proj": 0.0,
-      "opt": 1
+      "proj": 0.0
      },
      {
       "id": 4685702,
@@ -20839,8 +20859,7 @@
       "slot": 20,
       "nfl": 5,
       "pts": 0.0,
-      "proj": 0.0,
-      "opt": 1
+      "proj": 0.0
      },
      {
       "id": 2577417,
@@ -20848,16 +20867,6 @@
       "pos": "QB",
       "slot": 20,
       "nfl": 6,
-      "pts": 0.0,
-      "proj": 0.0,
-      "opt": 1
-     },
-     {
-      "id": 4635008,
-      "name": "Keon Coleman",
-      "pos": "WR",
-      "slot": 20,
-      "nfl": 2,
       "pts": 0.0,
       "proj": 0.0
      },
@@ -20869,21 +20878,12 @@
       "nfl": 22,
       "pts": 0.0,
       "proj": 0.0
-     },
-     {
-      "id": -16007,
-      "name": "Broncos D/ST",
-      "pos": "D/ST",
-      "slot": 20,
-      "nfl": 7,
-      "pts": 0.0,
-      "proj": 5.74
      }
     ]
    },
    "10": {
-    "actual": 7.3,
-    "best": 7.3,
+    "actual": 131.77,
+    "best": 167.93,
     "players": [
      {
       "id": 3139477,
@@ -20891,7 +20891,7 @@
       "pos": "QB",
       "slot": 0,
       "nfl": 12,
-      "pts": 0.0,
+      "pts": 18.67,
       "proj": 24.12
      },
      {
@@ -20900,8 +20900,8 @@
       "pos": "RB",
       "slot": 2,
       "nfl": 29,
-      "pts": 0.0,
-      "proj": 23.11,
+      "pts": 40.5,
+      "proj": 23.15,
       "opt": 1
      },
      {
@@ -20910,18 +20910,8 @@
       "pos": "RB",
       "slot": 2,
       "nfl": 14,
-      "pts": 0.0,
+      "pts": 12.1,
       "proj": 17.61
-     },
-     {
-      "id": 4362628,
-      "name": "Ja'Marr Chase",
-      "pos": "WR",
-      "slot": 4,
-      "nfl": 4,
-      "pts": 0.0,
-      "proj": 21.67,
-      "opt": 1
      },
      {
       "id": 4361370,
@@ -20929,9 +20919,18 @@
       "pos": "WR",
       "slot": 4,
       "nfl": 18,
-      "pts": 0.0,
-      "proj": 14.83,
+      "pts": 30.6,
+      "proj": 14.82,
       "opt": 1
+     },
+     {
+      "id": 4362628,
+      "name": "Ja'Marr Chase",
+      "pos": "WR",
+      "slot": 4,
+      "nfl": 4,
+      "pts": 15.0,
+      "proj": 21.67
      },
      {
       "id": 3046439,
@@ -20950,7 +20949,7 @@
       "slot": 16,
       "nfl": 23,
       "pts": 0.0,
-      "proj": 5.95,
+      "proj": 6.03,
       "opt": 1
      },
      {
@@ -20964,22 +20963,22 @@
       "opt": 1
      },
      {
-      "id": 4685278,
-      "name": "Luther Burden III",
+      "id": 4239993,
+      "name": "Tee Higgins",
       "pos": "WR",
       "slot": 23,
-      "nfl": 3,
-      "pts": 0.0,
-      "proj": 13.03
+      "nfl": 4,
+      "pts": 7.6,
+      "proj": 13.83
      },
      {
-      "id": 4361307,
-      "name": "Trey McBride",
-      "pos": "TE",
+      "id": 4036378,
+      "name": "Jordan Love",
+      "pos": "QB",
       "slot": 20,
-      "nfl": 22,
-      "pts": 0.0,
-      "proj": 0.0,
+      "nfl": 9,
+      "pts": 35.53,
+      "proj": 22.31,
       "opt": 1
      },
      {
@@ -20988,27 +20987,9 @@
       "pos": "RB",
       "slot": 20,
       "nfl": 4,
-      "pts": 0.0,
+      "pts": 21.0,
       "proj": 12.49,
       "opt": 1
-     },
-     {
-      "id": 4239993,
-      "name": "Tee Higgins",
-      "pos": "WR",
-      "slot": 20,
-      "nfl": 4,
-      "pts": 0.0,
-      "proj": 13.83
-     },
-     {
-      "id": 4688813,
-      "name": "Josh Downs",
-      "pos": "WR",
-      "slot": 20,
-      "nfl": 12,
-      "pts": 0.0,
-      "proj": 11.25
      },
      {
       "id": 4870653,
@@ -21016,18 +20997,37 @@
       "pos": "WR",
       "slot": 20,
       "nfl": 5,
-      "pts": 0.0,
-      "proj": 12.43
+      "pts": 16.9,
+      "proj": 12.43,
+      "opt": 1
      },
      {
-      "id": 4036378,
-      "name": "Jordan Love",
-      "pos": "QB",
+      "id": 4685278,
+      "name": "Luther Burden III",
+      "pos": "WR",
       "slot": 20,
-      "nfl": 9,
-      "pts": 0.0,
-      "proj": 22.31,
+      "nfl": 3,
+      "pts": 16.1,
+      "proj": 13.23,
       "opt": 1
+     },
+     {
+      "id": 4688813,
+      "name": "Josh Downs",
+      "pos": "WR",
+      "slot": 20,
+      "nfl": 12,
+      "pts": 3.7,
+      "proj": 11.25
+     },
+     {
+      "id": 4361307,
+      "name": "Trey McBride",
+      "pos": "TE",
+      "slot": 20,
+      "nfl": 22,
+      "pts": 0.0,
+      "proj": 0.0
      }
     ]
    }
