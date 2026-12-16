@@ -1,6 +1,6 @@
 {
  "seasonId": 2026,
- "syncedAt": "2026-12-15T19:25:40Z",
+ "syncedAt": "2026-12-16T05:00:11Z",
  "settings": {
   "teams": 10,
   "draftType": "AUCTION",
@@ -6604,7 +6604,7 @@
    "team": 0,
    "keeperCost": 0,
    "nfl": 21,
-   "injury": "DOUBTFUL"
+   "injury": "QUESTIONABLE"
   },
   "3121422": {
    "name": "Terry McLaurin",
@@ -6976,8 +6976,7 @@
    "pts": 199.4,
    "team": 7,
    "keeperCost": 16,
-   "nfl": 3,
-   "injury": "QUESTIONABLE"
+   "nfl": 3
   },
   "4262921": {
    "name": "Justin Jefferson",
@@ -8034,7 +8033,8 @@
    "pts": 84.5,
    "team": 0,
    "keeperCost": 0,
-   "nfl": 21
+   "nfl": 21,
+   "injury": "QUESTIONABLE"
   },
   "4723086": {
    "name": "Colston Loveland",
