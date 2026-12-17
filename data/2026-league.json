@@ -1,6 +1,6 @@
 {
  "seasonId": 2026,
- "syncedAt": "2026-12-16T22:08:10Z",
+ "syncedAt": "2026-12-17T18:54:43Z",
  "settings": {
   "teams": 10,
   "draftType": "AUCTION",
@@ -1524,12 +1524,12 @@
    -16027,
    3917232,
    4685472,
-   4360310,
-   4880281,
    4711533,
    4360438,
    4575131,
-   4600981
+   4600981,
+   4429084,
+   4243331
   ],
   "3": [
    4685720,
@@ -1640,18 +1640,72 @@
    4612826,
    4258173,
    5083076,
-   -16003,
+   -16012,
    2971573,
-   3929630,
+   4723820,
    4426515,
+   3929630,
    4431611,
    4038815,
    4427095,
-   4385690,
-   4723820
+   4385690
   ]
  },
  "transactions": [
+  {
+   "id": "30643019-8195-4d61-97d2-543f1502984c",
+   "week": 15,
+   "date": 1797526804557,
+   "type": "WAIVER",
+   "teamId": 8,
+   "bid": 1,
+   "items": [
+    {
+     "type": "ADD",
+     "playerId": 4243331
+    },
+    {
+     "type": "DROP",
+     "playerId": 4880281
+    }
+   ]
+  },
+  {
+   "id": "3cc5dc7a-6bd6-4a2b-85d4-93090e0e96cd",
+   "week": 15,
+   "date": 1797526804556,
+   "type": "WAIVER",
+   "teamId": 8,
+   "bid": 1,
+   "items": [
+    {
+     "type": "ADD",
+     "playerId": 4429084
+    },
+    {
+     "type": "DROP",
+     "playerId": 4360310
+    }
+   ]
+  },
+  {
+   "id": "bcf3b639-88fb-41e6-b52a-9dac005ec9ae",
+   "week": 15,
+   "date": 1797526804555,
+   "type": "WAIVER",
+   "teamId": 9,
+   "bid": 1,
+   "items": [
+    {
+     "type": "ADD",
+     "playerId": -16012
+    },
+    {
+     "type": "DROP",
+     "playerId": -16003
+    }
+   ]
+  },
   {
    "id": "00a351ea-09cd-476c-97ae-44b2bf451ae7",
    "week": 15,
@@ -6324,8 +6378,8 @@
    "name": "Chiefs D/ST",
    "pos": "D/ST",
    "pts": 90.0,
-   "team": 0,
-   "keeperCost": 0,
+   "team": 9,
+   "keeperCost": 1,
    "nfl": 12
   },
   "-16010": {
@@ -6380,8 +6434,8 @@
    "name": "Bears D/ST",
    "pos": "D/ST",
    "pts": 94.0,
-   "team": 9,
-   "keeperCost": 1,
+   "team": 0,
+   "keeperCost": 0,
    "nfl": 3
   },
   "-16002": {
@@ -6472,7 +6526,8 @@
    "pts": 108.0,
    "team": 0,
    "keeperCost": 0,
-   "nfl": 23
+   "nfl": 23,
+   "injury": "QUESTIONABLE"
   },
   "17427": {
    "name": "Cairo Santos",
@@ -6967,8 +7022,7 @@
    "pts": 314.5,
    "team": 6,
    "keeperCost": 35,
-   "nfl": 6,
-   "injury": "QUESTIONABLE"
+   "nfl": 6
   },
   "4241416": {
    "name": "Chuba Hubbard",
@@ -7020,13 +7074,22 @@
    "nfl": 6,
    "injury": "QUESTIONABLE"
   },
+  "4243331": {
+   "name": "Cade Otton",
+   "pos": "TE",
+   "pts": 88.2,
+   "team": 8,
+   "keeperCost": 1,
+   "nfl": 27
+  },
   "4248528": {
    "name": "Christian Watson",
    "pos": "WR",
    "pts": 259.2,
    "team": 3,
    "keeperCost": 3,
-   "nfl": 9
+   "nfl": 9,
+   "injury": "QUESTIONABLE"
   },
   "4249087": {
    "name": "Matt Gay",
@@ -7090,8 +7153,8 @@
    "name": "Trevor Lawrence",
    "pos": "QB",
    "pts": 292.88,
-   "team": 8,
-   "keeperCost": 1,
+   "team": 0,
+   "keeperCost": 0,
    "nfl": 30,
    "injury": "QUESTIONABLE"
   },
@@ -7264,7 +7327,8 @@
    "pts": 64.7,
    "team": 0,
    "keeperCost": 0,
-   "nfl": 34
+   "nfl": 34,
+   "injury": "QUESTIONABLE"
   },
   "4371733": {
    "name": "Kenny Gainwell",
@@ -7462,6 +7526,14 @@
    "keeperCost": 20,
    "nfl": 34
   },
+  "4429084": {
+   "name": "Anthony Richardson Sr.",
+   "pos": "QB",
+   "pts": 54.59,
+   "team": 8,
+   "keeperCost": 1,
+   "nfl": 11
+  },
   "4429086": {
    "name": "Michael Mayer",
    "pos": "TE",
@@ -7501,7 +7573,8 @@
    "pts": 217.1,
    "team": 7,
    "keeperCost": 1,
-   "nfl": 33
+   "nfl": 33,
+   "injury": "QUESTIONABLE"
   },
   "4429795": {
    "name": "Jahmyr Gibbs",
@@ -7633,7 +7706,8 @@
    "pts": 167.3,
    "team": 7,
    "keeperCost": 8,
-   "nfl": 13
+   "nfl": 13,
+   "injury": "QUESTIONABLE"
   },
   "4432708": {
    "name": "Marvin Harrison Jr.",
@@ -7975,7 +8049,8 @@
    "pts": 116.5,
    "team": 0,
    "keeperCost": 0,
-   "nfl": 34
+   "nfl": 34,
+   "injury": "QUESTIONABLE"
   },
   "4686468": {
    "name": "Seth McGowan",
@@ -8101,7 +8176,8 @@
    "pts": 72.2,
    "team": 3,
    "keeperCost": 1,
-   "nfl": 14
+   "nfl": 14,
+   "injury": "QUESTIONABLE"
   },
   "4711533": {
    "name": "Ollie Gordon II",
@@ -8225,8 +8301,8 @@
    "name": "Jordyn Tyson",
    "pos": "WR",
    "pts": 50.2,
-   "team": 8,
-   "keeperCost": 1,
+   "team": 0,
+   "keeperCost": 0,
    "nfl": 18
   },
   "4882093": {
@@ -8235,7 +8311,8 @@
    "pts": 170.7,
    "team": 2,
    "keeperCost": 17,
-   "nfl": 30
+   "nfl": 30,
+   "injury": "QUESTIONABLE"
   },
   "4887558": {
    "name": "Emanuel Wilson",
