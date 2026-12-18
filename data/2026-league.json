@@ -1,6 +1,6 @@
 {
  "seasonId": 2026,
- "syncedAt": "2026-12-18T01:20:14Z",
+ "syncedAt": "2026-12-18T05:04:18Z",
  "settings": {
   "teams": 10,
   "draftType": "AUCTION",
@@ -1540,10 +1540,10 @@
    -16030,
    4571557,
    4702555,
-   4432620,
    3126486,
-   4047650,
    15818,
+   4432620,
+   4047650,
    4710855,
    4430871
   ],
@@ -1569,14 +1569,14 @@
    3117251,
    4882093,
    4426502,
-   4595348,
+   4431299,
    15847,
    -16005,
    15683,
    4361579,
    4426388,
    3043078,
-   4431299,
+   4595348,
    4239996,
    4360248,
    4869645
@@ -6318,7 +6318,7 @@
   "-16025": {
    "name": "49ers D/ST",
    "pos": "D/ST",
-   "pts": 125.0,
+   "pts": 123.0,
    "team": 6,
    "keeperCost": 1,
    "nfl": 25
@@ -6494,7 +6494,7 @@
   "15818": {
    "name": "Keenan Allen",
    "pos": "WR",
-   "pts": 131.1,
+   "pts": 134.4,
    "team": 3,
    "keeperCost": 5,
    "nfl": 25
@@ -6519,10 +6519,11 @@
   "16737": {
    "name": "Mike Evans",
    "pos": "WR",
-   "pts": 136.0,
+   "pts": 154.6,
    "team": 4,
    "keeperCost": 1,
-   "nfl": 25
+   "nfl": 25,
+   "injury": "QUESTIONABLE"
   },
   "16800": {
    "name": "Davante Adams",
@@ -6618,7 +6619,7 @@
   "3040151": {
    "name": "George Kittle",
    "pos": "TE",
-   "pts": 187.4,
+   "pts": 201.2,
    "team": 3,
    "keeperCost": 7,
    "nfl": 25
@@ -6725,7 +6726,7 @@
   "3117251": {
    "name": "Christian McCaffrey",
    "pos": "RB",
-   "pts": 291.7,
+   "pts": 324.9,
    "team": 2,
    "keeperCost": 9,
    "nfl": 25
@@ -6776,10 +6777,11 @@
   "3126486": {
    "name": "Deebo Samuel Sr.",
    "pos": "WR",
-   "pts": 129.1,
+   "pts": 138.6,
    "team": 3,
    "keeperCost": 8,
-   "nfl": 25
+   "nfl": 25,
+   "injury": "QUESTIONABLE"
   },
   "3128429": {
    "name": "Courtland Sutton",
@@ -6923,7 +6925,7 @@
   "4034949": {
    "name": "Eddy Pineiro",
    "pos": "K",
-   "pts": 78.0,
+   "pts": 82.0,
    "team": 0,
    "keeperCost": 0,
    "nfl": 25
@@ -6973,7 +6975,7 @@
   "4038941": {
    "name": "Justin Herbert",
    "pos": "QB",
-   "pts": 213.39,
+   "pts": 242.07,
    "team": 0,
    "keeperCost": 0,
    "nfl": 24
@@ -7280,7 +7282,7 @@
   "4361741": {
    "name": "Brock Purdy",
    "pos": "QB",
-   "pts": 346.71,
+   "pts": 378.29,
    "team": 4,
    "keeperCost": 5,
    "nfl": 25
@@ -7528,7 +7530,7 @@
   "4429025": {
    "name": "Quentin Johnston",
    "pos": "WR",
-   "pts": 88.1,
+   "pts": 100.3,
    "team": 0,
    "keeperCost": 0,
    "nfl": 24
@@ -7889,7 +7891,7 @@
   "4596334": {
    "name": "Keaton Mitchell",
    "pos": "RB",
-   "pts": 53.9,
+   "pts": 55.8,
    "team": 0,
    "keeperCost": 0,
    "nfl": 24
@@ -7930,7 +7932,7 @@
   "4612826": {
    "name": "Ladd McConkey",
    "pos": "WR",
-   "pts": 116.3,
+   "pts": 120.6,
    "team": 9,
    "keeperCost": 1,
    "nfl": 24
@@ -8002,7 +8004,7 @@
   "4685382": {
    "name": "Omarion Hampton",
    "pos": "RB",
-   "pts": 137.5,
+   "pts": 144.3,
    "team": 7,
    "keeperCost": 1,
    "nfl": 24
@@ -8127,7 +8129,7 @@
   "4696044": {
    "name": "Kaelon Black",
    "pos": "RB",
-   "pts": 72.5,
+   "pts": 81.6,
    "team": 0,
    "keeperCost": 0,
    "nfl": 25
