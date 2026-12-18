@@ -1,6 +1,6 @@
 {
  "seasonId": 2026,
- "syncedAt": "2026-12-18T05:04:18Z",
+ "syncedAt": "2026-12-18T18:43:50Z",
  "settings": {
   "teams": 10,
   "draftType": "AUCTION",
@@ -1482,15 +1482,15 @@
  "rosters": {
   "10": [
    4036378,
+   4362238,
    4241416,
-   4429096,
    4362628,
    4239993,
    4361307,
    -16023,
    4686361,
+   4429096,
    4361370,
-   4362238,
    4688813,
    4685278,
    4870653,
@@ -1503,15 +1503,16 @@
    4426385,
    4567750,
    4374302,
+   4723086,
    -16026,
    4567104,
    4373626,
    4596448,
-   4723086,
    4685702,
    12483,
-   4635008,
-   -16007
+   -16007,
+   4372780,
+   4428718
   ],
   "8": [
    4688380,
@@ -1555,7 +1556,7 @@
    4569618,
    4361050,
    -16016,
-   5082424,
+   4249087,
    4373678,
    4047646,
    4832955,
@@ -1578,8 +1579,8 @@
    3043078,
    4595348,
    4239996,
-   4360248,
-   4869645
+   4869645,
+   4880281
   ],
   "7": [
    4426348,
@@ -1624,9 +1625,9 @@
    4036133,
    -16002,
    4689936,
-   4695883,
    4426354,
    4430737,
+   4695883,
    4870795,
    4430539,
    3916387,
@@ -1651,6 +1652,74 @@
   ]
  },
  "transactions": [
+  {
+   "id": "a0fabaac-e8d2-4b47-acc8-e41a28a08227",
+   "week": 15,
+   "date": 1797613215881,
+   "type": "WAIVER",
+   "teamId": 1,
+   "bid": 2,
+   "items": [
+    {
+     "type": "ADD",
+     "playerId": 4428718
+    },
+    {
+     "type": "DROP",
+     "playerId": 4635008
+    }
+   ]
+  },
+  {
+   "id": "1d23cfac-d51a-4a6f-9dfe-f6a6fa67beac",
+   "week": 15,
+   "date": 1797613215881,
+   "type": "WAIVER",
+   "teamId": 4,
+   "bid": 1,
+   "items": [
+    {
+     "type": "ADD",
+     "playerId": 4249087
+    },
+    {
+     "type": "DROP",
+     "playerId": 5082424
+    }
+   ]
+  },
+  {
+   "id": "768e3fe5-a0ab-4d90-b642-76252e8add0d",
+   "week": 15,
+   "date": 1797613215881,
+   "type": "WAIVER",
+   "teamId": 2,
+   "bid": 1,
+   "items": [
+    {
+     "type": "ADD",
+     "playerId": 4880281
+    },
+    {
+     "type": "DROP",
+     "playerId": 4360248
+    }
+   ]
+  },
+  {
+   "id": "1dbccb81-a344-41e1-91a8-4be08c3eef97",
+   "week": 15,
+   "date": 1797613215880,
+   "type": "WAIVER",
+   "teamId": 1,
+   "bid": 5,
+   "items": [
+    {
+     "type": "ADD",
+     "playerId": 4372780
+    }
+   ]
+  },
   {
    "id": "fb077294-d6d7-43fb-98c5-a1a1092d14ee",
    "week": 15,
@@ -6846,8 +6915,7 @@
    "pts": 405.51,
    "team": 2,
    "keeperCost": 7,
-   "nfl": 4,
-   "injury": "QUESTIONABLE"
+   "nfl": 4
   },
   "3916148": {
    "name": "Tony Pollard",
@@ -7109,8 +7177,8 @@
    "name": "Matt Gay",
    "pos": "K",
    "pts": 113.0,
-   "team": 0,
-   "keeperCost": 0,
+   "team": 4,
+   "keeperCost": 1,
    "nfl": 13
   },
   "4258173": {
@@ -7158,10 +7226,9 @@
    "name": "Kyle Pitts Sr.",
    "pos": "TE",
    "pts": 97.1,
-   "team": 2,
-   "keeperCost": 1,
-   "nfl": 1,
-   "injury": "QUESTIONABLE"
+   "team": 0,
+   "keeperCost": 0,
+   "nfl": 1
   },
   "4360310": {
    "name": "Trevor Lawrence",
@@ -7170,7 +7237,7 @@
    "team": 0,
    "keeperCost": 0,
    "nfl": 30,
-   "injury": "QUESTIONABLE"
+   "injury": "OUT"
   },
   "4360438": {
    "name": "Brandon Aiyuk",
@@ -7362,6 +7429,14 @@
    "keeperCost": 1,
    "nfl": 7
   },
+  "4372780": {
+   "name": "Tommy Tremble",
+   "pos": "TE",
+   "pts": 105.7,
+   "team": 1,
+   "keeperCost": 5,
+   "nfl": 29
+  },
   "4373626": {
    "name": "Tyler Allgeier",
    "pos": "RB",
@@ -7498,8 +7573,8 @@
    "name": "Tre Tucker",
    "pos": "WR",
    "pts": 149.3,
-   "team": 0,
-   "keeperCost": 0,
+   "team": 1,
+   "keeperCost": 2,
    "nfl": 13
   },
   "4428850": {
@@ -7903,7 +7978,7 @@
    "team": 1,
    "keeperCost": 2,
    "nfl": 27,
-   "injury": "QUESTIONABLE"
+   "injury": "OUT"
   },
   "4599739": {
    "name": "Kendre Miller",
@@ -7941,8 +8016,8 @@
    "name": "Keon Coleman",
    "pos": "WR",
    "pts": 82.7,
-   "team": 1,
-   "keeperCost": 5,
+   "team": 0,
+   "keeperCost": 0,
    "nfl": 2
   },
   "4678008": {
@@ -8041,7 +8116,7 @@
    "team": 1,
    "keeperCost": 23,
    "nfl": 5,
-   "injury": "QUESTIONABLE"
+   "injury": "OUT"
   },
   "4685720": {
    "name": "Bryce Young",
@@ -8313,8 +8388,8 @@
    "name": "Jordyn Tyson",
    "pos": "WR",
    "pts": 50.2,
-   "team": 0,
-   "keeperCost": 0,
+   "team": 2,
+   "keeperCost": 1,
    "nfl": 18
   },
   "4882093": {
@@ -8380,8 +8455,8 @@
    "name": "Dominic Zvada",
    "pos": "K",
    "pts": 91.0,
-   "team": 4,
-   "keeperCost": 1,
+   "team": 0,
+   "keeperCost": 0,
    "nfl": 19
   },
   "5083076": {
@@ -9211,6 +9286,11 @@
     {
      "playerId": 4572680,
      "name": "Tucker Kraft",
+     "status": "OUT"
+    },
+    {
+     "playerId": 4723086,
+     "name": "Colston Loveland",
      "status": "OUT"
     }
    ]
