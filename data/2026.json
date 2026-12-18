@@ -2,7 +2,7 @@
  "seasonId": 2026,
  "scoringPeriodId": 15,
  "currentMatchupPeriod": 15,
- "syncedAt": "2026-12-17T18:54:42Z",
+ "syncedAt": "2026-12-18T01:20:13Z",
  "teams": [
   {
    "id": 1,
@@ -120,7 +120,7 @@
    "id": 8,
    "manager": "Rory",
    "name": "Jillmyr",
-   "abbrev": "🍆",
+   "abbrev": "🧴",
    "wins": 7,
    "losses": 7,
    "ties": 0,
@@ -1297,10 +1297,10 @@
    "awayPts": 0.0,
    "homeLive": 0.0,
    "awayLive": 0.0,
-   "homeProj": 106.76,
-   "awayProj": 150.6,
-   "homeWinProb": 29.0,
-   "awayWinProb": 71.0
+   "homeProj": 117.96,
+   "awayProj": 150.14,
+   "homeWinProb": 35.0,
+   "awayWinProb": 65.0
   },
   {
    "season": 2026,
@@ -1313,10 +1313,10 @@
    "awayPts": 0.0,
    "homeLive": 0.0,
    "awayLive": 0.0,
-   "homeProj": 153.8,
-   "awayProj": 124.45,
-   "homeWinProb": 63.0,
-   "awayWinProb": 37.0
+   "homeProj": 153.34,
+   "awayProj": 123.05,
+   "homeWinProb": 64.0,
+   "awayWinProb": 36.0
   },
   {
    "season": 2026,
@@ -1327,12 +1327,12 @@
    "awayId": 6,
    "homePts": 0.0,
    "awayPts": 0.0,
-   "homeLive": 0.0,
-   "awayLive": 0.0,
-   "homeProj": 117.33,
-   "awayProj": 138.6,
-   "homeWinProb": 39.0,
-   "awayWinProb": 61.0
+   "homeLive": 1.8,
+   "awayLive": 10.0,
+   "homeProj": 118.73,
+   "awayProj": 138.62,
+   "homeWinProb": 40.0,
+   "awayWinProb": 60.0
   },
   {
    "season": 2026,
@@ -1345,8 +1345,8 @@
    "awayPts": 0.0,
    "homeLive": 0.0,
    "awayLive": 0.0,
-   "homeProj": 116.77,
-   "awayProj": 112.84,
+   "homeProj": 116.94,
+   "awayProj": 113.99,
    "homeWinProb": 52.0,
    "awayWinProb": 48.0
   }
