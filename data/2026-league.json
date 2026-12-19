@@ -1,6 +1,6 @@
 {
  "seasonId": 2026,
- "syncedAt": "2026-12-18T18:43:50Z",
+ "syncedAt": "2026-12-19T01:07:28Z",
  "settings": {
   "teams": 10,
   "draftType": "AUCTION",
@@ -6739,8 +6739,7 @@
    "pts": 102.6,
    "team": 0,
    "keeperCost": 0,
-   "nfl": 18,
-   "injury": "QUESTIONABLE"
+   "nfl": 18
   },
   "3055899": {
    "name": "Harrison Butker",
@@ -7063,8 +7062,7 @@
    "pts": 72.6,
    "team": 5,
    "keeperCost": 5,
-   "nfl": 9,
-   "injury": "QUESTIONABLE"
+   "nfl": 9
   },
   "4047646": {
    "name": "A.J. Brown",
@@ -7336,7 +7334,7 @@
    "team": 0,
    "keeperCost": 0,
    "nfl": 8,
-   "injury": "QUESTIONABLE"
+   "injury": "OUT"
   },
   "4361579": {
    "name": "Javonte Williams",
@@ -7409,8 +7407,7 @@
    "pts": 64.7,
    "team": 0,
    "keeperCost": 0,
-   "nfl": 34,
-   "injury": "QUESTIONABLE"
+   "nfl": 34
   },
   "4371733": {
    "name": "Kenny Gainwell",
@@ -7665,8 +7662,7 @@
    "pts": 217.1,
    "team": 7,
    "keeperCost": 1,
-   "nfl": 33,
-   "injury": "QUESTIONABLE"
+   "nfl": 33
   },
   "4429795": {
    "name": "Jahmyr Gibbs",
@@ -7674,8 +7670,7 @@
    "pts": 361.9,
    "team": 8,
    "keeperCost": 29,
-   "nfl": 8,
-   "injury": "QUESTIONABLE"
+   "nfl": 8
   },
   "4430027": {
    "name": "Sam LaPorta",
@@ -7796,8 +7791,7 @@
    "pts": 167.3,
    "team": 7,
    "keeperCost": 8,
-   "nfl": 13,
-   "injury": "QUESTIONABLE"
+   "nfl": 13
   },
   "4432708": {
    "name": "Marvin Harrison Jr.",
@@ -8140,8 +8134,7 @@
    "pts": 116.5,
    "team": 0,
    "keeperCost": 0,
-   "nfl": 34,
-   "injury": "QUESTIONABLE"
+   "nfl": 34
   },
   "4686468": {
    "name": "Seth McGowan",
@@ -8398,8 +8391,7 @@
    "pts": 170.7,
    "team": 2,
    "keeperCost": 17,
-   "nfl": 30,
-   "injury": "QUESTIONABLE"
+   "nfl": 30
   },
   "4887558": {
    "name": "Emanuel Wilson",
@@ -8424,7 +8416,7 @@
    "team": 7,
    "keeperCost": 1,
    "nfl": 8,
-   "injury": "QUESTIONABLE"
+   "injury": "OUT"
   },
   "5081335": {
    "name": "Drew Stevens",
@@ -8465,8 +8457,7 @@
    "pts": 159.9,
    "team": 9,
    "keeperCost": 10,
-   "nfl": 5,
-   "injury": "QUESTIONABLE"
+   "nfl": 5
   },
   "5083315": {
    "name": "Kenyon Sadiq",
