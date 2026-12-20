@@ -1,6 +1,6 @@
 {
  "seasonId": 2026,
- "syncedAt": "2026-12-19T18:11:54Z",
+ "syncedAt": "2026-12-20T00:40:02Z",
  "settings": {
   "teams": 10,
   "draftType": "AUCTION",
@@ -1499,8 +1499,8 @@
   ],
   "1": [
    2577417,
-   4890973,
    4426385,
+   4890973,
    4567750,
    4374302,
    4372780,
@@ -1592,10 +1592,10 @@
    -16034,
    5081335,
    4569173,
+   4576297,
    4372016,
    4870808,
    14880,
-   4576297,
    4879194,
    4912274
   ],
@@ -1626,9 +1626,9 @@
    -16002,
    4689936,
    4426354,
+   4870795,
    4430737,
    4695883,
-   4870795,
    4430539,
    3916387,
    3116406
@@ -1643,8 +1643,8 @@
    -16012,
    2971573,
    4723820,
-   4426515,
    3929630,
+   4426515,
    4431611,
    4038815,
    4427095,
@@ -6379,7 +6379,7 @@
   "-16026": {
    "name": "Seahawks D/ST",
    "pos": "D/ST",
-   "pts": 122.0,
+   "pts": 127.0,
    "team": 1,
    "keeperCost": 5,
    "nfl": 26
@@ -6411,7 +6411,7 @@
   "-16021": {
    "name": "Eagles D/ST",
    "pos": "D/ST",
-   "pts": 46.0,
+   "pts": 47.0,
    "team": 0,
    "keeperCost": 0,
    "nfl": 21
@@ -6623,7 +6623,7 @@
   "2473037": {
    "name": "Jason Myers",
    "pos": "K",
-   "pts": 88.0,
+   "pts": 98.0,
    "team": 0,
    "keeperCost": 0,
    "nfl": 26
@@ -6680,7 +6680,7 @@
   "2977187": {
    "name": "Cooper Kupp",
    "pos": "WR",
-   "pts": 91.4,
+   "pts": 108.0,
    "team": 0,
    "keeperCost": 0,
    "nfl": 26
@@ -6895,7 +6895,7 @@
   "3912547": {
    "name": "Sam Darnold",
    "pos": "QB",
-   "pts": 191.5,
+   "pts": 213.59,
    "team": 0,
    "keeperCost": 0,
    "nfl": 26
@@ -6968,10 +6968,11 @@
   "3929630": {
    "name": "Saquon Barkley",
    "pos": "RB",
-   "pts": 104.8,
+   "pts": 112.4,
    "team": 9,
    "keeperCost": 67,
-   "nfl": 21
+   "nfl": 21,
+   "injury": "OUT"
   },
   "3929645": {
    "name": "Juwan Johnson",
@@ -7119,13 +7120,12 @@
    "pts": 53.1,
    "team": 0,
    "keeperCost": 0,
-   "nfl": 1,
-   "injury": "INJURY_RESERVE"
+   "nfl": 1
   },
   "4241478": {
    "name": "DeVonta Smith",
    "pos": "WR",
-   "pts": 147.1,
+   "pts": 166.8,
    "team": 5,
    "keeperCost": 22,
    "nfl": 21
@@ -7273,7 +7273,7 @@
   "4360698": {
    "name": "Joe Milton III",
    "pos": "QB",
-   "pts": 84.75,
+   "pts": 113.55,
    "team": 0,
    "keeperCost": 0,
    "nfl": 21
@@ -7501,11 +7501,11 @@
   "4426385": {
    "name": "Zach Charbonnet",
    "pos": "RB",
-   "pts": 79.3,
+   "pts": 87.0,
    "team": 1,
    "keeperCost": 1,
    "nfl": 26,
-   "injury": "QUESTIONABLE"
+   "injury": "OUT"
   },
   "4426388": {
    "name": "Jameson Williams",
@@ -7586,7 +7586,7 @@
   "4429013": {
    "name": "Tank Bigsby",
    "pos": "RB",
-   "pts": 17.6,
+   "pts": 18.9,
    "team": 0,
    "keeperCost": 0,
    "nfl": 21
@@ -7715,7 +7715,7 @@
   "4430878": {
    "name": "Jaxon Smith-Njigba",
    "pos": "WR",
-   "pts": 377.51,
+   "pts": 395.01,
    "team": 8,
    "keeperCost": 62,
    "nfl": 26
@@ -7756,7 +7756,7 @@
   "4431545": {
    "name": "Will Shipley",
    "pos": "RB",
-   "pts": 28.4,
+   "pts": 30.1,
    "team": 0,
    "keeperCost": 0,
    "nfl": 21
@@ -7864,8 +7864,7 @@
    "pts": 182.3,
    "team": 7,
    "keeperCost": 9,
-   "nfl": 17,
-   "injury": "QUESTIONABLE"
+   "nfl": 17
   },
   "4569559": {
    "name": "Devaughn Vele",
@@ -7944,7 +7943,7 @@
   "4576297": {
    "name": "AJ Barner",
    "pos": "TE",
-   "pts": 91.9,
+   "pts": 99.9,
    "team": 7,
    "keeperCost": 1,
    "nfl": 26
@@ -8217,7 +8216,7 @@
    "team": 0,
    "keeperCost": 0,
    "nfl": 33,
-   "injury": "INJURY_RESERVE"
+   "injury": "QUESTIONABLE"
   },
   "4697815": {
    "name": "Rachaad White",
@@ -8347,7 +8346,7 @@
   "4870795": {
    "name": "Makai Lemon",
    "pos": "WR",
-   "pts": 104.9,
+   "pts": 115.3,
    "team": 5,
    "keeperCost": 1,
    "nfl": 21
@@ -8396,7 +8395,7 @@
   "4887558": {
    "name": "Emanuel Wilson",
    "pos": "RB",
-   "pts": 94.2,
+   "pts": 104.8,
    "team": 0,
    "keeperCost": 0,
    "nfl": 26
