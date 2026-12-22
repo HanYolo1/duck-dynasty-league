@@ -1,6 +1,6 @@
 {
  "seasonId": 2026,
- "syncedAt": "2026-12-21T05:20:10Z",
+ "syncedAt": "2026-12-22T06:33:17Z",
  "settings": {
   "teams": 10,
   "draftType": "AUCTION",
@@ -1492,10 +1492,10 @@
    4429096,
    4361370,
    4685278,
+   3139477,
    -16014,
    4870653,
-   4688813,
-   3139477
+   4688813
   ],
   "1": [
    2577417,
@@ -1533,8 +1533,8 @@
   ],
   "3": [
    4685720,
-   4379399,
    4567048,
+   4379399,
    4262921,
    4248528,
    3040151,
@@ -1561,8 +1561,8 @@
    4608686,
    5081397,
    -16016,
-   4047646,
    4832955,
+   4047646,
    3916433
   ],
   "2": [
@@ -1646,9 +1646,9 @@
    4431611,
    3929630,
    4038815,
+   4427095,
    4385690,
-   4426515,
-   4427095
+   4426515
   ]
  },
  "transactions": [
@@ -6453,7 +6453,7 @@
   "-16017": {
    "name": "Patriots D/ST",
    "pos": "D/ST",
-   "pts": 67.0,
+   "pts": 71.0,
    "team": 0,
    "keeperCost": 0,
    "nfl": 17
@@ -6477,7 +6477,7 @@
   "-16012": {
    "name": "Chiefs D/ST",
    "pos": "D/ST",
-   "pts": 90.0,
+   "pts": 96.0,
    "team": 9,
    "keeperCost": 1,
    "nfl": 12
@@ -6573,7 +6573,7 @@
   "15683": {
    "name": "Justin Tucker",
    "pos": "K",
-   "pts": 15.0,
+   "pts": 22.0,
    "team": 2,
    "keeperCost": 1,
    "nfl": 12
@@ -6589,7 +6589,7 @@
   "15847": {
    "name": "Travis Kelce",
    "pos": "TE",
-   "pts": 176.2,
+   "pts": 187.4,
    "team": 2,
    "keeperCost": 6,
    "nfl": 12
@@ -6600,8 +6600,7 @@
    "pts": 16.8,
    "team": 0,
    "keeperCost": 0,
-   "nfl": 25,
-   "injury": "OUT"
+   "nfl": 25
   },
   "16737": {
    "name": "Mike Evans",
@@ -6730,7 +6729,7 @@
   "3046439": {
    "name": "Hunter Henry",
    "pos": "TE",
-   "pts": 111.7,
+   "pts": 126.7,
    "team": 0,
    "keeperCost": 0,
    "nfl": 17
@@ -6765,7 +6764,8 @@
    "pts": 68.0,
    "team": 0,
    "keeperCost": 0,
-   "nfl": 12
+   "nfl": 12,
+   "injury": "OUT"
   },
   "3116164": {
    "name": "Mike Gesicki",
@@ -6879,7 +6879,7 @@
   "3139477": {
    "name": "Patrick Mahomes",
    "pos": "QB",
-   "pts": 316.89,
+   "pts": 326.6,
    "team": 10,
    "keeperCost": 7,
    "nfl": 12
@@ -7145,7 +7145,8 @@
    "pts": 169.0,
    "team": 5,
    "keeperCost": 22,
-   "nfl": 21
+   "nfl": 21,
+   "injury": "QUESTIONABLE"
   },
   "4241985": {
    "name": "J.K. Dobbins",
@@ -7340,7 +7341,7 @@
   "4361432": {
    "name": "Romeo Doubs",
    "pos": "WR",
-   "pts": 72.4,
+   "pts": 78.1,
    "team": 0,
    "keeperCost": 0,
    "nfl": 17
@@ -7426,7 +7427,8 @@
    "pts": 76.5,
    "team": 0,
    "keeperCost": 0,
-   "nfl": 34
+   "nfl": 34,
+   "injury": "QUESTIONABLE"
   },
   "4371733": {
    "name": "Kenny Gainwell",
@@ -7556,11 +7558,10 @@
   "4427095": {
    "name": "DeMario Douglas",
    "pos": "WR",
-   "pts": 126.5,
+   "pts": 131.0,
    "team": 9,
    "keeperCost": 3,
-   "nfl": 17,
-   "injury": "QUESTIONABLE"
+   "nfl": 17
   },
   "4427366": {
    "name": "Breece Hall",
@@ -7573,7 +7574,7 @@
   "4428331": {
    "name": "Rashee Rice",
    "pos": "WR",
-   "pts": 109.3,
+   "pts": 112.0,
    "team": 7,
    "keeperCost": 48,
    "nfl": 12
@@ -7618,8 +7619,7 @@
    "pts": 61.3,
    "team": 0,
    "keeperCost": 0,
-   "nfl": 9,
-   "injury": "OUT"
+   "nfl": 9
   },
   "4429025": {
    "name": "Quentin Johnston",
@@ -7754,7 +7754,7 @@
   "4431431": {
    "name": "Corey Kiner",
    "pos": "RB",
-   "pts": 40.0,
+   "pts": 42.2,
    "team": 0,
    "keeperCost": 0,
    "nfl": 17
@@ -7853,7 +7853,7 @@
   "4567048": {
    "name": "Kenneth Walker III",
    "pos": "RB",
-   "pts": 232.9,
+   "pts": 258.7,
    "team": 3,
    "keeperCost": 9,
    "nfl": 12
@@ -7885,7 +7885,7 @@
   "4569173": {
    "name": "Rhamondre Stevenson",
    "pos": "RB",
-   "pts": 182.3,
+   "pts": 198.7,
    "team": 7,
    "keeperCost": 9,
    "nfl": 17
@@ -8059,12 +8059,13 @@
    "pts": 30.4,
    "team": 0,
    "keeperCost": 0,
-   "nfl": 15
+   "nfl": 15,
+   "injury": "QUESTIONABLE"
   },
   "4683062": {
    "name": "Xavier Worthy",
    "pos": "WR",
-   "pts": 87.1,
+   "pts": 89.3,
    "team": 0,
    "keeperCost": 0,
    "nfl": 12
@@ -8157,7 +8158,8 @@
    "pts": 122.9,
    "team": 0,
    "keeperCost": 0,
-   "nfl": 34
+   "nfl": 34,
+   "injury": "QUESTIONABLE"
   },
   "4686468": {
    "name": "Seth McGowan",
@@ -8187,7 +8189,7 @@
   "4688813": {
    "name": "Josh Downs",
    "pos": "WR",
-   "pts": 122.9,
+   "pts": 124.5,
    "team": 10,
    "keeperCost": 1,
    "nfl": 12
@@ -8336,7 +8338,7 @@
   "4832955": {
    "name": "Emmett Johnson",
    "pos": "RB",
-   "pts": 153.2,
+   "pts": 155.1,
    "team": 4,
    "keeperCost": 16,
    "nfl": 12
@@ -8446,7 +8448,8 @@
    "pts": 108.0,
    "team": 7,
    "keeperCost": 1,
-   "nfl": 28
+   "nfl": 28,
+   "injury": "INJURY_RESERVE"
   },
   "5081397": {
    "name": "Dylan Sampson",
@@ -8470,8 +8473,7 @@
    "pts": 91.0,
    "team": 0,
    "keeperCost": 0,
-   "nfl": 19,
-   "injury": "OUT"
+   "nfl": 19
   },
   "5083076": {
    "name": "Harold Fannin Jr.",
