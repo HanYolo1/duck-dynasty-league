@@ -1,6 +1,6 @@
 {
  "seasonId": 2026,
- "syncedAt": "2026-12-23T19:52:05Z",
+ "syncedAt": "2026-12-24T02:21:01Z",
  "settings": {
   "teams": 10,
   "draftType": "AUCTION",
@@ -7072,7 +7072,7 @@
    "team": 9,
    "keeperCost": 67,
    "nfl": 21,
-   "injury": "QUESTIONABLE"
+   "injury": "INJURY_RESERVE"
   },
   "3929645": {
    "name": "Juwan Johnson",
@@ -7121,8 +7121,7 @@
    "pts": 154.4,
    "team": 5,
    "keeperCost": 1,
-   "nfl": 16,
-   "injury": "QUESTIONABLE"
+   "nfl": 16
   },
   "4036378": {
    "name": "Jordan Love",
@@ -7328,7 +7327,8 @@
    "pts": 114.8,
    "team": 0,
    "keeperCost": 0,
-   "nfl": 1
+   "nfl": 1,
+   "injury": "QUESTIONABLE"
   },
   "4360310": {
    "name": "Trevor Lawrence",
@@ -7379,7 +7379,7 @@
    "team": 0,
    "keeperCost": 0,
    "nfl": 21,
-   "injury": "DOUBTFUL"
+   "injury": "INJURY_RESERVE"
   },
   "4360761": {
    "name": "Michael Wilson",
@@ -7420,7 +7420,8 @@
    "pts": 132.0,
    "team": 0,
    "keeperCost": 0,
-   "nfl": 23
+   "nfl": 23,
+   "injury": "QUESTIONABLE"
   },
   "4361432": {
    "name": "Romeo Doubs",
@@ -7487,7 +7488,8 @@
    "pts": 86.5,
    "team": 0,
    "keeperCost": 0,
-   "nfl": 30
+   "nfl": 30,
+   "injury": "QUESTIONABLE"
   },
   "4362628": {
    "name": "Ja'Marr Chase",
@@ -7645,7 +7647,8 @@
    "pts": 131.0,
    "team": 9,
    "keeperCost": 3,
-   "nfl": 17
+   "nfl": 17,
+   "injury": "QUESTIONABLE"
   },
   "4427366": {
    "name": "Breece Hall",
@@ -7735,7 +7738,8 @@
    "pts": 114.8,
    "team": 0,
    "keeperCost": 0,
-   "nfl": 13
+   "nfl": 13,
+   "injury": "QUESTIONABLE"
   },
   "4429096": {
    "name": "Blake Corum",
@@ -7867,7 +7871,7 @@
    "team": 0,
    "keeperCost": 0,
    "nfl": 21,
-   "injury": "QUESTIONABLE"
+   "injury": "OUT"
   },
   "4431611": {
    "name": "Caleb Williams",
@@ -7899,7 +7903,8 @@
    "pts": 190.3,
    "team": 7,
    "keeperCost": 8,
-   "nfl": 13
+   "nfl": 13,
+   "injury": "QUESTIONABLE"
   },
   "4432708": {
    "name": "Marvin Harrison Jr.",
@@ -7972,7 +7977,8 @@
    "pts": 198.7,
    "team": 7,
    "keeperCost": 9,
-   "nfl": 17
+   "nfl": 17,
+   "injury": "QUESTIONABLE"
   },
   "4569559": {
    "name": "Devaughn Vele",
@@ -8192,7 +8198,8 @@
    "pts": 32.8,
    "team": 0,
    "keeperCost": 0,
-   "nfl": 30
+   "nfl": 30,
+   "injury": "QUESTIONABLE"
   },
   "4685472": {
    "name": "Tetairoa McMillan",
@@ -8383,7 +8390,7 @@
    "team": 0,
    "keeperCost": 0,
    "nfl": 21,
-   "injury": "QUESTIONABLE"
+   "injury": "OUT"
   },
   "4723086": {
    "name": "Colston Loveland",
@@ -8455,7 +8462,8 @@
    "pts": 158.3,
    "team": 10,
    "keeperCost": 2,
-   "nfl": 5
+   "nfl": 5,
+   "injury": "QUESTIONABLE"
   },
   "4870795": {
    "name": "Makai Lemon",
@@ -8497,7 +8505,8 @@
    "pts": 58.0,
    "team": 2,
    "keeperCost": 1,
-   "nfl": 18
+   "nfl": 18,
+   "injury": "QUESTIONABLE"
   },
   "4882093": {
    "name": "Bhayshul Tuten",
@@ -8505,7 +8514,8 @@
    "pts": 184.6,
    "team": 2,
    "keeperCost": 17,
-   "nfl": 30
+   "nfl": 30,
+   "injury": "QUESTIONABLE"
   },
   "4887558": {
    "name": "Emanuel Wilson",
