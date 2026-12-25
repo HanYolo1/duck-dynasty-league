@@ -1,6 +1,6 @@
 {
  "seasonId": 2026,
- "syncedAt": "2026-12-25T02:20:10Z",
+ "syncedAt": "2026-12-25T05:44:55Z",
  "settings": {
   "teams": 10,
   "draftType": "AUCTION",
@@ -6440,7 +6440,7 @@
   "-16034": {
    "name": "Texans D/ST",
    "pos": "D/ST",
-   "pts": 88.0,
+   "pts": 87.0,
    "team": 7,
    "keeperCost": 1,
    "nfl": 34
@@ -6520,7 +6520,7 @@
   "-16021": {
    "name": "Eagles D/ST",
    "pos": "D/ST",
-   "pts": 54.0,
+   "pts": 51.0,
    "team": 0,
    "keeperCost": 0,
    "nfl": 21
@@ -6771,7 +6771,7 @@
   "2971573": {
    "name": "Ka'imi Fairbairn",
    "pos": "K",
-   "pts": 128.0,
+   "pts": 131.0,
    "team": 9,
    "keeperCost": 1,
    "nfl": 34
@@ -6924,7 +6924,7 @@
   "3121023": {
    "name": "Dallas Goedert",
    "pos": "TE",
-   "pts": 81.7,
+   "pts": 88.6,
    "team": 0,
    "keeperCost": 0,
    "nfl": 21
@@ -7237,7 +7237,7 @@
   "4241478": {
    "name": "DeVonta Smith",
    "pos": "WR",
-   "pts": 170.9,
+   "pts": 176.4,
    "team": 5,
    "keeperCost": 22,
    "nfl": 21
@@ -7703,7 +7703,7 @@
   "4429013": {
    "name": "Tank Bigsby",
    "pos": "RB",
-   "pts": 30.4,
+   "pts": 32.6,
    "team": 0,
    "keeperCost": 0,
    "nfl": 21
@@ -7727,7 +7727,7 @@
   "4429059": {
    "name": "Woody Marks",
    "pos": "RB",
-   "pts": 112.3,
+   "pts": 118.1,
    "team": 9,
    "keeperCost": 20,
    "nfl": 34
@@ -7892,7 +7892,7 @@
   "4432577": {
    "name": "C.J. Stroud",
    "pos": "QB",
-   "pts": 363.98,
+   "pts": 374.52,
    "team": 5,
    "keeperCost": 1,
    "nfl": 34
@@ -7916,7 +7916,7 @@
   "4432708": {
    "name": "Marvin Harrison Jr.",
    "pos": "WR",
-   "pts": 90.6,
+   "pts": 105.8,
    "team": 0,
    "keeperCost": 0,
    "nfl": 34
@@ -8253,7 +8253,7 @@
   "4686422": {
    "name": "Xavier Hutchinson",
    "pos": "WR",
-   "pts": 122.9,
+   "pts": 126.4,
    "team": 0,
    "keeperCost": 0,
    "nfl": 34
@@ -8476,7 +8476,7 @@
   "4870795": {
    "name": "Makai Lemon",
    "pos": "WR",
-   "pts": 118.6,
+   "pts": 122.7,
    "team": 5,
    "keeperCost": 1,
    "nfl": 21

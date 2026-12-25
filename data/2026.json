@@ -2,7 +2,7 @@
  "seasonId": 2026,
  "scoringPeriodId": 16,
  "currentMatchupPeriod": 16,
- "syncedAt": "2026-12-25T02:20:09Z",
+ "syncedAt": "2026-12-25T05:44:54Z",
  "teams": [
   {
    "id": 1,
@@ -1407,12 +1407,12 @@
    "awayId": 5,
    "homePts": 0.0,
    "awayPts": 0.0,
-   "homeLive": 11.0,
-   "awayLive": 9.42,
-   "homeProj": 129.18,
-   "awayProj": 111.09,
-   "homeWinProb": 60.0,
-   "awayWinProb": 40.0
+   "homeLive": 10.0,
+   "awayLive": 25.46,
+   "homeProj": 130.2,
+   "awayProj": 105.43,
+   "homeWinProb": 64.0,
+   "awayWinProb": 36.0
   },
   {
    "season": 2026,
@@ -1424,11 +1424,11 @@
    "homePts": 0.0,
    "awayPts": 0.0,
    "homeLive": 0.0,
-   "awayLive": 4.3,
+   "awayLive": 7.3,
    "homeProj": 136.51,
-   "awayProj": 106.7,
-   "homeWinProb": 66.0,
-   "awayWinProb": 34.0
+   "awayProj": 97.68,
+   "homeWinProb": 71.0,
+   "awayWinProb": 29.0
   }
  ]
 }
