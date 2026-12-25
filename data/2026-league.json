@@ -1,6 +1,6 @@
 {
  "seasonId": 2026,
- "syncedAt": "2026-12-25T05:44:55Z",
+ "syncedAt": "2026-12-25T19:40:51Z",
  "settings": {
   "teams": 10,
   "draftType": "AUCTION",
@@ -1528,19 +1528,19 @@
    3043078,
    4426502,
    4361579,
-   4869645,
-   4880281
+   4880281,
+   4360310
   ],
   "3": [
    4837248,
+   4379399,
    4567048,
-   4430871,
-   4262921,
    4248528,
+   4262921,
    3040151,
    -16030,
    4571557,
-   4379399,
+   4430871,
    4432620,
    3126486,
    4685720,
@@ -1575,12 +1575,12 @@
    -16008,
    4249087,
    4373678,
+   4608686,
    4047646,
    -16016,
    4832955,
    3916433,
-   5081397,
-   4608686
+   5081397
   ],
   "7": [
    14880,
@@ -1601,8 +1601,8 @@
   ],
   "5": [
    4432577,
-   3042519,
    4047365,
+   3042519,
    4241478,
    3915416,
    4036133,
@@ -1620,8 +1620,8 @@
    3046779,
    3916148,
    4427366,
-   4241389,
    4701936,
+   4241389,
    4430027,
    -16025,
    3124679,
@@ -1644,14 +1644,32 @@
    2971573,
    4385690,
    4429059,
+   4431611,
    4426515,
    3929630,
-   4431611,
    4427095,
    4723820
   ]
  },
  "transactions": [
+  {
+   "id": "7d8c80a6-490b-4146-89b4-8bdb7af37309",
+   "week": 16,
+   "date": 1798218007990,
+   "type": "WAIVER",
+   "teamId": 2,
+   "bid": 1,
+   "items": [
+    {
+     "type": "ADD",
+     "playerId": 4360310
+    },
+    {
+     "type": "DROP",
+     "playerId": 4869645
+    }
+   ]
+  },
   {
    "id": "e0810a12-27c7-439f-963b-7c64ebd137b6",
    "week": 16,
@@ -6592,7 +6610,7 @@
   "-16009": {
    "name": "Packers D/ST",
    "pos": "D/ST",
-   "pts": 93.0,
+   "pts": 106.0,
    "team": 0,
    "keeperCost": 0,
    "nfl": 9
@@ -6632,7 +6650,7 @@
   "-16003": {
    "name": "Bears D/ST",
    "pos": "D/ST",
-   "pts": 95.0,
+   "pts": 103.0,
    "team": 0,
    "keeperCost": 0,
    "nfl": 3
@@ -6730,7 +6748,7 @@
   "17427": {
    "name": "Cairo Santos",
    "pos": "K",
-   "pts": 103.0,
+   "pts": 104.0,
    "team": 7,
    "keeperCost": 1,
    "nfl": 3
@@ -6779,7 +6797,7 @@
   "2973405": {
    "name": "Kalif Raymond",
    "pos": "WR",
-   "pts": 105.0,
+   "pts": 106.3,
    "team": 0,
    "keeperCost": 0,
    "nfl": 3
@@ -7139,7 +7157,7 @@
   "4036378": {
    "name": "Jordan Love",
    "pos": "QB",
-   "pts": 375.28,
+   "pts": 385.63,
    "team": 10,
    "keeperCost": 5,
    "nfl": 9
@@ -7172,7 +7190,7 @@
   "4047365": {
    "name": "Josh Jacobs",
    "pos": "RB",
-   "pts": 90.1,
+   "pts": 92.2,
    "team": 5,
    "keeperCost": 5,
    "nfl": 9
@@ -7278,7 +7296,7 @@
   "4248528": {
    "name": "Christian Watson",
    "pos": "WR",
-   "pts": 276.8,
+   "pts": 282.6,
    "team": 3,
    "keeperCost": 3,
    "nfl": 9
@@ -7302,7 +7320,7 @@
   "4259545": {
    "name": "D'Andre Swift",
    "pos": "RB",
-   "pts": 215.9,
+   "pts": 221.2,
    "team": 7,
    "keeperCost": 16,
    "nfl": 3
@@ -7345,8 +7363,8 @@
    "name": "Trevor Lawrence",
    "pos": "QB",
    "pts": 292.88,
-   "team": 0,
-   "keeperCost": 0,
+   "team": 2,
+   "keeperCost": 1,
    "nfl": 30
   },
   "4360438": {
@@ -7842,7 +7860,7 @@
   "4431299": {
    "name": "Rome Odunze",
    "pos": "WR",
-   "pts": 188.4,
+   "pts": 195.5,
    "team": 2,
    "keeperCost": 15,
    "nfl": 3
@@ -7884,7 +7902,7 @@
   "4431611": {
    "name": "Caleb Williams",
    "pos": "QB",
-   "pts": 290.31,
+   "pts": 297.12,
    "team": 9,
    "keeperCost": 9,
    "nfl": 3
@@ -8113,7 +8131,7 @@
   "4608686": {
    "name": "Kyle Monangai",
    "pos": "RB",
-   "pts": 117.9,
+   "pts": 121.5,
    "team": 4,
    "keeperCost": 1,
    "nfl": 3
@@ -8231,8 +8249,7 @@
    "pts": 127.2,
    "team": 1,
    "keeperCost": 23,
-   "nfl": 5,
-   "injury": "QUESTIONABLE"
+   "nfl": 5
   },
   "4685720": {
    "name": "Bryce Young",
@@ -8352,7 +8369,7 @@
   "4701936": {
    "name": "Matthew Golden",
    "pos": "WR",
-   "pts": 255.2,
+   "pts": 269.0,
    "team": 6,
    "keeperCost": 3,
    "nfl": 9
@@ -8403,7 +8420,7 @@
   "4723086": {
    "name": "Colston Loveland",
    "pos": "TE",
-   "pts": 94.7,
+   "pts": 98.8,
    "team": 1,
    "keeperCost": 2,
    "nfl": 3
@@ -8422,7 +8439,8 @@
    "pts": 33.1,
    "team": 0,
    "keeperCost": 0,
-   "nfl": 9
+   "nfl": 9,
+   "injury": "OUT"
   },
   "4832800": {
    "name": "Denzel Boston",
@@ -8451,7 +8469,7 @@
   "4869461": {
    "name": "Trey Smack",
    "pos": "K",
-   "pts": 88.0,
+   "pts": 92.0,
    "team": 0,
    "keeperCost": 0,
    "nfl": 9
@@ -8460,8 +8478,8 @@
    "name": "Caleb Douglas",
    "pos": "WR",
    "pts": 112.6,
-   "team": 2,
-   "keeperCost": 1,
+   "team": 0,
+   "keeperCost": 0,
    "nfl": 15
   },
   "4870653": {
@@ -8470,8 +8488,7 @@
    "pts": 158.3,
    "team": 10,
    "keeperCost": 2,
-   "nfl": 5,
-   "injury": "QUESTIONABLE"
+   "nfl": 5
   },
   "4870795": {
    "name": "Makai Lemon",

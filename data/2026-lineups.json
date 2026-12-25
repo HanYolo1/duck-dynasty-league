@@ -1,6 +1,6 @@
 {
  "seasonId": 2026,
- "syncedAt": "2026-12-25T05:44:54Z",
+ "syncedAt": "2026-12-25T19:40:50Z",
  "slots": {
   "QB": 0,
   "RB": 2,
@@ -22536,8 +22536,8 @@
   },
   "16": {
    "10": {
-    "actual": 0.0,
-    "best": 0.0,
+    "actual": 10.35,
+    "best": 10.35,
     "players": [
      {
       "id": 4036378,
@@ -22545,7 +22545,7 @@
       "pos": "QB",
       "slot": 0,
       "nfl": 9,
-      "pts": 0.0,
+      "pts": 10.35,
       "proj": 24.84,
       "opt": 1
      },
@@ -22836,8 +22836,8 @@
     ]
    },
    "2": {
-    "actual": 0.0,
-    "best": 0.0,
+    "actual": 7.1,
+    "best": 7.1,
     "players": [
      {
       "id": 3915511,
@@ -22874,7 +22874,7 @@
       "pos": "WR",
       "slot": 4,
       "nfl": 3,
-      "pts": 0.0,
+      "pts": 7.1,
       "proj": 12.95,
       "opt": 1
      },
@@ -22966,15 +22966,6 @@
       "proj": 16.69
      },
      {
-      "id": 4869645,
-      "name": "Caleb Douglas",
-      "pos": "WR",
-      "slot": 20,
-      "nfl": 15,
-      "pts": 0.0,
-      "proj": 10.77
-     },
-     {
       "id": 4880281,
       "name": "Jordyn Tyson",
       "pos": "WR",
@@ -22982,12 +22973,21 @@
       "nfl": 18,
       "pts": 0.0,
       "proj": 8.22
+     },
+     {
+      "id": 4360310,
+      "name": "Trevor Lawrence",
+      "pos": "QB",
+      "slot": 20,
+      "nfl": 30,
+      "pts": 0.0,
+      "proj": 25.71
      }
     ]
    },
    "3": {
-    "actual": 0.0,
-    "best": 0.0,
+    "actual": 5.8,
+    "best": 5.8,
     "players": [
      {
       "id": 4837248,
@@ -22997,6 +22997,16 @@
       "nfl": 13,
       "pts": 0.0,
       "proj": 27.11
+     },
+     {
+      "id": 4379399,
+      "name": "James Cook III",
+      "pos": "RB",
+      "slot": 2,
+      "nfl": 2,
+      "pts": 0.0,
+      "proj": 16.49,
+      "opt": 1
      },
      {
       "id": 4567048,
@@ -23009,13 +23019,14 @@
       "opt": 1
      },
      {
-      "id": 4430871,
-      "name": "Sean Tucker",
-      "pos": "RB",
-      "slot": 2,
-      "nfl": 27,
-      "pts": 0.0,
-      "proj": 18.44
+      "id": 4248528,
+      "name": "Christian Watson",
+      "pos": "WR",
+      "slot": 4,
+      "nfl": 9,
+      "pts": 5.8,
+      "proj": 17.24,
+      "opt": 1
      },
      {
       "id": 4262921,
@@ -23026,15 +23037,6 @@
       "pts": 0.0,
       "proj": 20.86,
       "opt": 1
-     },
-     {
-      "id": 4248528,
-      "name": "Christian Watson",
-      "pos": "WR",
-      "slot": 4,
-      "nfl": 9,
-      "pts": 0.0,
-      "proj": 17.24
      },
      {
       "id": 3040151,
@@ -23067,14 +23069,13 @@
       "opt": 1
      },
      {
-      "id": 4379399,
-      "name": "James Cook III",
+      "id": 4430871,
+      "name": "Sean Tucker",
       "pos": "RB",
       "slot": 23,
-      "nfl": 2,
+      "nfl": 27,
       "pts": 0.0,
-      "proj": 16.49,
-      "opt": 1
+      "proj": 18.44
      },
      {
       "id": 4432620,
@@ -23093,8 +23094,7 @@
       "slot": 20,
       "nfl": 25,
       "pts": 0.0,
-      "proj": 12.99,
-      "opt": 1
+      "proj": 12.99
      },
      {
       "id": 4685720,
@@ -23136,8 +23136,8 @@
     ]
    },
    "1": {
-    "actual": 0.0,
-    "best": 0.0,
+    "actual": 4.1,
+    "best": 4.1,
     "players": [
      {
       "id": 2577417,
@@ -23195,7 +23195,7 @@
       "pos": "TE",
       "slot": 6,
       "nfl": 3,
-      "pts": 0.0,
+      "pts": 4.1,
       "proj": 10.09,
       "opt": 1
      },
@@ -23287,7 +23287,7 @@
    },
    "4": {
     "actual": 0.0,
-    "best": 0.0,
+    "best": 3.6,
     "players": [
      {
       "id": 4361741,
@@ -23335,8 +23335,7 @@
       "slot": 4,
       "nfl": 20,
       "pts": 0.0,
-      "proj": 13.04,
-      "opt": 1
+      "proj": 13.04
      },
      {
       "id": 4361050,
@@ -23375,6 +23374,16 @@
       "nfl": 2,
       "pts": 0.0,
       "proj": 12.28
+     },
+     {
+      "id": 4608686,
+      "name": "Kyle Monangai",
+      "pos": "RB",
+      "slot": 20,
+      "nfl": 3,
+      "pts": 3.6,
+      "proj": 11.37,
+      "opt": 1
      },
      {
       "id": 4047646,
@@ -23423,21 +23432,12 @@
       "nfl": 5,
       "pts": 0.0,
       "proj": 8.75
-     },
-     {
-      "id": 4608686,
-      "name": "Kyle Monangai",
-      "pos": "RB",
-      "slot": 20,
-      "nfl": 3,
-      "pts": 0.0,
-      "proj": 11.37
      }
     ]
    },
    "7": {
-    "actual": 10.0,
-    "best": 10.0,
+    "actual": 16.3,
+    "best": 16.3,
     "players": [
      {
       "id": 14880,
@@ -23455,7 +23455,7 @@
       "pos": "RB",
       "slot": 2,
       "nfl": 3,
-      "pts": 0.0,
+      "pts": 5.3,
       "proj": 16.12,
       "opt": 1
      },
@@ -23513,7 +23513,7 @@
       "pos": "K",
       "slot": 17,
       "nfl": 3,
-      "pts": 0.0,
+      "pts": 1.0,
       "proj": 8.49,
       "opt": 1
      },
@@ -23586,8 +23586,8 @@
     ]
    },
    "5": {
-    "actual": 25.46,
-    "best": 32.86,
+    "actual": 27.56,
+    "best": 34.96,
     "players": [
      {
       "id": 4432577,
@@ -23600,23 +23600,23 @@
       "opt": 1
      },
      {
+      "id": 4047365,
+      "name": "Josh Jacobs",
+      "pos": "RB",
+      "slot": 2,
+      "nfl": 9,
+      "pts": 2.1,
+      "proj": 16.15,
+      "opt": 1
+     },
+     {
       "id": 3042519,
       "name": "Aaron Jones Sr.",
       "pos": "RB",
       "slot": 2,
       "nfl": 16,
       "pts": 0.0,
-      "proj": 10.66,
-      "opt": 1
-     },
-     {
-      "id": 4047365,
-      "name": "Josh Jacobs",
-      "pos": "RB",
-      "slot": 2,
-      "nfl": 9,
-      "pts": 0.0,
-      "proj": 16.16
+      "proj": 10.66
      },
      {
       "id": 4241478,
@@ -23736,8 +23736,8 @@
     ]
    },
    "6": {
-    "actual": 0.0,
-    "best": 0.0,
+    "actual": 13.8,
+    "best": 13.8,
     "players": [
      {
       "id": 3046779,
@@ -23770,6 +23770,16 @@
       "opt": 1
      },
      {
+      "id": 4701936,
+      "name": "Matthew Golden",
+      "pos": "WR",
+      "slot": 4,
+      "nfl": 9,
+      "pts": 13.8,
+      "proj": 17.47,
+      "opt": 1
+     },
+     {
       "id": 4241389,
       "name": "CeeDee Lamb",
       "pos": "WR",
@@ -23777,16 +23787,6 @@
       "nfl": 6,
       "pts": 0.0,
       "proj": 20.78,
-      "opt": 1
-     },
-     {
-      "id": 4701936,
-      "name": "Matthew Golden",
-      "pos": "WR",
-      "slot": 4,
-      "nfl": 9,
-      "pts": 0.0,
-      "proj": 17.47,
       "opt": 1
      },
      {
@@ -23887,7 +23887,7 @@
    },
    "9": {
     "actual": 7.3,
-    "best": 17.2,
+    "best": 24.01,
     "players": [
      {
       "id": 3918298,
@@ -23896,8 +23896,7 @@
       "slot": 0,
       "nfl": 2,
       "pts": 0.0,
-      "proj": 26.44,
-      "opt": 1
+      "proj": 26.44
      },
      {
       "id": 4038815,
@@ -23987,6 +23986,16 @@
       "opt": 1
      },
      {
+      "id": 4431611,
+      "name": "Caleb Williams",
+      "pos": "QB",
+      "slot": 20,
+      "nfl": 3,
+      "pts": 6.81,
+      "proj": 25.84,
+      "opt": 1
+     },
+     {
       "id": 4426515,
       "name": "Puka Nacua",
       "pos": "WR",
@@ -24005,15 +24014,6 @@
       "pts": 0.0,
       "proj": 0.0,
       "opt": 1
-     },
-     {
-      "id": 4431611,
-      "name": "Caleb Williams",
-      "pos": "QB",
-      "slot": 20,
-      "nfl": 3,
-      "pts": 0.0,
-      "proj": 25.84
      },
      {
       "id": 4427095,

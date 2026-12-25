@@ -2,7 +2,7 @@
  "seasonId": 2026,
  "scoringPeriodId": 16,
  "currentMatchupPeriod": 16,
- "syncedAt": "2026-12-25T05:44:54Z",
+ "syncedAt": "2026-12-25T19:40:49Z",
  "teams": [
   {
    "id": 1,
@@ -1359,12 +1359,12 @@
    "awayId": 8,
    "homePts": 0.0,
    "awayPts": 0.0,
-   "homeLive": 0.0,
+   "homeLive": 10.35,
    "awayLive": 0.0,
-   "homeProj": 144.02,
+   "homeProj": 141.95,
    "awayProj": 146.59,
-   "homeWinProb": 49.0,
-   "awayWinProb": 51.0
+   "homeWinProb": 48.0,
+   "awayWinProb": 52.0
   },
   {
    "season": 2026,
@@ -1375,12 +1375,12 @@
    "awayId": 3,
    "homePts": 0.0,
    "awayPts": 0.0,
-   "homeLive": 0.0,
-   "awayLive": 0.0,
-   "homeProj": 135.87,
-   "awayProj": 146.53,
-   "homeWinProb": 45.0,
-   "awayWinProb": 55.0
+   "homeLive": 7.1,
+   "awayLive": 5.8,
+   "homeProj": 136.49,
+   "awayProj": 143.71,
+   "homeWinProb": 47.0,
+   "awayWinProb": 53.0
   },
   {
    "season": 2026,
@@ -1391,9 +1391,9 @@
    "awayId": 4,
    "homePts": 0.0,
    "awayPts": 0.0,
-   "homeLive": 0.0,
+   "homeLive": 4.1,
    "awayLive": 0.0,
-   "homeProj": 121.24,
+   "homeProj": 120.29,
    "awayProj": 128.68,
    "homeWinProb": 46.0,
    "awayWinProb": 54.0
@@ -1407,12 +1407,12 @@
    "awayId": 5,
    "homePts": 0.0,
    "awayPts": 0.0,
-   "homeLive": 10.0,
-   "awayLive": 25.46,
-   "homeProj": 130.2,
-   "awayProj": 105.43,
-   "homeWinProb": 64.0,
-   "awayWinProb": 36.0
+   "homeLive": 16.3,
+   "awayLive": 27.56,
+   "homeProj": 124.19,
+   "awayProj": 99.45,
+   "homeWinProb": 66.0,
+   "awayWinProb": 34.0
   },
   {
    "season": 2026,
@@ -1423,12 +1423,12 @@
    "awayId": 9,
    "homePts": 0.0,
    "awayPts": 0.0,
-   "homeLive": 0.0,
+   "homeLive": 13.8,
    "awayLive": 7.3,
-   "homeProj": 136.51,
+   "homeProj": 141.57,
    "awayProj": 97.68,
-   "homeWinProb": 71.0,
-   "awayWinProb": 29.0
+   "homeWinProb": 74.0,
+   "awayWinProb": 26.0
   }
  ]
 }
