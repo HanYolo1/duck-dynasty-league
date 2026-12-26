@@ -2,7 +2,7 @@
  "seasonId": 2026,
  "scoringPeriodId": 16,
  "currentMatchupPeriod": 16,
- "syncedAt": "2026-12-25T19:40:49Z",
+ "syncedAt": "2026-12-26T02:09:43Z",
  "teams": [
   {
    "id": 1,
@@ -1359,12 +1359,12 @@
    "awayId": 8,
    "homePts": 0.0,
    "awayPts": 0.0,
-   "homeLive": 10.35,
-   "awayLive": 0.0,
-   "homeProj": 141.95,
-   "awayProj": 146.59,
-   "homeWinProb": 48.0,
-   "awayWinProb": 52.0
+   "homeLive": 31.25,
+   "awayLive": 36.9,
+   "homeProj": 145.04,
+   "awayProj": 156.21,
+   "homeWinProb": 44.0,
+   "awayWinProb": 56.0
   },
   {
    "season": 2026,
@@ -1375,12 +1375,12 @@
    "awayId": 3,
    "homePts": 0.0,
    "awayPts": 0.0,
-   "homeLive": 7.1,
-   "awayLive": 5.8,
-   "homeProj": 136.49,
-   "awayProj": 143.71,
-   "homeWinProb": 47.0,
-   "awayWinProb": 53.0
+   "homeLive": 9.6,
+   "awayLive": 23.91,
+   "homeProj": 131.28,
+   "awayProj": 137.62,
+   "homeWinProb": 46.0,
+   "awayWinProb": 54.0
   },
   {
    "season": 2026,
@@ -1391,12 +1391,12 @@
    "awayId": 4,
    "homePts": 0.0,
    "awayPts": 0.0,
-   "homeLive": 4.1,
-   "awayLive": 0.0,
-   "homeProj": 120.29,
-   "awayProj": 128.68,
-   "homeWinProb": 46.0,
-   "awayWinProb": 54.0
+   "homeLive": 13.2,
+   "awayLive": 26.3,
+   "homeProj": 116.8,
+   "awayProj": 131.23,
+   "homeWinProb": 41.0,
+   "awayWinProb": 59.0
   },
   {
    "season": 2026,
@@ -1407,12 +1407,12 @@
    "awayId": 5,
    "homePts": 0.0,
    "awayPts": 0.0,
-   "homeLive": 16.3,
-   "awayLive": 27.56,
-   "homeProj": 124.19,
-   "awayProj": 99.45,
-   "homeWinProb": 66.0,
-   "awayWinProb": 34.0
+   "homeLive": 35.0,
+   "awayLive": 47.06,
+   "homeProj": 130.57,
+   "awayProj": 93.37,
+   "homeWinProb": 77.0,
+   "awayWinProb": 23.0
   },
   {
    "season": 2026,
@@ -1423,12 +1423,12 @@
    "awayId": 9,
    "homePts": 0.0,
    "awayPts": 0.0,
-   "homeLive": 13.8,
-   "awayLive": 7.3,
-   "homeProj": 141.57,
-   "awayProj": 97.68,
-   "homeWinProb": 74.0,
-   "awayWinProb": 26.0
+   "homeLive": 16.5,
+   "awayLive": 72.24,
+   "homeProj": 135.55,
+   "awayProj": 115.68,
+   "homeWinProb": 64.0,
+   "awayWinProb": 36.0
   }
  ]
 }
