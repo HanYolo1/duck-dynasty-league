@@ -1,6 +1,6 @@
 {
  "seasonId": 2026,
- "syncedAt": "2026-12-26T02:09:44Z",
+ "syncedAt": "2026-12-26T18:43:53Z",
  "settings": {
   "teams": 10,
   "draftType": "AUCTION",
@@ -1490,8 +1490,8 @@
    -16004,
    4686361,
    4361370,
-   -16014,
    4685278,
+   -16014,
    4362238,
    4870653,
    3139477,
@@ -1501,8 +1501,8 @@
    4688380,
    4429795,
    4242335,
-   4600981,
    4430878,
+   4600981,
    4431459,
    -16027,
    3917232,
@@ -1541,8 +1541,8 @@
    -16030,
    4571557,
    4430871,
-   4702555,
    4710855,
+   4702555,
    4432620,
    3126486,
    4685720,
@@ -1558,8 +1558,8 @@
    -16026,
    4567104,
    4372780,
-   -16007,
    12483,
+   -16007,
    4596448,
    4426385,
    4373626,
@@ -1568,7 +1568,7 @@
   "4": [
    4361741,
    4569987,
-   5081397,
+   4241474,
    4373678,
    4569618,
    4361050,
@@ -1580,7 +1580,7 @@
    4430807,
    4047646,
    -16016,
-   4832955
+   5081397
   ],
   "7": [
    14880,
@@ -1592,8 +1592,8 @@
    -16034,
    17427,
    4569173,
-   4372016,
    4576297,
+   4372016,
    4870808,
    4879194,
    4912274,
@@ -1609,8 +1609,8 @@
    -16002,
    4689936,
    4426354,
-   4870795,
    4430737,
+   4870795,
    4695883,
    4430539,
    3916387,
@@ -1652,6 +1652,24 @@
   ]
  },
  "transactions": [
+  {
+   "id": "22536c75-a027-41c9-a207-0225a494d973",
+   "week": 16,
+   "date": 1798304418720,
+   "type": "WAIVER",
+   "teamId": 4,
+   "bid": 1,
+   "items": [
+    {
+     "type": "ADD",
+     "playerId": 4241474
+    },
+    {
+     "type": "DROP",
+     "playerId": 4832955
+    }
+   ]
+  },
   {
    "id": "7d8c80a6-490b-4146-89b4-8bdb7af37309",
    "week": 16,
@@ -6506,7 +6524,7 @@
   "-16026": {
    "name": "Seahawks D/ST",
    "pos": "D/ST",
-   "pts": 136.0,
+   "pts": 137.0,
    "team": 1,
    "keeperCost": 5,
    "nfl": 26
@@ -6586,7 +6604,7 @@
   "-16014": {
    "name": "Rams D/ST",
    "pos": "D/ST",
-   "pts": 96.0,
+   "pts": 88.0,
    "team": 10,
    "keeperCost": 5,
    "nfl": 14
@@ -6674,7 +6692,7 @@
   "12483": {
    "name": "Matthew Stafford",
    "pos": "QB",
-   "pts": 285.33,
+   "pts": 291.64,
    "team": 1,
    "keeperCost": 3,
    "nfl": 14
@@ -6743,8 +6761,7 @@
    "pts": 108.0,
    "team": 0,
    "keeperCost": 0,
-   "nfl": 23,
-   "injury": "QUESTIONABLE"
+   "nfl": 23
   },
   "17427": {
    "name": "Cairo Santos",
@@ -6757,7 +6774,7 @@
   "2473037": {
    "name": "Jason Myers",
    "pos": "K",
-   "pts": 105.0,
+   "pts": 110.0,
    "team": 0,
    "keeperCost": 0,
    "nfl": 26
@@ -6814,7 +6831,7 @@
   "2977187": {
    "name": "Cooper Kupp",
    "pos": "WR",
-   "pts": 108.0,
+   "pts": 110.2,
    "team": 0,
    "keeperCost": 0,
    "nfl": 26
@@ -7027,7 +7044,7 @@
   "3912547": {
    "name": "Sam Darnold",
    "pos": "QB",
-   "pts": 216.59,
+   "pts": 229.46,
    "team": 0,
    "keeperCost": 0,
    "nfl": 26
@@ -7038,7 +7055,8 @@
    "pts": 185.3,
    "team": 5,
    "keeperCost": 28,
-   "nfl": 2
+   "nfl": 2,
+   "injury": "QUESTIONABLE"
   },
   "3915511": {
    "name": "Joe Burrow",
@@ -7249,8 +7267,8 @@
    "name": "Brian Robinson Jr.",
    "pos": "RB",
    "pts": 59.9,
-   "team": 0,
-   "keeperCost": 0,
+   "team": 4,
+   "keeperCost": 1,
    "nfl": 1
   },
   "4241478": {
@@ -7449,7 +7467,7 @@
    "team": 0,
    "keeperCost": 0,
    "nfl": 23,
-   "injury": "QUESTIONABLE"
+   "injury": "OUT"
   },
   "4361432": {
    "name": "Romeo Doubs",
@@ -7607,7 +7625,8 @@
    "pts": 140.6,
    "team": 9,
    "keeperCost": 1,
-   "nfl": 2
+   "nfl": 2,
+   "injury": "QUESTIONABLE"
   },
   "4426338": {
    "name": "Bo Nix",
@@ -7770,7 +7789,7 @@
   "4429096": {
    "name": "Blake Corum",
    "pos": "RB",
-   "pts": 207.3,
+   "pts": 212.0,
    "team": 10,
    "keeperCost": 3,
    "nfl": 14
@@ -7827,7 +7846,7 @@
   "4430737": {
    "name": "Kyren Williams",
    "pos": "RB",
-   "pts": 201.4,
+   "pts": 211.3,
    "team": 5,
    "keeperCost": 29,
    "nfl": 14
@@ -7852,7 +7871,7 @@
   "4430878": {
    "name": "Jaxon Smith-Njigba",
    "pos": "WR",
-   "pts": 397.81,
+   "pts": 425.21,
    "team": 8,
    "keeperCost": 62,
    "nfl": 26
@@ -8082,7 +8101,7 @@
   "4576297": {
    "name": "AJ Barner",
    "pos": "TE",
-   "pts": 104.1,
+   "pts": 110.2,
    "team": 7,
    "keeperCost": 1,
    "nfl": 26
@@ -8394,7 +8413,7 @@
   "4710855": {
    "name": "Konata Mumpfield",
    "pos": "WR",
-   "pts": 95.3,
+   "pts": 102.4,
    "team": 3,
    "keeperCost": 1,
    "nfl": 14
@@ -8453,8 +8472,8 @@
    "name": "Emmett Johnson",
    "pos": "RB",
    "pts": 155.1,
-   "team": 4,
-   "keeperCost": 16,
+   "team": 0,
+   "keeperCost": 0,
    "nfl": 12
   },
   "4837248": {
@@ -8541,7 +8560,7 @@
   "4887558": {
    "name": "Emanuel Wilson",
    "pos": "RB",
-   "pts": 110.0,
+   "pts": 120.7,
    "team": 0,
    "keeperCost": 0,
    "nfl": 26
