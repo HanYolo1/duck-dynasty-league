@@ -1,6 +1,6 @@
 {
  "seasonId": 2026,
- "syncedAt": "2026-12-26T18:43:53Z",
+ "syncedAt": "2026-12-27T01:19:56Z",
  "settings": {
   "teams": 10,
   "draftType": "AUCTION",
@@ -1499,19 +1499,19 @@
   ],
   "8": [
    4688380,
-   4429795,
    4242335,
+   4429795,
    4430878,
    4600981,
    4431459,
    -16027,
    3917232,
    4685472,
+   4429084,
    4871023,
    4711533,
    4360438,
    4575131,
-   4429084,
    4243331
   ],
   "2": [
@@ -1575,11 +1575,11 @@
    -16008,
    4249087,
    3916433,
+   -16016,
    4608686,
    16737,
    4430807,
    4047646,
-   -16016,
    5081397
   ],
   "7": [
@@ -6508,7 +6508,7 @@
   "-16028": {
    "name": "Commanders D/ST",
    "pos": "D/ST",
-   "pts": 81.0,
+   "pts": 91.0,
    "team": 0,
    "keeperCost": 0,
    "nfl": 28
@@ -6596,7 +6596,7 @@
   "-16016": {
    "name": "Vikings D/ST",
    "pos": "D/ST",
-   "pts": 145.0,
+   "pts": 155.0,
    "team": 4,
    "keeperCost": 1,
    "nfl": 16
@@ -6660,7 +6660,7 @@
   "-16004": {
    "name": "Bengals D/ST",
    "pos": "D/ST",
-   "pts": 74.0,
+   "pts": 84.0,
    "team": 10,
    "keeperCost": 5,
    "nfl": 4
@@ -6700,7 +6700,7 @@
   "14880": {
    "name": "Kirk Cousins",
    "pos": "QB",
-   "pts": 345.07,
+   "pts": 347.1,
    "team": 7,
    "keeperCost": 2,
    "nfl": 16
@@ -6847,7 +6847,7 @@
   "3042519": {
    "name": "Aaron Jones Sr.",
    "pos": "RB",
-   "pts": 158.5,
+   "pts": 163.8,
    "team": 5,
    "keeperCost": 1,
    "nfl": 16
@@ -6903,7 +6903,7 @@
   "3116164": {
    "name": "Mike Gesicki",
    "pos": "TE",
-   "pts": 105.0,
+   "pts": 113.1,
    "team": 0,
    "keeperCost": 0,
    "nfl": 4
@@ -6927,7 +6927,7 @@
   "3116389": {
    "name": "Samaje Perine",
    "pos": "RB",
-   "pts": 91.3,
+   "pts": 123.9,
    "team": 0,
    "keeperCost": 0,
    "nfl": 4
@@ -7061,7 +7061,7 @@
   "3915511": {
    "name": "Joe Burrow",
    "pos": "QB",
-   "pts": 428.19,
+   "pts": 453.92,
    "team": 2,
    "keeperCost": 7,
    "nfl": 4
@@ -7234,7 +7234,7 @@
   "4239993": {
    "name": "Tee Higgins",
    "pos": "WR",
-   "pts": 222.9,
+   "pts": 230.2,
    "team": 10,
    "keeperCost": 18,
    "nfl": 4
@@ -7290,7 +7290,7 @@
   "4242335": {
    "name": "Jonathan Taylor",
    "pos": "RB",
-   "pts": 240.6,
+   "pts": 254.1,
    "team": 8,
    "keeperCost": 25,
    "nfl": 11
@@ -7347,7 +7347,7 @@
   "4262921": {
    "name": "Justin Jefferson",
    "pos": "WR",
-   "pts": 222.3,
+   "pts": 224.6,
    "team": 3,
    "keeperCost": 65,
    "nfl": 16
@@ -7364,7 +7364,7 @@
   "4360234": {
    "name": "Evan McPherson",
    "pos": "K",
-   "pts": 117.0,
+   "pts": 129.0,
    "team": 2,
    "keeperCost": 1,
    "nfl": 4
@@ -7396,7 +7396,7 @@
   "4360569": {
    "name": "Jordan Mason",
    "pos": "RB",
-   "pts": 77.3,
+   "pts": 80.2,
    "team": 0,
    "keeperCost": 0,
    "nfl": 16
@@ -7517,7 +7517,7 @@
    "team": 10,
    "keeperCost": 37,
    "nfl": 4,
-   "injury": "QUESTIONABLE"
+   "injury": "OUT"
   },
   "4362249": {
    "name": "Jayden Reed",
@@ -7539,7 +7539,7 @@
   "4362628": {
    "name": "Ja'Marr Chase",
    "pos": "WR",
-   "pts": 293.7,
+   "pts": 307.7,
    "team": 10,
    "keeperCost": 53,
    "nfl": 4
@@ -7772,7 +7772,7 @@
   "4429084": {
    "name": "Anthony Richardson Sr.",
    "pos": "QB",
-   "pts": 75.49,
+   "pts": 96.41,
    "team": 8,
    "keeperCost": 1,
    "nfl": 11
@@ -7904,7 +7904,7 @@
   "4431459": {
    "name": "Tyler Warren",
    "pos": "TE",
-   "pts": 120.9,
+   "pts": 142.2,
    "team": 8,
    "keeperCost": 1,
    "nfl": 11
@@ -8068,7 +8068,7 @@
   "4571557": {
    "name": "Spencer Shrader",
    "pos": "K",
-   "pts": 115.0,
+   "pts": 119.0,
    "team": 3,
    "keeperCost": 7,
    "nfl": 11
@@ -8297,7 +8297,7 @@
   "4686468": {
    "name": "Seth McGowan",
    "pos": "RB",
-   "pts": 61.7,
+   "pts": 65.8,
    "team": 0,
    "keeperCost": 0,
    "nfl": 11
