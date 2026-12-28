@@ -1,6 +1,6 @@
 {
  "seasonId": 2026,
- "syncedAt": "2026-12-27T21:24:09Z",
+ "syncedAt": "2026-12-28T01:38:03Z",
  "settings": {
   "teams": 10,
   "draftType": "AUCTION",
@@ -1490,12 +1490,12 @@
    -16004,
    4686361,
    4361370,
+   3139477,
    -16023,
    4870653,
    4685278,
    -16014,
-   4362238,
-   3139477
+   4362238
   ],
   "8": [
    4688380,
@@ -1526,15 +1526,15 @@
    4426388,
    4880281,
    4239996,
-   3043078,
-   4426502,
+   4360310,
    4361579,
-   4360310
+   3043078,
+   4426502
   ],
   "3": [
    4837248,
-   4379399,
    4567048,
+   4379399,
    4262921,
    4248528,
    3040151,
@@ -1561,9 +1561,9 @@
    4373626,
    12483,
    -16007,
+   4428718,
    4596448,
-   4426385,
-   4428718
+   4426385
   ],
   "4": [
    4361741,
@@ -1586,8 +1586,8 @@
    14880,
    4259545,
    4685382,
-   4429615,
    4428331,
+   4429615,
    4432665,
    -16034,
    17427,
@@ -1618,8 +1618,8 @@
   ],
   "6": [
    3046779,
-   4427366,
    3916148,
+   4427366,
    4701936,
    4241389,
    4430027,
@@ -6492,7 +6492,7 @@
   "-16030": {
    "name": "Jaguars D/ST",
    "pos": "D/ST",
-   "pts": 101.0,
+   "pts": 111.0,
    "team": 3,
    "keeperCost": 1,
    "nfl": 30
@@ -6532,7 +6532,7 @@
   "-16025": {
    "name": "49ers D/ST",
    "pos": "D/ST",
-   "pts": 123.0,
+   "pts": 128.0,
    "team": 6,
    "keeperCost": 1,
    "nfl": 25
@@ -6612,7 +6612,7 @@
   "-16012": {
    "name": "Chiefs D/ST",
    "pos": "D/ST",
-   "pts": 96.0,
+   "pts": 110.0,
    "team": 0,
    "keeperCost": 0,
    "nfl": 12
@@ -6620,7 +6620,7 @@
   "-16010": {
    "name": "Titans D/ST",
    "pos": "D/ST",
-   "pts": 42.0,
+   "pts": 36.0,
    "team": 0,
    "keeperCost": 0,
    "nfl": 10
@@ -6652,7 +6652,7 @@
   "-16005": {
    "name": "Browns D/ST",
    "pos": "D/ST",
-   "pts": 109.0,
+   "pts": 107.0,
    "team": 2,
    "keeperCost": 1,
    "nfl": 5
@@ -6708,7 +6708,7 @@
   "15683": {
    "name": "Justin Tucker",
    "pos": "K",
-   "pts": 22.0,
+   "pts": 28.0,
    "team": 0,
    "keeperCost": 0,
    "nfl": 12
@@ -6716,7 +6716,7 @@
   "15818": {
    "name": "Keenan Allen",
    "pos": "WR",
-   "pts": 134.4,
+   "pts": 149.3,
    "team": 0,
    "keeperCost": 0,
    "nfl": 25
@@ -6724,7 +6724,7 @@
   "15847": {
    "name": "Travis Kelce",
    "pos": "TE",
-   "pts": 187.4,
+   "pts": 199.4,
    "team": 2,
    "keeperCost": 6,
    "nfl": 12
@@ -6791,7 +6791,7 @@
   "2577417": {
    "name": "Dak Prescott",
    "pos": "QB",
-   "pts": 388.66,
+   "pts": 389.23,
    "team": 1,
    "keeperCost": 8,
    "nfl": 6
@@ -6799,7 +6799,7 @@
   "2578570": {
    "name": "Jacoby Brissett",
    "pos": "QB",
-   "pts": 278.12,
+   "pts": 278.73,
    "team": 0,
    "keeperCost": 0,
    "nfl": 33
@@ -6839,7 +6839,7 @@
   "3040151": {
    "name": "George Kittle",
    "pos": "TE",
-   "pts": 201.2,
+   "pts": 205.9,
    "team": 3,
    "keeperCost": 7,
    "nfl": 25
@@ -6945,7 +6945,7 @@
   "3117251": {
    "name": "Christian McCaffrey",
    "pos": "RB",
-   "pts": 324.9,
+   "pts": 334.6,
    "team": 2,
    "keeperCost": 9,
    "nfl": 25
@@ -7012,7 +7012,7 @@
   "3139477": {
    "name": "Patrick Mahomes",
    "pos": "QB",
-   "pts": 326.6,
+   "pts": 346.19,
    "team": 10,
    "keeperCost": 7,
    "nfl": 12
@@ -7070,7 +7070,7 @@
   "3916148": {
    "name": "Tony Pollard",
    "pos": "RB",
-   "pts": 225.9,
+   "pts": 246.4,
    "team": 6,
    "keeperCost": 11,
    "nfl": 10
@@ -7087,7 +7087,7 @@
   "3916433": {
    "name": "Jakobi Meyers",
    "pos": "WR",
-   "pts": 147.6,
+   "pts": 150.5,
    "team": 4,
    "keeperCost": 3,
    "nfl": 30
@@ -7144,7 +7144,7 @@
   "4034949": {
    "name": "Eddy Pineiro",
    "pos": "K",
-   "pts": 82.0,
+   "pts": 92.0,
    "team": 0,
    "keeperCost": 0,
    "nfl": 25
@@ -7251,7 +7251,7 @@
   "4241389": {
    "name": "CeeDee Lamb",
    "pos": "WR",
-   "pts": 318.6,
+   "pts": 320.4,
    "team": 6,
    "keeperCost": 35,
    "nfl": 6
@@ -7283,7 +7283,7 @@
   "4241985": {
    "name": "J.K. Dobbins",
    "pos": "RB",
-   "pts": 79.8,
+   "pts": 80.3,
    "team": 0,
    "keeperCost": 0,
    "nfl": 30
@@ -7324,7 +7324,7 @@
   "4249087": {
    "name": "Matt Gay",
    "pos": "K",
-   "pts": 124.0,
+   "pts": 134.0,
    "team": 4,
    "keeperCost": 1,
    "nfl": 13
@@ -7381,7 +7381,7 @@
   "4360310": {
    "name": "Trevor Lawrence",
    "pos": "QB",
-   "pts": 292.88,
+   "pts": 294.09,
    "team": 2,
    "keeperCost": 1,
    "nfl": 30
@@ -7490,7 +7490,7 @@
   "4361579": {
    "name": "Javonte Williams",
    "pos": "RB",
-   "pts": 245.1,
+   "pts": 245.6,
    "team": 2,
    "keeperCost": 32,
    "nfl": 6
@@ -7498,7 +7498,7 @@
   "4361741": {
    "name": "Brock Purdy",
    "pos": "QB",
-   "pts": 378.29,
+   "pts": 385.93,
    "team": 4,
    "keeperCost": 5,
    "nfl": 25
@@ -7707,7 +7707,7 @@
   "4428331": {
    "name": "Rashee Rice",
    "pos": "WR",
-   "pts": 112.0,
+   "pts": 131.6,
    "team": 7,
    "keeperCost": 48,
    "nfl": 12
@@ -7724,7 +7724,7 @@
   "4428718": {
    "name": "Tre Tucker",
    "pos": "WR",
-   "pts": 158.8,
+   "pts": 160.6,
    "team": 1,
    "keeperCost": 2,
    "nfl": 13
@@ -7815,7 +7815,7 @@
   "4429615": {
    "name": "Zay Flowers",
    "pos": "WR",
-   "pts": 236.5,
+   "pts": 238.4,
    "team": 7,
    "keeperCost": 1,
    "nfl": 33
@@ -7946,7 +7946,7 @@
   "4432665": {
    "name": "Brock Bowers",
    "pos": "TE",
-   "pts": 193.8,
+   "pts": 209.3,
    "team": 7,
    "keeperCost": 8,
    "nfl": 13
@@ -7987,7 +7987,7 @@
   "4567048": {
    "name": "Kenneth Walker III",
    "pos": "RB",
-   "pts": 258.7,
+   "pts": 275.8,
    "team": 3,
    "keeperCost": 9,
    "nfl": 12
@@ -8199,7 +8199,7 @@
   "4683062": {
    "name": "Xavier Worthy",
    "pos": "WR",
-   "pts": 89.3,
+   "pts": 89.5,
    "team": 0,
    "keeperCost": 0,
    "nfl": 12
@@ -8243,7 +8243,7 @@
    "team": 0,
    "keeperCost": 0,
    "nfl": 30,
-   "injury": "QUESTIONABLE"
+   "injury": "OUT"
   },
   "4685472": {
    "name": "Tetairoa McMillan",
@@ -8281,7 +8281,7 @@
   "4686361": {
    "name": "Cam Little",
    "pos": "K",
-   "pts": 132.0,
+   "pts": 133.0,
    "team": 10,
    "keeperCost": 3,
    "nfl": 30
@@ -8314,7 +8314,7 @@
   "4688380": {
    "name": "Cam Ward",
    "pos": "QB",
-   "pts": 314.11,
+   "pts": 327.2,
    "team": 8,
    "keeperCost": 1,
    "nfl": 10
@@ -8322,7 +8322,7 @@
   "4688813": {
    "name": "Josh Downs",
    "pos": "WR",
-   "pts": 124.5,
+   "pts": 130.7,
    "team": 0,
    "keeperCost": 0,
    "nfl": 12
@@ -8355,7 +8355,7 @@
   "4696044": {
    "name": "Kaelon Black",
    "pos": "RB",
-   "pts": 81.6,
+   "pts": 82.6,
    "team": 0,
    "keeperCost": 0,
    "nfl": 25
@@ -8371,7 +8371,7 @@
   "4697745": {
    "name": "Tyler Loop",
    "pos": "K",
-   "pts": 71.0,
+   "pts": 74.0,
    "team": 0,
    "keeperCost": 0,
    "nfl": 33
@@ -8465,13 +8465,12 @@
    "pts": 135.9,
    "team": 6,
    "keeperCost": 3,
-   "nfl": 5,
-   "injury": "QUESTIONABLE"
+   "nfl": 5
   },
   "4832955": {
    "name": "Emmett Johnson",
    "pos": "RB",
-   "pts": 155.1,
+   "pts": 160.4,
    "team": 0,
    "keeperCost": 0,
    "nfl": 12
@@ -8479,7 +8478,7 @@
   "4837248": {
    "name": "Fernando Mendoza",
    "pos": "QB",
-   "pts": 119.27,
+   "pts": 133.27,
    "team": 3,
    "keeperCost": 3,
    "nfl": 13
@@ -8552,7 +8551,7 @@
   "4882093": {
    "name": "Bhayshul Tuten",
    "pos": "RB",
-   "pts": 184.6,
+   "pts": 193.0,
    "team": 2,
    "keeperCost": 17,
    "nfl": 30
@@ -8568,7 +8567,7 @@
   "4890973": {
    "name": "Ashton Jeanty",
    "pos": "RB",
-   "pts": 235.45,
+   "pts": 256.35,
    "team": 1,
    "keeperCost": 41,
    "nfl": 13
