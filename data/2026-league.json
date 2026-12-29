@@ -1,6 +1,6 @@
 {
  "seasonId": 2026,
- "syncedAt": "2026-12-28T06:02:14Z",
+ "syncedAt": "2026-12-29T06:56:19Z",
  "settings": {
   "teams": 10,
   "draftType": "AUCTION",
@@ -1499,8 +1499,8 @@
   ],
   "8": [
    4688380,
-   4242335,
    4429795,
+   4242335,
    4430878,
    4600981,
    4431459,
@@ -1596,8 +1596,8 @@
    4870808,
    4576297,
    4372016,
-   4879194,
-   4912274
+   4912274,
+   4879194
   ],
   "5": [
    4432577,
@@ -1627,10 +1627,10 @@
    3124679,
    4832800,
    3953687,
+   4696981,
    2976212,
    4429160,
    16800,
-   4696981,
    4360761
   ],
   "9": [
@@ -6572,7 +6572,7 @@
   "-16019": {
    "name": "Giants D/ST",
    "pos": "D/ST",
-   "pts": 77.0,
+   "pts": 84.0,
    "team": 0,
    "keeperCost": 0,
    "nfl": 19
@@ -6636,7 +6636,7 @@
   "-16008": {
    "name": "Lions D/ST",
    "pos": "D/ST",
-   "pts": 90.0,
+   "pts": 97.0,
    "team": 4,
    "keeperCost": 1,
    "nfl": 8
@@ -6871,7 +6871,7 @@
   "3046779": {
    "name": "Jared Goff",
    "pos": "QB",
-   "pts": 344.7,
+   "pts": 363.7,
    "team": 6,
    "keeperCost": 4,
    "nfl": 8
@@ -6898,8 +6898,7 @@
    "pts": 68.0,
    "team": 0,
    "keeperCost": 0,
-   "nfl": 12,
-   "injury": "OUT"
+   "nfl": 12
   },
   "3116164": {
    "name": "Mike Gesicki",
@@ -6931,7 +6930,8 @@
    "pts": 123.9,
    "team": 0,
    "keeperCost": 0,
-   "nfl": 4
+   "nfl": 4,
+   "injury": "QUESTIONABLE"
   },
   "3116406": {
    "name": "Tyreek Hill",
@@ -7441,7 +7441,7 @@
   "4361050": {
    "name": "Isaiah Likely",
    "pos": "TE",
-   "pts": 212.3,
+   "pts": 235.9,
    "team": 4,
    "keeperCost": 2,
    "nfl": 19
@@ -7486,7 +7486,7 @@
    "team": 0,
    "keeperCost": 0,
    "nfl": 8,
-   "injury": "QUESTIONABLE"
+   "injury": "OUT"
   },
   "4361579": {
    "name": "Javonte Williams",
@@ -7518,8 +7518,7 @@
    "pts": 184.7,
    "team": 10,
    "keeperCost": 37,
-   "nfl": 4,
-   "injury": "OUT"
+   "nfl": 4
   },
   "4362249": {
    "name": "Jayden Reed",
@@ -7607,11 +7606,10 @@
   "4374302": {
    "name": "Amon-Ra St. Brown",
    "pos": "WR",
-   "pts": 274.4,
+   "pts": 292.8,
    "team": 1,
    "keeperCost": 64,
-   "nfl": 8,
-   "injury": "QUESTIONABLE"
+   "nfl": 8
   },
   "4379399": {
    "name": "James Cook III",
@@ -7666,7 +7664,7 @@
   "4426388": {
    "name": "Jameson Williams",
    "pos": "WR",
-   "pts": 204.7,
+   "pts": 220.7,
    "team": 2,
    "keeperCost": 16,
    "nfl": 8
@@ -7824,15 +7822,16 @@
   "4429795": {
    "name": "Jahmyr Gibbs",
    "pos": "RB",
-   "pts": 395.1,
+   "pts": 419.5,
    "team": 8,
    "keeperCost": 29,
-   "nfl": 8
+   "nfl": 8,
+   "injury": "QUESTIONABLE"
   },
   "4430027": {
    "name": "Sam LaPorta",
    "pos": "TE",
-   "pts": 136.7,
+   "pts": 142.2,
    "team": 6,
    "keeperCost": 1,
    "nfl": 8
@@ -7981,10 +7980,11 @@
   "4433970": {
    "name": "J.J. McCarthy",
    "pos": "QB",
-   "pts": 150.62,
+   "pts": 167.4,
    "team": 0,
    "keeperCost": 0,
-   "nfl": 19
+   "nfl": 19,
+   "injury": "QUESTIONABLE"
   },
   "4567048": {
    "name": "Kenneth Walker III",
@@ -8111,7 +8111,7 @@
   "4595348": {
    "name": "Malik Nabers",
    "pos": "WR",
-   "pts": 219.1,
+   "pts": 225.7,
    "team": 2,
    "keeperCost": 20,
    "nfl": 19
@@ -8185,7 +8185,7 @@
   "4682648": {
    "name": "Malachi Fields",
    "pos": "WR",
-   "pts": 100.4,
+   "pts": 102.3,
    "team": 0,
    "keeperCost": 0,
    "nfl": 19
@@ -8341,7 +8341,7 @@
   "4689936": {
    "name": "Jake Bates",
    "pos": "K",
-   "pts": 116.0,
+   "pts": 119.0,
    "team": 5,
    "keeperCost": 1,
    "nfl": 8
@@ -8365,7 +8365,7 @@
   "4696981": {
    "name": "Cam Skattebo",
    "pos": "RB",
-   "pts": 138.1,
+   "pts": 142.4,
    "team": 6,
    "keeperCost": 29,
    "nfl": 19
@@ -8458,8 +8458,7 @@
    "pts": 33.1,
    "team": 0,
    "keeperCost": 0,
-   "nfl": 9,
-   "injury": "OUT"
+   "nfl": 9
   },
   "4832800": {
    "name": "Denzel Boston",
@@ -8578,7 +8577,7 @@
   "4912274": {
    "name": "Sione Vaki",
    "pos": "RB",
-   "pts": 50.3,
+   "pts": 56.0,
    "team": 7,
    "keeperCost": 1,
    "nfl": 8
@@ -8614,7 +8613,8 @@
    "pts": 91.0,
    "team": 0,
    "keeperCost": 0,
-   "nfl": 19
+   "nfl": 19,
+   "injury": "OUT"
   },
   "5083076": {
    "name": "Harold Fannin Jr.",
