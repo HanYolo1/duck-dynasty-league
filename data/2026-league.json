@@ -1,6 +1,6 @@
 {
  "seasonId": 2026,
- "syncedAt": "2026-12-30T20:38:08Z",
+ "syncedAt": "2026-12-31T02:22:28Z",
  "settings": {
   "teams": 10,
   "draftType": "AUCTION",
@@ -6798,7 +6798,8 @@
    "pts": 106.0,
    "team": 0,
    "keeperCost": 0,
-   "nfl": 23
+   "nfl": 23,
+   "injury": "QUESTIONABLE"
   },
   "17427": {
    "name": "Cairo Santos",
@@ -7324,7 +7325,8 @@
    "pts": 176.4,
    "team": 5,
    "keeperCost": 22,
-   "nfl": 21
+   "nfl": 21,
+   "injury": "QUESTIONABLE"
   },
   "4241985": {
    "name": "J.K. Dobbins",
@@ -7422,7 +7424,8 @@
    "pts": 121.4,
    "team": 0,
    "keeperCost": 0,
-   "nfl": 1
+   "nfl": 1,
+   "injury": "QUESTIONABLE"
   },
   "4360310": {
    "name": "Trevor Lawrence",
@@ -7463,7 +7466,7 @@
    "team": 0,
    "keeperCost": 0,
    "nfl": 18,
-   "injury": "OUT"
+   "injury": "INJURY_RESERVE"
   },
   "4360698": {
    "name": "Joe Milton III",
@@ -7497,7 +7500,8 @@
    "pts": 238.7,
    "team": 10,
    "keeperCost": 1,
-   "nfl": 22
+   "nfl": 22,
+   "injury": "QUESTIONABLE"
   },
   "4361370": {
    "name": "Chris Olave",
@@ -7530,8 +7534,7 @@
    "pts": 8.7,
    "team": 0,
    "keeperCost": 0,
-   "nfl": 8,
-   "injury": "QUESTIONABLE"
+   "nfl": 8
   },
   "4361579": {
    "name": "Javonte Williams",
@@ -7580,8 +7583,7 @@
    "pts": 86.8,
    "team": 0,
    "keeperCost": 0,
-   "nfl": 30,
-   "injury": "QUESTIONABLE"
+   "nfl": 30
   },
   "4362628": {
    "name": "Ja'Marr Chase",
@@ -7871,8 +7873,7 @@
    "pts": 419.5,
    "team": 8,
    "keeperCost": 29,
-   "nfl": 8,
-   "injury": "QUESTIONABLE"
+   "nfl": 8
   },
   "4430027": {
    "name": "Sam LaPorta",
@@ -7904,8 +7905,7 @@
    "pts": 271.1,
    "team": 4,
    "keeperCost": 60,
-   "nfl": 1,
-   "injury": "QUESTIONABLE"
+   "nfl": 1
   },
   "4430871": {
    "name": "Sean Tucker",
@@ -8104,7 +8104,8 @@
    "pts": 85.2,
    "team": 0,
    "keeperCost": 0,
-   "nfl": 18
+   "nfl": 18,
+   "injury": "QUESTIONABLE"
   },
   "4569987": {
    "name": "Jaylen Warren",
@@ -8473,7 +8474,8 @@
    "pts": 145.5,
    "team": 8,
    "keeperCost": 12,
-   "nfl": 15
+   "nfl": 15,
+   "injury": "QUESTIONABLE"
   },
   "4715355": {
    "name": "Darius Cooper",
@@ -8612,7 +8614,8 @@
    "pts": 120.7,
    "team": 0,
    "keeperCost": 0,
-   "nfl": 26
+   "nfl": 26,
+   "injury": "QUESTIONABLE"
   },
   "4890973": {
    "name": "Ashton Jeanty",
@@ -8628,7 +8631,8 @@
    "pts": 56.0,
    "team": 7,
    "keeperCost": 1,
-   "nfl": 8
+   "nfl": 8,
+   "injury": "QUESTIONABLE"
   },
   "5081335": {
    "name": "Drew Stevens",
