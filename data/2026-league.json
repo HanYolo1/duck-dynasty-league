@@ -1,6 +1,6 @@
 {
  "seasonId": 2026,
- "syncedAt": "2026-12-31T02:22:28Z",
+ "syncedAt": "2026-12-31T20:50:48Z",
  "settings": {
   "teams": 10,
   "draftType": "AUCTION",
@@ -1487,7 +1487,7 @@
    4431299,
    4595348,
    15847,
-   -16005,
+   -16012,
    4360234,
    4426388,
    3043078,
@@ -1585,7 +1585,7 @@
   "7": [
    14880,
    4259545,
-   4685382,
+   4870808,
    4429615,
    4428331,
    4432665,
@@ -1593,7 +1593,7 @@
    17427,
    4569173,
    4372016,
-   4870808,
+   4685382,
    4576297,
    4879194,
    4912274,
@@ -1646,12 +1646,48 @@
    4426515,
    3929630,
    4431611,
-   4038815,
    4427095,
-   4723820
+   4723820,
+   5081397
   ]
  },
  "transactions": [
+  {
+   "id": "1716cb63-faae-4c6f-856f-146f447e1c51",
+   "week": 17,
+   "date": 1798736403070,
+   "type": "WAIVER",
+   "teamId": 9,
+   "bid": 1,
+   "items": [
+    {
+     "type": "ADD",
+     "playerId": 5081397
+    },
+    {
+     "type": "DROP",
+     "playerId": 4038815
+    }
+   ]
+  },
+  {
+   "id": "bed8c8f3-cc16-4296-80a9-1a7ebf7b45e0",
+   "week": 17,
+   "date": 1798736403069,
+   "type": "WAIVER",
+   "teamId": 2,
+   "bid": 7,
+   "items": [
+    {
+     "type": "ADD",
+     "playerId": -16012
+    },
+    {
+     "type": "DROP",
+     "playerId": -16005
+    }
+   ]
+  },
   {
    "id": "5ca57d73-11c4-40a2-9a48-8fce6c097f32",
    "week": 17,
@@ -6650,8 +6686,8 @@
    "name": "Chiefs D/ST",
    "pos": "D/ST",
    "pts": 110.0,
-   "team": 0,
-   "keeperCost": 0,
+   "team": 2,
+   "keeperCost": 7,
    "nfl": 12
   },
   "-16010": {
@@ -6690,8 +6726,8 @@
    "name": "Browns D/ST",
    "pos": "D/ST",
    "pts": 107.0,
-   "team": 2,
-   "keeperCost": 1,
+   "team": 0,
+   "keeperCost": 0,
    "nfl": 5
   },
   "-16004": {
@@ -7232,8 +7268,8 @@
    "name": "Rico Dowdle",
    "pos": "RB",
    "pts": 79.5,
-   "team": 9,
-   "keeperCost": 1,
+   "team": 0,
+   "keeperCost": 0,
    "nfl": 23
   },
   "4038941": {
@@ -7815,7 +7851,8 @@
    "pts": 118.1,
    "team": 9,
    "keeperCost": 20,
-   "nfl": 34
+   "nfl": 34,
+   "injury": "QUESTIONABLE"
   },
   "4429084": {
    "name": "Anthony Richardson Sr.",
@@ -8253,7 +8290,7 @@
    "team": 0,
    "keeperCost": 0,
    "nfl": 12,
-   "injury": "QUESTIONABLE"
+   "injury": "OUT"
   },
   "4685247": {
    "name": "Braelon Allen",
@@ -8516,7 +8553,8 @@
    "pts": 135.9,
    "team": 6,
    "keeperCost": 3,
-   "nfl": 5
+   "nfl": 5,
+   "injury": "QUESTIONABLE"
   },
   "4832955": {
    "name": "Emmett Johnson",
@@ -8647,8 +8685,8 @@
    "name": "Dylan Sampson",
    "pos": "RB",
    "pts": 88.2,
-   "team": 0,
-   "keeperCost": 0,
+   "team": 9,
+   "keeperCost": 1,
    "nfl": 5
   },
   "5081432": {
