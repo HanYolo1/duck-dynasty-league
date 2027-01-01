@@ -1,6 +1,6 @@
 {
  "seasonId": 2026,
- "syncedAt": "2027-01-01T06:34:40Z",
+ "syncedAt": "2027-01-01T21:13:51Z",
  "settings": {
   "teams": 10,
   "draftType": "AUCTION",
@@ -1482,7 +1482,7 @@
  "rosters": {
   "2": [
    3915511,
-   4239996,
+   4882093,
    4361579,
    4431299,
    4595348,
@@ -1493,7 +1493,7 @@
    3043078,
    3117251,
    4426502,
-   4882093,
+   4239996,
    4880281,
    4360310
   ],
@@ -6834,8 +6834,7 @@
    "pts": 106.0,
    "team": 0,
    "keeperCost": 0,
-   "nfl": 23,
-   "injury": "QUESTIONABLE"
+   "nfl": 23
   },
   "17427": {
    "name": "Cairo Santos",
@@ -6973,7 +6972,8 @@
    "pts": 68.0,
    "team": 0,
    "keeperCost": 0,
-   "nfl": 12
+   "nfl": 12,
+   "injury": "OUT"
   },
   "3116164": {
    "name": "Mike Gesicki",
@@ -7132,7 +7132,7 @@
    "team": 5,
    "keeperCost": 28,
    "nfl": 2,
-   "injury": "QUESTIONABLE"
+   "injury": "OUT"
   },
   "3915511": {
    "name": "Joe Burrow",
@@ -7339,7 +7339,7 @@
    "team": 6,
    "keeperCost": 35,
    "nfl": 6,
-   "injury": "QUESTIONABLE"
+   "injury": "DOUBTFUL"
   },
   "4241416": {
    "name": "Chuba Hubbard",
@@ -7364,7 +7364,7 @@
    "team": 5,
    "keeperCost": 22,
    "nfl": 21,
-   "injury": "QUESTIONABLE"
+   "injury": "OUT"
   },
   "4241985": {
    "name": "J.K. Dobbins",
@@ -7462,8 +7462,7 @@
    "pts": 121.4,
    "team": 0,
    "keeperCost": 0,
-   "nfl": 1,
-   "injury": "QUESTIONABLE"
+   "nfl": 1
   },
   "4360310": {
    "name": "Trevor Lawrence",
@@ -7538,8 +7537,7 @@
    "pts": 238.7,
    "team": 10,
    "keeperCost": 1,
-   "nfl": 22,
-   "injury": "QUESTIONABLE"
+   "nfl": 22
   },
   "4361370": {
    "name": "Chris Olave",
@@ -7555,8 +7553,7 @@
    "pts": 132.0,
    "team": 0,
    "keeperCost": 0,
-   "nfl": 23,
-   "injury": "QUESTIONABLE"
+   "nfl": 23
   },
   "4361432": {
    "name": "Romeo Doubs",
@@ -7761,8 +7758,7 @@
    "pts": 219.7,
    "team": 2,
    "keeperCost": 52,
-   "nfl": 1,
-   "injury": "QUESTIONABLE"
+   "nfl": 1
   },
   "4426515": {
    "name": "Puka Nacua",
@@ -8555,8 +8551,7 @@
    "pts": 135.9,
    "team": 6,
    "keeperCost": 3,
-   "nfl": 5,
-   "injury": "QUESTIONABLE"
+   "nfl": 5
   },
   "4832955": {
    "name": "Emmett Johnson",
@@ -8621,7 +8616,7 @@
    "team": 8,
    "keeperCost": 26,
    "nfl": 10,
-   "injury": "QUESTIONABLE"
+   "injury": "OUT"
   },
   "4879194": {
    "name": "Josh Cameron",
@@ -9553,6 +9548,20 @@
      "playerId": 5081335,
      "name": "Drew Stevens",
      "status": "INJURY_RESERVE"
+    }
+   ]
+  },
+  "17": {
+   "5": [
+    {
+     "playerId": 3915416,
+     "name": "DJ Moore",
+     "status": "OUT"
+    },
+    {
+     "playerId": 4241478,
+     "name": "DeVonta Smith",
+     "status": "OUT"
     }
    ]
   }
