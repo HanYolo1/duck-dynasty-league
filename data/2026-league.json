@@ -1,6 +1,6 @@
 {
  "seasonId": 2026,
- "syncedAt": "2027-01-01T02:34:43Z",
+ "syncedAt": "2027-01-01T06:34:40Z",
  "settings": {
   "teams": 10,
   "draftType": "AUCTION",
@@ -1518,18 +1518,18 @@
    3139477,
    4241416,
    4429096,
-   4239993,
    4362628,
+   4239993,
    4361307,
    -16023,
    4686361,
    4361370,
    4362238,
-   -16004,
    4685278,
    4870653,
    4036378,
-   -16014
+   -16014,
+   -16004
   ],
   "3": [
    4837248,
@@ -6557,7 +6557,7 @@
   "-16033": {
    "name": "Ravens D/ST",
    "pos": "D/ST",
-   "pts": 92.0,
+   "pts": 81.0,
    "team": 0,
    "keeperCost": 0,
    "nfl": 33
@@ -6733,7 +6733,7 @@
   "-16004": {
    "name": "Bengals D/ST",
    "pos": "D/ST",
-   "pts": 87.0,
+   "pts": 84.0,
    "team": 10,
    "keeperCost": 5,
    "nfl": 4
@@ -6873,7 +6873,7 @@
   "2578570": {
    "name": "Jacoby Brissett",
    "pos": "QB",
-   "pts": 287.68,
+   "pts": 300.6,
    "team": 0,
    "keeperCost": 0,
    "nfl": 33
@@ -6930,7 +6930,7 @@
   "3043078": {
    "name": "Derrick Henry",
    "pos": "RB",
-   "pts": 233.93,
+   "pts": 240.33,
    "team": 2,
    "keeperCost": 40,
    "nfl": 33
@@ -6978,7 +6978,7 @@
   "3116164": {
    "name": "Mike Gesicki",
    "pos": "TE",
-   "pts": 115.3,
+   "pts": 118.6,
    "team": 0,
    "keeperCost": 0,
    "nfl": 4
@@ -6994,7 +6994,7 @@
   "3116365": {
    "name": "Mark Andrews",
    "pos": "TE",
-   "pts": 100.2,
+   "pts": 101.6,
    "team": 0,
    "keeperCost": 0,
    "nfl": 33
@@ -7002,7 +7002,7 @@
   "3116389": {
    "name": "Samaje Perine",
    "pos": "RB",
-   "pts": 125.4,
+   "pts": 130.4,
    "team": 0,
    "keeperCost": 0,
    "nfl": 4
@@ -7137,7 +7137,7 @@
   "3915511": {
    "name": "Joe Burrow",
    "pos": "QB",
-   "pts": 466.8,
+   "pts": 502.52,
    "team": 2,
    "keeperCost": 7,
    "nfl": 4
@@ -7260,7 +7260,7 @@
   "4038441": {
    "name": "Justice Hill",
    "pos": "RB",
-   "pts": 152.9,
+   "pts": 163.2,
    "team": 4,
    "keeperCost": 1,
    "nfl": 33
@@ -7319,7 +7319,7 @@
   "4239993": {
    "name": "Tee Higgins",
    "pos": "WR",
-   "pts": 244.1,
+   "pts": 250.8,
    "team": 10,
    "keeperCost": 18,
    "nfl": 4
@@ -7451,7 +7451,7 @@
   "4360234": {
    "name": "Evan McPherson",
    "pos": "K",
-   "pts": 134.0,
+   "pts": 143.0,
    "team": 2,
    "keeperCost": 1,
    "nfl": 4
@@ -7601,7 +7601,7 @@
   "4362238": {
    "name": "Chase Brown",
    "pos": "RB",
-   "pts": 189.6,
+   "pts": 193.9,
    "team": 10,
    "keeperCost": 37,
    "nfl": 4
@@ -7626,7 +7626,7 @@
   "4362628": {
    "name": "Ja'Marr Chase",
    "pos": "WR",
-   "pts": 317.7,
+   "pts": 359.2,
    "team": 10,
    "keeperCost": 53,
    "nfl": 4
@@ -7901,7 +7901,7 @@
   "4429615": {
    "name": "Zay Flowers",
    "pos": "WR",
-   "pts": 250.8,
+   "pts": 264.3,
    "team": 7,
    "keeperCost": 1,
    "nfl": 33
@@ -8462,7 +8462,7 @@
   "4697745": {
    "name": "Tyler Loop",
    "pos": "K",
-   "pts": 79.0,
+   "pts": 86.0,
    "team": 0,
    "keeperCost": 0,
    "nfl": 33
