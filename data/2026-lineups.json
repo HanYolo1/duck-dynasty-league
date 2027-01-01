@@ -1,6 +1,6 @@
 {
  "seasonId": 2026,
- "syncedAt": "2026-12-31T20:50:47Z",
+ "syncedAt": "2027-01-01T02:34:41Z",
  "slots": {
   "QB": 0,
   "RB": 2,
@@ -24038,8 +24038,8 @@
   },
   "17": {
    "2": {
-    "actual": 0.0,
-    "best": 0.0,
+    "actual": 17.88,
+    "best": 37.18,
     "players": [
      {
       "id": 3915511,
@@ -24047,19 +24047,18 @@
       "pos": "QB",
       "slot": 0,
       "nfl": 4,
-      "pts": 0.0,
+      "pts": 12.88,
       "proj": 27.78,
       "opt": 1
      },
      {
-      "id": 3117251,
-      "name": "Christian McCaffrey",
+      "id": 4239996,
+      "name": "Travis Etienne Jr.",
       "pos": "RB",
       "slot": 2,
-      "nfl": 25,
+      "nfl": 18,
       "pts": 0.0,
-      "proj": 22.32,
-      "opt": 1
+      "proj": 13.28
      },
      {
       "id": 4361579,
@@ -24106,7 +24105,7 @@
       "slot": 16,
       "nfl": 12,
       "pts": 0.0,
-      "proj": 8.41,
+      "proj": 8.42,
       "opt": 1
      },
      {
@@ -24115,7 +24114,7 @@
       "pos": "K",
       "slot": 17,
       "nfl": 4,
-      "pts": 0.0,
+      "pts": 5.0,
       "proj": 8.12,
       "opt": 1
      },
@@ -24135,8 +24134,18 @@
       "pos": "RB",
       "slot": 20,
       "nfl": 33,
-      "pts": 0.0,
+      "pts": 19.3,
       "proj": 12.85,
+      "opt": 1
+     },
+     {
+      "id": 3117251,
+      "name": "Christian McCaffrey",
+      "pos": "RB",
+      "slot": 20,
+      "nfl": 25,
+      "pts": 0.0,
+      "proj": 0.0,
       "opt": 1
      },
      {
@@ -24156,16 +24165,7 @@
       "slot": 20,
       "nfl": 30,
       "pts": 0.0,
-      "proj": 13.06
-     },
-     {
-      "id": 4239996,
-      "name": "Travis Etienne Jr.",
-      "pos": "RB",
-      "slot": 20,
-      "nfl": 18,
-      "pts": 0.0,
-      "proj": 13.28
+      "proj": 13.04
      },
      {
       "id": 4880281,
@@ -24314,7 +24314,7 @@
       "slot": 20,
       "nfl": 28,
       "pts": 0.0,
-      "proj": 9.79
+      "proj": 9.85
      },
      {
       "id": 4688380,
@@ -24338,18 +24338,17 @@
     ]
    },
    "10": {
-    "actual": 0.0,
-    "best": 0.0,
+    "actual": 23.9,
+    "best": 31.8,
     "players": [
      {
-      "id": 4036378,
-      "name": "Jordan Love",
+      "id": 3139477,
+      "name": "Patrick Mahomes",
       "pos": "QB",
       "slot": 0,
-      "nfl": 9,
+      "nfl": 12,
       "pts": 0.0,
-      "proj": 23.26,
-      "opt": 1
+      "proj": 23.22
      },
      {
       "id": 4241416,
@@ -24371,23 +24370,23 @@
       "proj": 18.66
      },
      {
-      "id": 4362628,
-      "name": "Ja'Marr Chase",
-      "pos": "WR",
-      "slot": 4,
-      "nfl": 4,
-      "pts": 0.0,
-      "proj": 22.26,
-      "opt": 1
-     },
-     {
       "id": 4239993,
       "name": "Tee Higgins",
       "pos": "WR",
       "slot": 4,
       "nfl": 4,
-      "pts": 0.0,
+      "pts": 13.9,
       "proj": 14.86,
+      "opt": 1
+     },
+     {
+      "id": 4362628,
+      "name": "Ja'Marr Chase",
+      "pos": "WR",
+      "slot": 4,
+      "nfl": 4,
+      "pts": 10.0,
+      "proj": 22.26,
       "opt": 1
      },
      {
@@ -24407,8 +24406,7 @@
       "slot": 16,
       "nfl": 23,
       "pts": 0.0,
-      "proj": 6.81,
-      "opt": 1
+      "proj": 6.81
      },
      {
       "id": 4686361,
@@ -24436,8 +24434,18 @@
       "pos": "RB",
       "slot": 20,
       "nfl": 4,
-      "pts": 0.0,
+      "pts": 4.9,
       "proj": 13.23,
+      "opt": 1
+     },
+     {
+      "id": -16004,
+      "name": "Bengals D/ST",
+      "pos": "D/ST",
+      "slot": 20,
+      "nfl": 4,
+      "pts": 3.0,
+      "proj": 6.17,
       "opt": 1
      },
      {
@@ -24459,13 +24467,14 @@
       "proj": 10.6
      },
      {
-      "id": 3139477,
-      "name": "Patrick Mahomes",
+      "id": 4036378,
+      "name": "Jordan Love",
       "pos": "QB",
       "slot": 20,
-      "nfl": 12,
+      "nfl": 9,
       "pts": 0.0,
-      "proj": 23.21
+      "proj": 23.26,
+      "opt": 1
      },
      {
       "id": -16014,
@@ -24475,15 +24484,6 @@
       "nfl": 14,
       "pts": 0.0,
       "proj": 7.4
-     },
-     {
-      "id": -16004,
-      "name": "Bengals D/ST",
-      "pos": "D/ST",
-      "slot": 20,
-      "nfl": 4,
-      "pts": 0.0,
-      "proj": 6.17
      }
     ]
    },
@@ -24517,7 +24517,7 @@
       "slot": 2,
       "nfl": 12,
       "pts": 0.0,
-      "proj": 21.76,
+      "proj": 21.77,
       "opt": 1
      },
      {
@@ -24546,7 +24546,7 @@
       "slot": 6,
       "nfl": 25,
       "pts": 0.0,
-      "proj": 12.69,
+      "proj": 13.58,
       "opt": 1
      },
      {
@@ -24595,7 +24595,7 @@
       "slot": 20,
       "nfl": 25,
       "pts": 0.0,
-      "proj": 13.93,
+      "proj": 14.23,
       "opt": 1
      },
      {
@@ -24789,7 +24789,7 @@
    },
    "4": {
     "actual": 0.0,
-    "best": 0.0,
+    "best": 4.7,
     "players": [
      {
       "id": 4361741,
@@ -24798,7 +24798,7 @@
       "slot": 0,
       "nfl": 25,
       "pts": 0.0,
-      "proj": 28.41,
+      "proj": 28.71,
       "opt": 1
      },
      {
@@ -24818,8 +24818,7 @@
       "slot": 2,
       "nfl": 23,
       "pts": 0.0,
-      "proj": 14.02,
-      "opt": 1
+      "proj": 14.02
      },
      {
       "id": 4569618,
@@ -24877,7 +24876,17 @@
       "slot": 23,
       "nfl": 30,
       "pts": 0.0,
-      "proj": 10.56
+      "proj": 10.55
+     },
+     {
+      "id": 4038441,
+      "name": "Justice Hill",
+      "pos": "RB",
+      "slot": 20,
+      "nfl": 33,
+      "pts": 4.7,
+      "proj": 12.79,
+      "opt": 1
      },
      {
       "id": 16737,
@@ -24886,7 +24895,7 @@
       "slot": 20,
       "nfl": 25,
       "pts": 0.0,
-      "proj": 13.68,
+      "proj": 13.84,
       "opt": 1
      },
      {
@@ -24925,21 +24934,12 @@
       "nfl": 1,
       "pts": 0.0,
       "proj": 5.28
-     },
-     {
-      "id": 4038441,
-      "name": "Justice Hill",
-      "pos": "RB",
-      "slot": 20,
-      "nfl": 33,
-      "pts": 0.0,
-      "proj": 12.79
      }
     ]
    },
    "7": {
-    "actual": 0.0,
-    "best": 0.0,
+    "actual": 12.4,
+    "best": 12.4,
     "players": [
      {
       "id": 14880,
@@ -24977,7 +24977,7 @@
       "pos": "WR",
       "slot": 4,
       "nfl": 33,
-      "pts": 0.0,
+      "pts": 12.4,
       "proj": 15.99,
       "opt": 1
      },
@@ -24988,7 +24988,7 @@
       "slot": 4,
       "nfl": 12,
       "pts": 0.0,
-      "proj": 10.86
+      "proj": 10.87
      },
      {
       "id": 4432665,
@@ -25065,7 +25065,7 @@
       "slot": 20,
       "nfl": 30,
       "pts": 0.0,
-      "proj": 4.18
+      "proj": 7.42
      },
      {
       "id": 4912274,
@@ -25215,7 +25215,7 @@
       "slot": 20,
       "nfl": 28,
       "pts": 0.0,
-      "proj": 9.37
+      "proj": 9.56
      },
      {
       "id": 4696981,
@@ -25365,7 +25365,7 @@
       "slot": 20,
       "nfl": 30,
       "pts": 0.0,
-      "proj": 6.39
+      "proj": 6.35
      },
      {
       "id": 3916387,
@@ -25402,16 +25402,6 @@
       "opt": 1
      },
      {
-      "id": 4429059,
-      "name": "Woody Marks",
-      "pos": "RB",
-      "slot": 2,
-      "nfl": 34,
-      "pts": 0.0,
-      "proj": 10.1,
-      "opt": 1
-     },
-     {
       "id": 4568490,
       "name": "RJ Harvey",
       "pos": "RB",
@@ -25419,6 +25409,15 @@
       "nfl": 7,
       "pts": 0.0,
       "proj": 14.0
+     },
+     {
+      "id": 5081397,
+      "name": "Dylan Sampson",
+      "pos": "RB",
+      "slot": 2,
+      "nfl": 5,
+      "pts": 0.0,
+      "proj": 11.26
      },
      {
       "id": 4612826,
@@ -25441,13 +25440,14 @@
       "opt": 1
      },
      {
-      "id": 4385690,
-      "name": "Dalton Kincaid",
+      "id": 5083076,
+      "name": "Harold Fannin Jr.",
       "pos": "TE",
       "slot": 6,
-      "nfl": 2,
+      "nfl": 5,
       "pts": 0.0,
-      "proj": 9.18
+      "proj": 12.59,
+      "opt": 1
      },
      {
       "id": -16018,
@@ -25470,14 +25470,13 @@
       "opt": 1
      },
      {
-      "id": 5083076,
-      "name": "Harold Fannin Jr.",
+      "id": 4385690,
+      "name": "Dalton Kincaid",
       "pos": "TE",
       "slot": 23,
-      "nfl": 5,
+      "nfl": 2,
       "pts": 0.0,
-      "proj": 12.59,
-      "opt": 1
+      "proj": 9.18
      },
      {
       "id": 4426515,
@@ -25509,6 +25508,16 @@
       "proj": 24.51
      },
      {
+      "id": 4429059,
+      "name": "Woody Marks",
+      "pos": "RB",
+      "slot": 20,
+      "nfl": 34,
+      "pts": 0.0,
+      "proj": 10.1,
+      "opt": 1
+     },
+     {
       "id": 4427095,
       "name": "DeMario Douglas",
       "pos": "WR",
@@ -25525,15 +25534,6 @@
       "nfl": 20,
       "pts": 0.0,
       "proj": 6.2
-     },
-     {
-      "id": 5081397,
-      "name": "Dylan Sampson",
-      "pos": "RB",
-      "slot": 20,
-      "nfl": 5,
-      "pts": 0.0,
-      "proj": 11.26
      }
     ]
    }
