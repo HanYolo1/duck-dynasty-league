@@ -1,6 +1,6 @@
 {
  "seasonId": 2026,
- "syncedAt": "2027-01-01T21:13:51Z",
+ "syncedAt": "2027-01-02T02:32:57Z",
  "settings": {
   "teams": 10,
   "draftType": "AUCTION",
@@ -6817,7 +6817,7 @@
    "team": 4,
    "keeperCost": 1,
    "nfl": 25,
-   "injury": "QUESTIONABLE"
+   "injury": "OUT"
   },
   "16800": {
    "name": "Davante Adams",
@@ -6859,7 +6859,7 @@
    "team": 0,
    "keeperCost": 0,
    "nfl": 29,
-   "injury": "QUESTIONABLE"
+   "injury": "OUT"
   },
   "2577417": {
    "name": "Dak Prescott",
@@ -7023,7 +7023,7 @@
    "team": 2,
    "keeperCost": 9,
    "nfl": 25,
-   "injury": "DOUBTFUL"
+   "injury": "OUT"
   },
   "3117256": {
    "name": "Dalton Schultz",
@@ -7074,7 +7074,7 @@
    "team": 3,
    "keeperCost": 8,
    "nfl": 25,
-   "injury": "QUESTIONABLE"
+   "injury": "OUT"
   },
   "3128429": {
    "name": "Courtland Sutton",
@@ -7106,7 +7106,7 @@
    "pts": 18.4,
    "team": 0,
    "keeperCost": 0,
-   "nfl": 0
+   "nfl": 28
   },
   "3895856": {
    "name": "Christian Kirk",
@@ -7741,8 +7741,7 @@
    "pts": 87.0,
    "team": 1,
    "keeperCost": 1,
-   "nfl": 26,
-   "injury": "QUESTIONABLE"
+   "nfl": 26
   },
   "4426388": {
    "name": "Jameson Williams",
@@ -7999,7 +7998,7 @@
    "team": 0,
    "keeperCost": 0,
    "nfl": 21,
-   "injury": "QUESTIONABLE"
+   "injury": "OUT"
   },
   "4431611": {
    "name": "Caleb Williams",
@@ -8066,7 +8065,7 @@
    "team": 0,
    "keeperCost": 0,
    "nfl": 19,
-   "injury": "OUT"
+   "injury": "INJURY_RESERVE"
   },
   "4567048": {
    "name": "Kenneth Walker III",
